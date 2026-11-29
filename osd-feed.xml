@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:37:40 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:37:14 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Sunday, November 29, 2026</title>
+      <description>Malicious GGUF models on HF (Malspark; Mir2k/timdedid; gguf-radar MIT); Heretic archived (AGPL-3.0); Ollama 0.40.19 Inkling speedups (PR #19881); nanoattention 0.3.2 + MLX-Serve 26.11.4; SquashFS AI-patch friction. Tool: gguf-radar. Quick: OCRia-1 (custom license); Armbian Hyprland agentic desktop; FreeBSD 15.2-RC1; linux-refs. Watch: HF takedown of 5 repos, Heretic fork, Ollama next stable.</description>
+      <itunes:summary>Malicious GGUF models on HF (Malspark; Mir2k/timdedid; gguf-radar MIT); Heretic archived (AGPL-3.0); Ollama 0.40.19 Inkling speedups (PR #19881); nanoattention 0.3.2 + MLX-Serve 26.11.4; SquashFS AI-patch friction. Tool: gguf-radar. Quick: OCRia-1 (custom license); Armbian Hyprland agentic desktop; FreeBSD 15.2-RC1; linux-refs. Watch: HF takedown of 5 repos, Heretic fork, Ollama next stable.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-29.mp3" length="9693548" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1211</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Saturday, November 28, 2026</title>
       <description>llama.cpp v1.1.0 (Inkling 2 family, audio models, Llama Chat; 64GB fit notes); Drupal CVE-2026-136716 (incomplete installer fix, exploited); Convex agent skills telemetry/remote scripts (issue #64); Wine 11.23 ARM64 macOS; NetProjects Qwen3.8-27B Pi LayerFit 2.5-bit MLX (11.5GB); GigaChat 4 37B MLX community build (21.1GB, caveats). Tool: Prospero 0.22.0. Quick: RabbitMQ GHSA-w4p7 (low); GeoServer KEV; systemd 263-rc1 Rust; Glossbeam. Watch: Convex response, Linux 7.4-rc5, Wine macOS reports.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1118</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Sunday, November 22, 2026</title>
-      <description>GPGME CVE-2026-129975 (2.3.1); LookAtMyQuant (Inkling-2-Mini 5.4GB, self-reported); inkling2-mlx fork; Fastify express/middie bypass; Dockhand CVE-2026-134452; Sashiko perf review. Tool: Laya-MLX. Quick: Rust Coreutils 0.13; FFmpeg 9.1; Debian 13.8/FreeBSD 15.2b3; Kwi. Watch: GPGME exploitation, LookAtMyQuant repro, middie fix.</description>
-      <itunes:summary>GPGME CVE-2026-129975 (2.3.1); LookAtMyQuant (Inkling-2-Mini 5.4GB, self-reported); inkling2-mlx fork; Fastify express/middie bypass; Dockhand CVE-2026-134452; Sashiko perf review. Tool: Laya-MLX. Quick: Rust Coreutils 0.13; FFmpeg 9.1; Debian 13.8/FreeBSD 15.2b3; Kwi. Watch: GPGME exploitation, LookAtMyQuant repro, middie fix.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-22.mp3" length="6168620" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>771</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
