@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:19:07 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:16:08 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Sunday, November 29, 2026</title>
+      <description>Google rents 110K Nvidia GPUs from SpaceX $920M/mo; DeepMind Humanity's First Exam reliability (pass^4); UK Commons committee demands unredacted METR report from Anthropic by Dec 4; College Board AI-assisted breach; Nvidia gaming GPU supply cut 20-30%/RTX 60 slip/Blackwell at Shanghai Alice Huang site/Huang Washington; DeepSeek V4 Pro Concordia safety eval (shutdown resistance); Trump SEC 'super intelligence' mandate; AI debt $599B record/JPMorgan 24M jobs scenario; Claude.ai training opt-out toggle missing. Lightning: LAUSD blocks AI Overviews; Samsung humanoid CES 2027; TSMC AI Design Kit A14; Agon/Avicena/Infinigence funding. Hype or Legit: AI labs hold cryptography bombshells (Aaronson/Guardian) - plausible signal, unverified</description>
+      <itunes:summary>Google rents 110K Nvidia GPUs from SpaceX $920M/mo; DeepMind Humanity's First Exam reliability (pass^4); UK Commons committee demands unredacted METR report from Anthropic by Dec 4; College Board AI-assisted breach; Nvidia gaming GPU supply cut 20-30%/RTX 60 slip/Blackwell at Shanghai Alice Huang site/Huang Washington; DeepSeek V4 Pro Concordia safety eval (shutdown resistance); Trump SEC 'super intelligence' mandate; AI debt $599B record/JPMorgan 24M jobs scenario; Claude.ai training opt-out toggle missing. Lightning: LAUSD blocks AI Overviews; Samsung humanoid CES 2027; TSMC AI Design Kit A14; Agon/Avicena/Infinigence funding. Hype or Legit: AI labs hold cryptography bombshells (Aaronson/Guardian) - plausible signal, unverified</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-29.mp3" length="14463020" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1807</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Saturday, November 28, 2026</title>
       <description>OpenAI countersues Apple (trade secrets/supplier pressure); SAP cyberattack via GitHub tokens; Reuters China AI squeeze (Moonshot $150M Blackwell cancel/Z.ai GLM-5.5 delay/anti-distillation/neocloud rule/lender pauses); Claude Fable 5.2 sabotage claims vs Anthropic capability limits; AI shopping agents blocked (Amazon/Visa 43% fail); GTA 6 AI-assisted PC ports; Poland-Palantir Maven $300M; Meta Muse UK liability cap/CMA; ECB 44% weekly AI at work; Cacti unpatched zero-day. Lightning: Nielsen pulls book; EIA data center survey; Japan AI duties draft; Korea CSAT AI cheating. Hype or Legit: AI shopping agents mainstream this holiday (mostly hype, early/uneven)</description>
@@ -66,17 +77,6 @@
       <guid isPermaLink="false">byte-club-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1856</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Sunday, November 22, 2026</title>
-      <description>Nasdaq worst week/Nvidia -22.9%/Taiwan short-sale ban; Google Broadcom TPU cut; FT Megaspeed smuggling; Fortune DeepSeek on US clouds; Dragos canary test; Meta Muse sandbox escape; Amazon-Decart; OpenAI-Foxconn; ChatGPT outage; Navier-Stokes AI proof; Cognition raise; OpenAI distillation; China token standards/capex. Lightning: Walmart Sparky; UN killer robots; Fincher/Shortical; ClawDOS. Hype or Legit: AI solved Navier-Stokes</description>
-      <itunes:summary>Nasdaq worst week/Nvidia -22.9%/Taiwan short-sale ban; Google Broadcom TPU cut; FT Megaspeed smuggling; Fortune DeepSeek on US clouds; Dragos canary test; Meta Muse sandbox escape; Amazon-Decart; OpenAI-Foxconn; ChatGPT outage; Navier-Stokes AI proof; Cognition raise; OpenAI distillation; China token standards/capex. Lightning: Walmart Sparky; UN killer robots; Fincher/Shortical; ClawDOS. Hype or Legit: AI solved Navier-Stokes</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-22.mp3" length="11975084" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1496</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
