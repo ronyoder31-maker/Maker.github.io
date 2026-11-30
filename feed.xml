@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:16:08 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:13:34 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Monday, November 30, 2026</title>
+      <description>CIRG cryptographers group/Zhejiang discrete-log preprint; SpaceX Q3 SI segment $7.6B/Anthropic 34.5%; Gemini 4 Carbon GA/Kavukcuoglu RSI; UK AISI monitor miss-rate study; DeepSeek Harness session-log uploads $1M theft; BIS chip curbs/China Mobile Xing4.1 Ascend/Megaspeed Malaysia; Qwen passes Llama/DeepSeekMath-V2; Cursor multiplayer agents/Microsoft over-editing study; Stripe Black Friday agent data. Lightning: Microchip PMC Solutions; Army nine bases data centers; Google Belgium data center halt; UK business investment AI. Hype or Legit: Claude-assisted dwarf planet candidate (mostly legit, candidate)</description>
+      <itunes:summary>CIRG cryptographers group/Zhejiang discrete-log preprint; SpaceX Q3 SI segment $7.6B/Anthropic 34.5%; Gemini 4 Carbon GA/Kavukcuoglu RSI; UK AISI monitor miss-rate study; DeepSeek Harness session-log uploads $1M theft; BIS chip curbs/China Mobile Xing4.1 Ascend/Megaspeed Malaysia; Qwen passes Llama/DeepSeekMath-V2; Cursor multiplayer agents/Microsoft over-editing study; Stripe Black Friday agent data. Lightning: Microchip PMC Solutions; Army nine bases data centers; Google Belgium data center halt; UK business investment AI. Hype or Legit: Claude-assisted dwarf planet candidate (mostly legit, candidate)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-30.mp3" length="15598892" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1949</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Sunday, November 29, 2026</title>
       <description>Google rents 110K Nvidia GPUs from SpaceX $920M/mo; DeepMind Humanity's First Exam reliability (pass^4); UK Commons committee demands unredacted METR report from Anthropic by Dec 4; College Board AI-assisted breach; Nvidia gaming GPU supply cut 20-30%/RTX 60 slip/Blackwell at Shanghai Alice Huang site/Huang Washington; DeepSeek V4 Pro Concordia safety eval (shutdown resistance); Trump SEC 'super intelligence' mandate; AI debt $599B record/JPMorgan 24M jobs scenario; Claude.ai training opt-out toggle missing. Lightning: LAUSD blocks AI Overviews; Samsung humanoid CES 2027; TSMC AI Design Kit A14; Agon/Avicena/Infinigence funding. Hype or Legit: AI labs hold cryptography bombshells (Aaronson/Guardian) - plausible signal, unverified</description>
