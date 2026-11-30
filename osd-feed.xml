@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:37:14 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:35:56 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Monday, November 30, 2026</title>
+      <description>Etherpad CVE-2026-114516 (exploited per Suriq; fix 3.3.3, Apache-2.0); Rapid-MLX 1.1.3 (Inkling 2 Mini 56-&gt;80 tok/s M5 Max, finetune); SenseNova U1.6 MLX builds; Linux 7.4-rc5 + kernel security-bug docs; AMD GAIA 0.27 (gaiacpp, MIT); NVDRIVER 0.1. Tool: rapid-mlx finetune. Quick: Cacti 1.2.32 patch status; OpenCSG Agentic-27B-V2 MLX; digiKam 9.2. Watch: Etherpad KEV, Cacti 1.2.32, M5 Pro repro of Rapid-MLX speedup.</description>
+      <itunes:summary>Etherpad CVE-2026-114516 (exploited per Suriq; fix 3.3.3, Apache-2.0); Rapid-MLX 1.1.3 (Inkling 2 Mini 56-&gt;80 tok/s M5 Max, finetune); SenseNova U1.6 MLX builds; Linux 7.4-rc5 + kernel security-bug docs; AMD GAIA 0.27 (gaiacpp, MIT); NVDRIVER 0.1. Tool: rapid-mlx finetune. Quick: Cacti 1.2.32 patch status; OpenCSG Agentic-27B-V2 MLX; digiKam 9.2. Watch: Etherpad KEV, Cacti 1.2.32, M5 Pro repro of Rapid-MLX speedup.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-30.mp3" length="8723564" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1090</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Sunday, November 29, 2026</title>
       <description>Malicious GGUF models on HF (Malspark; Mir2k/timdedid; gguf-radar MIT); Heretic archived (AGPL-3.0); Ollama 0.40.19 Inkling speedups (PR #19881); nanoattention 0.3.2 + MLX-Serve 26.11.4; SquashFS AI-patch friction. Tool: gguf-radar. Quick: OCRia-1 (custom license); Armbian Hyprland agentic desktop; FreeBSD 15.2-RC1; linux-refs. Watch: HF takedown of 5 repos, Heretic fork, Ollama next stable.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1267</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Monday, November 23, 2026</title>
-      <description>Ghostscript Upload2Shell CVE-2026-125396; uBlock Origin unpatched clickjacking chain; Dokploy compose-command injection (unpatched); mlx-dspark Inkling speedup (M4 Pro); KoboldCpp 1.125.1. Tool: localcode. Quick: qui 1.36.1; Apache Perl CVE-2026-116772; llama.cpp b12619 Hibiki; Linux 7.4-rc4. Watch: uBlock patch, Dokploy fix/CVE, Debian 12/Amazon Linux Ghostscript, mlx-vlm Inkling release.</description>
-      <itunes:summary>Ghostscript Upload2Shell CVE-2026-125396; uBlock Origin unpatched clickjacking chain; Dokploy compose-command injection (unpatched); mlx-dspark Inkling speedup (M4 Pro); KoboldCpp 1.125.1. Tool: localcode. Quick: qui 1.36.1; Apache Perl CVE-2026-116772; llama.cpp b12619 Hibiki; Linux 7.4-rc4. Watch: uBlock patch, Dokploy fix/CVE, Debian 12/Amazon Linux Ghostscript, mlx-vlm Inkling release.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-23.mp3" length="8948012" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1118</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
