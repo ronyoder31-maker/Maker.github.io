@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:35:56 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:36:52 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Tuesday, December 1, 2026</title>
+      <description>usb2shell CVE-2026-98232 (Linux USB root, fixed 6.6.158/6.12.112/6.18.54/7.2.8/7.3); Raspberry Pi OS daily images, no bundled browsers; Roc 0.1.0 (UPL-1.0); Phosphene 5.0.98/5.0.99 (MIT, Hailuo H3 compact, 64GB fit, license excludes EU/UK/KR/US); Gemma 3 12B MLX long-prompt RAM test; FujiKit (MIT). Tool: Device DAW 0.5.0 (AGPL-3.0, pre-alpha). Quick: llama.cpp b12856/b12864 Assisted-by commits; Omarchy 4.6-rc2; code.opensuse.org shutdown Dec 7; Fedora 46 DNF4 removal. Watch: distro fixes for CVE-2026-98232, Roc 0.1.1, Phosphene next release.</description>
+      <itunes:summary>usb2shell CVE-2026-98232 (Linux USB root, fixed 6.6.158/6.12.112/6.18.54/7.2.8/7.3); Raspberry Pi OS daily images, no bundled browsers; Roc 0.1.0 (UPL-1.0); Phosphene 5.0.98/5.0.99 (MIT, Hailuo H3 compact, 64GB fit, license excludes EU/UK/KR/US); Gemma 3 12B MLX long-prompt RAM test; FujiKit (MIT). Tool: Device DAW 0.5.0 (AGPL-3.0, pre-alpha). Quick: llama.cpp b12856/b12864 Assisted-by commits; Omarchy 4.6-rc2; code.opensuse.org shutdown Dec 7; Fedora 46 DNF4 removal. Watch: distro fixes for CVE-2026-98232, Roc 0.1.1, Phosphene next release.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-01.mp3" length="8431148" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1053</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Monday, November 30, 2026</title>
       <description>Etherpad CVE-2026-114516 (exploited per Suriq; fix 3.3.3, Apache-2.0); Rapid-MLX 1.1.3 (Inkling 2 Mini 56-&gt;80 tok/s M5 Max, finetune); SenseNova U1.6 MLX builds; Linux 7.4-rc5 + kernel security-bug docs; AMD GAIA 0.27 (gaiacpp, MIT); NVDRIVER 0.1. Tool: rapid-mlx finetune. Quick: Cacti 1.2.32 patch status; OpenCSG Agentic-27B-V2 MLX; digiKam 9.2. Watch: Etherpad KEV, Cacti 1.2.32, M5 Pro repro of Rapid-MLX speedup.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1158</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Tuesday, November 24, 2026</title>
-      <description>Ladybird alpha (BSD-2); Stalwart 1.2.0 Exchange protocols (AGPL); MONAI Label 0.8.6 CVE-2026-133968; Zstd 1.6.0 (CVE-2026-124851); MLX #4827/#4850 Metal kernel merges. Tool: MTPLX 2.13.2. Quick: XNU Linux; GLM-5.4 (weights not released); Firefox 161. Watch: MLX release tag, MONAI second traversal CVE, Stalwart Outlook tests, Ladybird alpha reports.</description>
-      <itunes:summary>Ladybird alpha (BSD-2); Stalwart 1.2.0 Exchange protocols (AGPL); MONAI Label 0.8.6 CVE-2026-133968; Zstd 1.6.0 (CVE-2026-124851); MLX #4827/#4850 Metal kernel merges. Tool: MTPLX 2.13.2. Quick: XNU Linux; GLM-5.4 (weights not released); Firefox 161. Watch: MLX release tag, MONAI second traversal CVE, Stalwart Outlook tests, Ladybird alpha reports.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-24.mp3" length="10143980" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1267</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
