@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:12:36 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:14:50 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Wednesday, December 2, 2026</title>
+      <description>GPT-6.2 Astra solves UK AISI Zero Energy cyber range (NCSC/Burnham/DWP); Google+Anthropic AI find 18-yr-old EDK II PXE UEFI flaw CVE-2026-97631; Huang 12-hour House interview/Mast/Khanna Vance claim/Lutnick to testify; Amazon Ergo 1.1T open-weight/GPT-6 Cyber on Bedrock/Amazon cuts; Nemotron 4/China Telecom Xing4.1/StepFun Step 5; OpenAI $20B round struggles/IPO H1 2027/Apple amended complaint Tang Tan; parents sue Google over Gemini in schools; iOS 27.3 Siri AI limits 320-&gt;20 (reported); Carlyle AI credit concentration/Hut 8 $7.2B lease. Lightning: Luma $900M Humain/Eon/Kernel/Tacit; Cacti/WP Rocket/Rejetto exploited; OpenRouter Google passes Anthropic; EU AI Act bans Dec 2. Hype or Legit: Gemini 4 + Molecule.one 31-day reaction (legit but narrower, preprint)</description>
+      <itunes:summary>GPT-6.2 Astra solves UK AISI Zero Energy cyber range (NCSC/Burnham/DWP); Google+Anthropic AI find 18-yr-old EDK II PXE UEFI flaw CVE-2026-97631; Huang 12-hour House interview/Mast/Khanna Vance claim/Lutnick to testify; Amazon Ergo 1.1T open-weight/GPT-6 Cyber on Bedrock/Amazon cuts; Nemotron 4/China Telecom Xing4.1/StepFun Step 5; OpenAI $20B round struggles/IPO H1 2027/Apple amended complaint Tang Tan; parents sue Google over Gemini in schools; iOS 27.3 Siri AI limits 320-&gt;20 (reported); Carlyle AI credit concentration/Hut 8 $7.2B lease. Lightning: Luma $900M Humain/Eon/Kernel/Tacit; Cacti/WP Rocket/Rejetto exploited; OpenRouter Google passes Anthropic; EU AI Act bans Dec 2. Hype or Legit: Gemini 4 + Molecule.one 31-day reaction (legit but narrower, preprint)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-02.mp3" length="15147692" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1893</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Tuesday, December 1, 2026</title>
       <description>Anthropic delays pretraining to Jan/Amodei five principles/14-day rule; OpenAI 'People must remain in control' perplexity caps; Anthropic lattice crypto papers (ML-KEM/ML-DSA)/Mark Chen memo; Apple v OpenAI 481 trade secrets/Tang Tan; Nvidia compliance (Fleet Intelligence, CCO)/Huang House briefing; UK DWP AI-enabled attack/Canada/FBI Countershift; Cursor -&gt; Grok Build; Siri AI news publisher deals; GPU rental slide/CoreWeave $4.3B loan/Crux AI; China legged-robot export controls; Chrome libxslt zero-day/Cacti/PolinRider/WP Rocket. Lightning: Nuvacore $2.2B; Google AI-training opt-out; MediaTek custom chip; Eero Enterprise. Hype or Legit: AI labs can break internet encryption (mostly hype, legit signal)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1956</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Wednesday, November 25, 2026</title>
-      <description>Anthropic Siren sandbox test; OpenAI GPT-6 protein design; Dell Q3/AI backlog + Asia chip rout/Anthropic below IPO price; Microsoft Code Red; Talkie/Australia Digital Duty of Care/NY AI toy ban; Tidal AI music ban; Huawei verdict; NCSC AI attacks/VMware/Check Point/FinCEN/MONAI KEV; SpaceX-Tesla merger talks. Lightning: Tenth Circuit AI filings; Baidu ERNIE 5.5 Flash; Claude Install as app; NHS EDITH. Hype or Legit: Claude VP != VNP proof (plausible, pending review)</description>
-      <itunes:summary>Anthropic Siren sandbox test; OpenAI GPT-6 protein design; Dell Q3/AI backlog + Asia chip rout/Anthropic below IPO price; Microsoft Code Red; Talkie/Australia Digital Duty of Care/NY AI toy ban; Tidal AI music ban; Huawei verdict; NCSC AI attacks/VMware/Check Point/FinCEN/MONAI KEV; SpaceX-Tesla merger talks. Lightning: Tenth Circuit AI filings; Baidu ERNIE 5.5 Flash; Claude Install as app; NHS EDITH. Hype or Legit: Claude VP != VNP proof (plausible, pending review)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-25.mp3" length="15595244" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1949</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
