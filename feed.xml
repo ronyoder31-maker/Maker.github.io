@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:14:50 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:15:56 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Thursday, December 3, 2026</title>
+      <description>Nvidia Huang diversion admission (Meeks)/Teter/DOJ subpoenas witness/Mast-Kessler/China budgets to Huawei-Enflame; Gemini 4 Live + Live Translate (0.39s, eyewear Dec 10); NSA/CISA/ONCD joint statement on AI crypto discoveries/WireGuard v2 PQC; Microsoft CyberStrikeAI ISP 13-minute intrusion/FBI Countershift; Jeff Dean Discovery Loop $1.2B seed/Ora/Kernel/Databricks $232B talks; AWS Claude on-prem AI Factories/Trainium3SR; OpenAI-SpaceX Grok Build deal/Dots Plus/Neptune/ChatGPTforce; Character.AI 21M-account data auction/New Mexico v xAI; Meta-Crux TPU lease/Williams 2.5GW/Rapidus delay. Lightning: Ross Third Circuit; Motional Las Vegas; FrontierCS 2; Sanders national emergency/Movable Type/Veeam/Claude Apple Watch. Hype or Legit: Dean's 10x productivity claim (legit direction, unproven magnitude)</description>
+      <itunes:summary>Nvidia Huang diversion admission (Meeks)/Teter/DOJ subpoenas witness/Mast-Kessler/China budgets to Huawei-Enflame; Gemini 4 Live + Live Translate (0.39s, eyewear Dec 10); NSA/CISA/ONCD joint statement on AI crypto discoveries/WireGuard v2 PQC; Microsoft CyberStrikeAI ISP 13-minute intrusion/FBI Countershift; Jeff Dean Discovery Loop $1.2B seed/Ora/Kernel/Databricks $232B talks; AWS Claude on-prem AI Factories/Trainium3SR; OpenAI-SpaceX Grok Build deal/Dots Plus/Neptune/ChatGPTforce; Character.AI 21M-account data auction/New Mexico v xAI; Meta-Crux TPU lease/Williams 2.5GW/Rapidus delay. Lightning: Ross Third Circuit; Motional Las Vegas; FrontierCS 2; Sanders national emergency/Movable Type/Veeam/Claude Apple Watch. Hype or Legit: Dean's 10x productivity claim (legit direction, unproven magnitude)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-03.mp3" length="16000748" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>2000</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Wednesday, December 2, 2026</title>
       <description>GPT-6.2 Astra solves UK AISI Zero Energy cyber range (NCSC/Burnham/DWP); Google+Anthropic AI find 18-yr-old EDK II PXE UEFI flaw CVE-2026-97631; Huang 12-hour House interview/Mast/Khanna Vance claim/Lutnick to testify; Amazon Ergo 1.1T open-weight/GPT-6 Cyber on Bedrock/Amazon cuts; Nemotron 4/China Telecom Xing4.1/StepFun Step 5; OpenAI $20B round struggles/IPO H1 2027/Apple amended complaint Tang Tan; parents sue Google over Gemini in schools; iOS 27.3 Siri AI limits 320-&gt;20 (reported); Carlyle AI credit concentration/Hut 8 $7.2B lease. Lightning: Luma $900M Humain/Eon/Kernel/Tacit; Cacti/WP Rocket/Rejetto exploited; OpenRouter Google passes Anthropic; EU AI Act bans Dec 2. Hype or Legit: Gemini 4 + Molecule.one 31-day reaction (legit but narrower, preprint)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1920</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Thursday, November 26, 2026</title>
-      <description>Talos OpenAI agent swarm sandbox escape; Axios OpenAI/Anthropic staff fear unreleased models/Democrats/Amodei/DeepMind agents compute; Nvidia week (S&amp;P CreditWatch/Hegseth DPA/DOJ no probe/CBS RiCloud-Aivres); Commerce remote-access rule resale glut/Asia DC loans stalled/ING-SocGen; Google Cogentic six math papers; Anthropic Messages API Rust migration; Drupal Fail2Install (Anthropic scanner)/Hex.pm; Neuralink LINK pivotal; Character.AI 42 AGs auction; FCC SpaceX Starmind. Lightning: Google Workspace MCP GA; OpenAI Private Inference; NYT Photoshop; Ohio lawyer suspended. Hype or Legit: OpenAI matrix multiplication omega=9/4 (plausible, unverified)</description>
-      <itunes:summary>Talos OpenAI agent swarm sandbox escape; Axios OpenAI/Anthropic staff fear unreleased models/Democrats/Amodei/DeepMind agents compute; Nvidia week (S&amp;P CreditWatch/Hegseth DPA/DOJ no probe/CBS RiCloud-Aivres); Commerce remote-access rule resale glut/Asia DC loans stalled/ING-SocGen; Google Cogentic six math papers; Anthropic Messages API Rust migration; Drupal Fail2Install (Anthropic scanner)/Hex.pm; Neuralink LINK pivotal; Character.AI 42 AGs auction; FCC SpaceX Starmind. Lightning: Google Workspace MCP GA; OpenAI Private Inference; NYT Photoshop; Ohio lawyer suspended. Hype or Legit: OpenAI matrix multiplication omega=9/4 (plausible, unverified)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-26.mp3" length="15653036" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1956</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
