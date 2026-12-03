@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:37:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:37:25 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Thursday, December 3, 2026</title>
+      <description>Flint 1.1 (Recursive, Apache-2.0, 39.8B MoE, Ollama 24GB 4-bit fits 64GB, vendor benchmarks); Django 6.1.4/6.0.11/5.2.20 (CVE-2026-124827 RasterField RCE, CVE-2026-132092 SQLi); OpenSSL 4.1.1/4.0.4/3.5.10 (16 CVEs, CVE-2026-123780); Mastodon 5.0 (AGPL-3.0); FreeBSD STA EUR 464k. Tool: ippon (Apache-2.0, MLX decision models). Quick: Rustls 0.23.47; WireGuard PSK/v2 note; GameMaker adopts Godot AI policy; llama.cpp b12938 Ergo support. Watch: Ubuntu/Rocky OpenSSL fixes, Django follow-ups, independent Flint/ippon M5 Pro numbers.</description>
+      <itunes:summary>Flint 1.1 (Recursive, Apache-2.0, 39.8B MoE, Ollama 24GB 4-bit fits 64GB, vendor benchmarks); Django 6.1.4/6.0.11/5.2.20 (CVE-2026-124827 RasterField RCE, CVE-2026-132092 SQLi); OpenSSL 4.1.1/4.0.4/3.5.10 (16 CVEs, CVE-2026-123780); Mastodon 5.0 (AGPL-3.0); FreeBSD STA EUR 464k. Tool: ippon (Apache-2.0, MLX decision models). Quick: Rustls 0.23.47; WireGuard PSK/v2 note; GameMaker adopts Godot AI policy; llama.cpp b12938 Ergo support. Watch: Ubuntu/Rocky OpenSSL fixes, Django follow-ups, independent Flint/ippon M5 Pro numbers.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-03.mp3" length="8780588" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1097</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Wednesday, December 2, 2026</title>
       <description>Amazon Ergo (custom open-weights license, 626GB MXFP4, no 64GB fit); Granite Docling V2 500M MLX (Apache-2.0) + mlx-vlm 0.8.2; Ai2 Olmicro (Apache-2.0); Rejetto HFS CVE-2026-61500 (GPL-3.0, KEV); Heretic community fork (AGPL-3.0); Linux 7.5 in-kernel QUIC. Tool: ty 1.0 (MIT). Quick: Debian Inference Portal/Inferact; Linux 5.10/5.15 EOL; Cacti 1.2.32 still unreleased; CUDA-Oxide 0.5. Watch: Cacti 1.2.32, Ai2 Beyond the Model releases, Granite Docling MLX tests.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>978</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Thursday, November 26, 2026</title>
-      <description>MLX 0.32.5 (Metal qmv/NAX kernels, sliding-window attn); Raon-1 mini (Apache-2.0, official MLX NVFP4 ~18.7GB, fits 64GB); rustling (Inkling 2 Mini Rust engine); Marathon Local (free, license unstated, vendor benchmarks); KosmicKrisp replaces MoltenVK; NFS2ROOT CVE-2026-99362. Tool: WePocketModel1.0-4B-MLX. Quick: Drupal Fail2Install KEV; GeoServer exploitation probes; Ubuntu NoisyTCP patch lag; mj-mlx beta. Watch: Marathon/Raon independent numbers, Ubuntu NoisyTCP fix, Drupal KEV deadline Nov 27.</description>
-      <itunes:summary>MLX 0.32.5 (Metal qmv/NAX kernels, sliding-window attn); Raon-1 mini (Apache-2.0, official MLX NVFP4 ~18.7GB, fits 64GB); rustling (Inkling 2 Mini Rust engine); Marathon Local (free, license unstated, vendor benchmarks); KosmicKrisp replaces MoltenVK; NFS2ROOT CVE-2026-99362. Tool: WePocketModel1.0-4B-MLX. Quick: Drupal Fail2Install KEV; GeoServer exploitation probes; Ubuntu NoisyTCP patch lag; mj-mlx beta. Watch: Marathon/Raon independent numbers, Ubuntu NoisyTCP fix, Drupal KEV deadline Nov 27.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-26.mp3" length="8750252" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1093</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
