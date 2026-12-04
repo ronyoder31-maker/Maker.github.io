@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:37:25 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:35:25 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Friday, December 4, 2026</title>
+      <description>Qwen4-35B-A3B (Apache-2.0; GGUF Q6_K 51GB/29GB resident, Ollama qwen4, oMLX); MiniCPM5-15B-A2.5B (Apache-2.0); Prelude 9B (OpenEuroLLM, Apache-2.0 base); Linux netfilter conntrack CVE-2026-139281; CubeCart 6.8.7 GHSA-86w8-pwv3-4vph (exploited); Tailscale 1.106 ML-KEM hybrid. Tool: Sushi (beamivalice, MIT per README; Qwen3.8-Flash-Next 2.75bpw 64GB). Quick: Molmo 3; MiniMax-M4 weights not yet released; NixOS 26.11; Lemonade 2026.49 HRX Loom. Watch: mlx-lm Qwen4 support, distro netfilter fixes, independent Qwen4 M5 Pro numbers.</description>
+      <itunes:summary>Qwen4-35B-A3B (Apache-2.0; GGUF Q6_K 51GB/29GB resident, Ollama qwen4, oMLX); MiniCPM5-15B-A2.5B (Apache-2.0); Prelude 9B (OpenEuroLLM, Apache-2.0 base); Linux netfilter conntrack CVE-2026-139281; CubeCart 6.8.7 GHSA-86w8-pwv3-4vph (exploited); Tailscale 1.106 ML-KEM hybrid. Tool: Sushi (beamivalice, MIT per README; Qwen3.8-Flash-Next 2.75bpw 64GB). Quick: Molmo 3; MiniMax-M4 weights not yet released; NixOS 26.11; Lemonade 2026.49 HRX Loom. Watch: mlx-lm Qwen4 support, distro netfilter fixes, independent Qwen4 M5 Pro numbers.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-04.mp3" length="8199788" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1024</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Thursday, December 3, 2026</title>
       <description>Flint 1.1 (Recursive, Apache-2.0, 39.8B MoE, Ollama 24GB 4-bit fits 64GB, vendor benchmarks); Django 6.1.4/6.0.11/5.2.20 (CVE-2026-124827 RasterField RCE, CVE-2026-132092 SQLi); OpenSSL 4.1.1/4.0.4/3.5.10 (16 CVEs, CVE-2026-123780); Mastodon 5.0 (AGPL-3.0); FreeBSD STA EUR 464k. Tool: ippon (Apache-2.0, MLX decision models). Quick: Rustls 0.23.47; WireGuard PSK/v2 note; GameMaker adopts Godot AI policy; llama.cpp b12938 Ergo support. Watch: Ubuntu/Rocky OpenSSL fixes, Django follow-ups, independent Flint/ippon M5 Pro numbers.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1044</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Friday, November 27, 2026</title>
-      <description>oMLX 0.8.4 (Inkling 2 Mini speedups, vendor M5 Ultra numbers, 10.2GB SSD experts); Raon-1 mini Xylolabs MLX 4/8-bit (19.9/30.6GB, fits 64GB); Linux 7.5 AI agent skills (Levin) + networking maintainer; LXD CVE-2026-135382 (9.9); n8n sandbox escape (fixed 2.49.2/3.4.0); Qt WebEngine Brotli CVE-2026-111497. Tool: brush 0.5.0. Quick: MONAI Label 0.8.8 RCE; Omarchy 4.6-rc1; rdna-boosts blog caution; Drupal KEV deadline Nov 27. Watch: oMLX M5 Pro/Max numbers, LXD/Incus exploit details, Torvalds on agent skills.</description>
-      <itunes:summary>oMLX 0.8.4 (Inkling 2 Mini speedups, vendor M5 Ultra numbers, 10.2GB SSD experts); Raon-1 mini Xylolabs MLX 4/8-bit (19.9/30.6GB, fits 64GB); Linux 7.5 AI agent skills (Levin) + networking maintainer; LXD CVE-2026-135382 (9.9); n8n sandbox escape (fixed 2.49.2/3.4.0); Qt WebEngine Brotli CVE-2026-111497. Tool: brush 0.5.0. Quick: MONAI Label 0.8.8 RCE; Omarchy 4.6-rc1; rdna-boosts blog caution; Drupal KEV deadline Nov 27. Watch: oMLX M5 Pro/Max numbers, LXD/Incus exploit details, Torvalds on agent skills.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-27.mp3" length="7831340" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>978</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
