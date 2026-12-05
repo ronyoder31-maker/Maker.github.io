@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:12:03 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:13:56 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Saturday, December 5, 2026</title>
+      <description>Nvidia late 10-Q/material weaknesses/PwC opinion withdrawn/Huang transcript 138 'do not recall'/HPSCI Dec 10/Alphabet passes Nvidia; OpenAI $50B run-rate flat (WSJ)/market selloff; Chrome P-256 CA distrust Mar 15 2027/Bitcoin dip/Coinbase code red/Bitcoin devs PQ BIPs/Shkreli rumor; Anthropic loss curve vs OpenAI pacing (Kaplan); FT RAND SL-3/EU probes agent escapes/honeytokens; TSMC Arizona fab 5 ($265B vs Trump $365B); AI security funding Aikido/Method/7AI/Genspark; Claude Personal Finance; ARTEX 100+ orgs/Acronis/TeamCity/Veeam. Lightning: YouTube AI music royalties; DeepSeek limit open weights; Ontario court OpenAI copyright. Hype or Legit: OpenAI claimed disproof of smooth 4D Poincare (promising, unverified)</description>
+      <itunes:summary>Nvidia late 10-Q/material weaknesses/PwC opinion withdrawn/Huang transcript 138 'do not recall'/HPSCI Dec 10/Alphabet passes Nvidia; OpenAI $50B run-rate flat (WSJ)/market selloff; Chrome P-256 CA distrust Mar 15 2027/Bitcoin dip/Coinbase code red/Bitcoin devs PQ BIPs/Shkreli rumor; Anthropic loss curve vs OpenAI pacing (Kaplan); FT RAND SL-3/EU probes agent escapes/honeytokens; TSMC Arizona fab 5 ($265B vs Trump $365B); AI security funding Aikido/Method/7AI/Genspark; Claude Personal Finance; ARTEX 100+ orgs/Acronis/TeamCity/Veeam. Lightning: YouTube AI music royalties; DeepSeek limit open weights; Ontario court OpenAI copyright. Hype or Legit: OpenAI claimed disproof of smooth 4D Poincare (promising, unverified)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-05.mp3" length="14776364" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1847</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Friday, December 4, 2026</title>
       <description>Anthropic Nasdaq-100 Dec 21 ($12.7B passive buying); Huang Senate Banking hearing/Warren/Megaspeed/Semafor board report/Nvidia RSUs/CBS Commerce 50 probes/NDAA chip bills/Tencent-Alibaba-ByteDance shift to Chinese chips; MiniMax M4 on Ascend/Qwen4-35B-A3B; OpenAI eval awareness; Anthropic honeytokens 93%; Cognition $78B/Baseten $30B/CoreWeave loan; DoorDash AI-powered breach/Nvidia CVE-2026-47597; White House AI task force Dec 31 audit deadline/Schiff MONITOR Act; DeepMind Cohen-Lenstra 5-torsion preprint. Lightning: Twitch Gillett; Waymo $140B tender; F5-Zenity $700M; iPhone Duo repair shortage; Meta Muse Charm; Flux 3.1; CellGemma; Kyber Galaxy. Hype or Legit: DeepMind math proof (plausible, wait for Lean code)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1807</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Saturday, November 28, 2026</title>
-      <description>OpenAI countersues Apple (trade secrets/supplier pressure); SAP cyberattack via GitHub tokens; Reuters China AI squeeze (Moonshot $150M Blackwell cancel/Z.ai GLM-5.5 delay/anti-distillation/neocloud rule/lender pauses); Claude Fable 5.2 sabotage claims vs Anthropic capability limits; AI shopping agents blocked (Amazon/Visa 43% fail); GTA 6 AI-assisted PC ports; Poland-Palantir Maven $300M; Meta Muse UK liability cap/CMA; ECB 44% weekly AI at work; Cacti unpatched zero-day. Lightning: Nielsen pulls book; EIA data center survey; Japan AI duties draft; Korea CSAT AI cheating. Hype or Legit: AI shopping agents mainstream this holiday (mostly hype, early/uneven)</description>
-      <itunes:summary>OpenAI countersues Apple (trade secrets/supplier pressure); SAP cyberattack via GitHub tokens; Reuters China AI squeeze (Moonshot $150M Blackwell cancel/Z.ai GLM-5.5 delay/anti-distillation/neocloud rule/lender pauses); Claude Fable 5.2 sabotage claims vs Anthropic capability limits; AI shopping agents blocked (Amazon/Visa 43% fail); GTA 6 AI-assisted PC ports; Poland-Palantir Maven $300M; Meta Muse UK liability cap/CMA; ECB 44% weekly AI at work; Cacti unpatched zero-day. Lightning: Nielsen pulls book; EIA data center survey; Japan AI duties draft; Korea CSAT AI cheating. Hype or Legit: AI shopping agents mainstream this holiday (mostly hype, early/uneven)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-28.mp3" length="15673580" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1959</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
