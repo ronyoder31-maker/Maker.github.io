@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:35:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:35:38 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Saturday, December 5, 2026</title>
+      <description>oMLX 0.8.5 (Apache-2.0; Qwen4 support, Transformers engine, affine8 KV); Qwen4-35B-A3B on 64GB M5 Pro field notes (69.8 tok/s, 31GB 4-bit, mlx-lm PR 2140 draft); OpenEMR exploited (VulnCheck, GPL-3.0, fix 8.5.0); Bald linker (MIT, vendor benchmarks); Granite Speech TurboCTC MLX + LivePortrait-MLX. Tool: Weavon 0.2.0 (MIT/Apache-2.0). Quick: Thunderbird Technologies Corp rename; Wine 12.0-rc1; Weblate GHSA-q2qw critical; Wasmtime Cranelift GHSA-wpp4 critical. Watch: mlx-lm Qwen4 PRs, OpenEMR KEV, Bald independent benchmarks.</description>
+      <itunes:summary>oMLX 0.8.5 (Apache-2.0; Qwen4 support, Transformers engine, affine8 KV); Qwen4-35B-A3B on 64GB M5 Pro field notes (69.8 tok/s, 31GB 4-bit, mlx-lm PR 2140 draft); OpenEMR exploited (VulnCheck, GPL-3.0, fix 8.5.0); Bald linker (MIT, vendor benchmarks); Granite Speech TurboCTC MLX + LivePortrait-MLX. Tool: Weavon 0.2.0 (MIT/Apache-2.0). Quick: Thunderbird Technologies Corp rename; Wine 12.0-rc1; Weblate GHSA-q2qw critical; Wasmtime Cranelift GHSA-wpp4 critical. Watch: mlx-lm Qwen4 PRs, OpenEMR KEV, Bald independent benchmarks.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-05.mp3" length="8023724" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1002</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Friday, December 4, 2026</title>
       <description>Qwen4-35B-A3B (Apache-2.0; GGUF Q6_K 51GB/29GB resident, Ollama qwen4, oMLX); MiniCPM5-15B-A2.5B (Apache-2.0); Prelude 9B (OpenEuroLLM, Apache-2.0 base); Linux netfilter conntrack CVE-2026-139281; CubeCart 6.8.7 GHSA-86w8-pwv3-4vph (exploited); Tailscale 1.106 ML-KEM hybrid. Tool: Sushi (beamivalice, MIT per README; Qwen3.8-Flash-Next 2.75bpw 64GB). Quick: Molmo 3; MiniMax-M4 weights not yet released; NixOS 26.11; Lemonade 2026.49 HRX Loom. Watch: mlx-lm Qwen4 support, distro netfilter fixes, independent Qwen4 M5 Pro numbers.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1211</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Saturday, November 28, 2026</title>
-      <description>llama.cpp v1.1.0 (Inkling 2 family, audio models, Llama Chat; 64GB fit notes); Drupal CVE-2026-136716 (incomplete installer fix, exploited); Convex agent skills telemetry/remote scripts (issue #64); Wine 11.23 ARM64 macOS; NetProjects Qwen3.8-27B Pi LayerFit 2.5-bit MLX (11.5GB); GigaChat 4 37B MLX community build (21.1GB, caveats). Tool: Prospero 0.22.0. Quick: RabbitMQ GHSA-w4p7 (low); GeoServer KEV; systemd 263-rc1 Rust; Glossbeam. Watch: Convex response, Linux 7.4-rc5, Wine macOS reports.</description>
-      <itunes:summary>llama.cpp v1.1.0 (Inkling 2 family, audio models, Llama Chat; 64GB fit notes); Drupal CVE-2026-136716 (incomplete installer fix, exploited); Convex agent skills telemetry/remote scripts (issue #64); Wine 11.23 ARM64 macOS; NetProjects Qwen3.8-27B Pi LayerFit 2.5-bit MLX (11.5GB); GigaChat 4 37B MLX community build (21.1GB, caveats). Tool: Prospero 0.22.0. Quick: RabbitMQ GHSA-w4p7 (low); GeoServer KEV; systemd 263-rc1 Rust; Glossbeam. Watch: Convex response, Linux 7.4-rc5, Wine macOS reports.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-28.mp3" length="8359916" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1044</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
