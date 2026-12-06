@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:13:56 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:13:14 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Sunday, December 6, 2026</title>
+      <description>Anthropic+OpenAI joint crypto statement (H1 2027 migration)/Google-Mozilla/Bitcoin devs; Apollo v OpenAI evaluator access (Chen rebuttal/Nightingale); FBI advisory 5 agentic offensive frameworks (ARTEX 7,596 consoles/Storm-0940/Vapor Panda/Swiss); AWS MadPot 800% AI-exploit rise/94 actions 12.7 min; SpaceX $51.3B Apollo GPU lease 8.28%/bond issuance forecast/OECD/Semafor $3T; OpenAI $50B flat/Friar ads $3B one-day/GPT-6.2 billing/Anthropic-Fortune two-horse; Nvidia shareholder suits/SoftBank SkyVault/Congress Blackwell probe; MI6 Metreweli self-improving AI; Pebble Index 01 ring; CISA KEV PingIDM/Azure APIM Dec 7/Veeam/TeamCity. Lightning: Tencent Hunyuan HY 2.0; first all-AI feature film; Google $17B Wyoming; Brazil fines Google YouTube AI doctors. Hype or Legit: MI6 'self-improving AI imminent' (direction legit, imminent unproven)</description>
+      <itunes:summary>Anthropic+OpenAI joint crypto statement (H1 2027 migration)/Google-Mozilla/Bitcoin devs; Apollo v OpenAI evaluator access (Chen rebuttal/Nightingale); FBI advisory 5 agentic offensive frameworks (ARTEX 7,596 consoles/Storm-0940/Vapor Panda/Swiss); AWS MadPot 800% AI-exploit rise/94 actions 12.7 min; SpaceX $51.3B Apollo GPU lease 8.28%/bond issuance forecast/OECD/Semafor $3T; OpenAI $50B flat/Friar ads $3B one-day/GPT-6.2 billing/Anthropic-Fortune two-horse; Nvidia shareholder suits/SoftBank SkyVault/Congress Blackwell probe; MI6 Metreweli self-improving AI; Pebble Index 01 ring; CISA KEV PingIDM/Azure APIM Dec 7/Veeam/TeamCity. Lightning: Tencent Hunyuan HY 2.0; first all-AI feature film; Google $17B Wyoming; Brazil fines Google YouTube AI doctors. Hype or Legit: MI6 'self-improving AI imminent' (direction legit, imminent unproven)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-06.mp3" length="14846636" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1855</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Saturday, December 5, 2026</title>
       <description>Nvidia late 10-Q/material weaknesses/PwC opinion withdrawn/Huang transcript 138 'do not recall'/HPSCI Dec 10/Alphabet passes Nvidia; OpenAI $50B run-rate flat (WSJ)/market selloff; Chrome P-256 CA distrust Mar 15 2027/Bitcoin dip/Coinbase code red/Bitcoin devs PQ BIPs/Shkreli rumor; Anthropic loss curve vs OpenAI pacing (Kaplan); FT RAND SL-3/EU probes agent escapes/honeytokens; TSMC Arizona fab 5 ($265B vs Trump $365B); AI security funding Aikido/Method/7AI/Genspark; Claude Personal Finance; ARTEX 100+ orgs/Acronis/TeamCity/Veeam. Lightning: YouTube AI music royalties; DeepSeek limit open weights; Ontario court OpenAI copyright. Hype or Legit: OpenAI claimed disproof of smooth 4D Poincare (promising, unverified)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1949</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Sunday, November 29, 2026</title>
-      <description>Google rents 110K Nvidia GPUs from SpaceX $920M/mo; DeepMind Humanity's First Exam reliability (pass^4); UK Commons committee demands unredacted METR report from Anthropic by Dec 4; College Board AI-assisted breach; Nvidia gaming GPU supply cut 20-30%/RTX 60 slip/Blackwell at Shanghai Alice Huang site/Huang Washington; DeepSeek V4 Pro Concordia safety eval (shutdown resistance); Trump SEC 'super intelligence' mandate; AI debt $599B record/JPMorgan 24M jobs scenario; Claude.ai training opt-out toggle missing. Lightning: LAUSD blocks AI Overviews; Samsung humanoid CES 2027; TSMC AI Design Kit A14; Agon/Avicena/Infinigence funding. Hype or Legit: AI labs hold cryptography bombshells (Aaronson/Guardian) - plausible signal, unverified</description>
-      <itunes:summary>Google rents 110K Nvidia GPUs from SpaceX $920M/mo; DeepMind Humanity's First Exam reliability (pass^4); UK Commons committee demands unredacted METR report from Anthropic by Dec 4; College Board AI-assisted breach; Nvidia gaming GPU supply cut 20-30%/RTX 60 slip/Blackwell at Shanghai Alice Huang site/Huang Washington; DeepSeek V4 Pro Concordia safety eval (shutdown resistance); Trump SEC 'super intelligence' mandate; AI debt $599B record/JPMorgan 24M jobs scenario; Claude.ai training opt-out toggle missing. Lightning: LAUSD blocks AI Overviews; Samsung humanoid CES 2027; TSMC AI Design Kit A14; Agon/Avicena/Infinigence funding. Hype or Legit: AI labs hold cryptography bombshells (Aaronson/Guardian) - plausible signal, unverified</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-11-29.mp3" length="14463020" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1807</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
