@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:39:14 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:37:33 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Monday, December 7, 2026</title>
+      <description>pnpm CVE-2026-145650 + LiteLLM CVE-2026-145672 + Shibboleth/OpenSAML CVE-2026-145755 (CVE records Dec 6, fixes earlier); oMLX 0.8.6rc1 (Apache-2.0; DFlash Qwen4, vendor Ultra numbers); Strata (MIT, trending #1, Mac guide new, no Qwen4/M5 Pro data); Arrosam looped Qwen4 1M-context build (Apache-2.0, unverified at 1M). Tool: OpenWorker (MIT, open beta). Quick: Linux 7.4-rc6; Moose 1.0 (GPL-3.0+); open MT7601U firmware (GPL-2.0+exc); CodeIgniter 4.7.7 SQLi. Watch: oMLX 0.8.6 stable/M5 Pro DFlash, OpenSAML distro updates, Strata Qwen4 on Mac.</description>
+      <itunes:summary>pnpm CVE-2026-145650 + LiteLLM CVE-2026-145672 + Shibboleth/OpenSAML CVE-2026-145755 (CVE records Dec 6, fixes earlier); oMLX 0.8.6rc1 (Apache-2.0; DFlash Qwen4, vendor Ultra numbers); Strata (MIT, trending #1, Mac guide new, no Qwen4/M5 Pro data); Arrosam looped Qwen4 1M-context build (Apache-2.0, unverified at 1M). Tool: OpenWorker (MIT, open beta). Quick: Linux 7.4-rc6; Moose 1.0 (GPL-3.0+); open MT7601U firmware (GPL-2.0+exc); CodeIgniter 4.7.7 SQLi. Watch: oMLX 0.8.6 stable/M5 Pro DFlash, OpenSAML distro updates, Strata Qwen4 on Mac.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-07.mp3" length="7890284" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>986</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Sunday, December 6, 2026</title>
       <description>Rapid-MLX 1.1.5 (Apache-2.0; Qwen4 speedups, --ssd-offload 32-&gt;20GB, --loop 3, vendor numbers); FLUNG 8B (BFL, CC BY-NC 4.0, language flow model, research only); llamafile 0.10.7 (Apache-2.0; llama.cpp 0.8, chat heap overflow fix, Agentfile); mlx-vlm 0.8.3 + Ollama 0.40.22-rc0 + HF note mlx-lm Qwen4 pending; FreeBSD 15.2-RC2 (9 advisories, release ~1 week late); Vino vs Synaptics patents (no license file). Tool: Unsloth (Apache-2.0/AGPL-3.0). Quick: Omarchy 4.6; Mistral Vibe; Jani Nikula leaves Intel. Watch: code.opensuse.org shutdown Dec 7, mlx-lm Qwen4 PRs.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1053</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Monday, November 30, 2026</title>
-      <description>Etherpad CVE-2026-114516 (exploited per Suriq; fix 3.3.3, Apache-2.0); Rapid-MLX 1.1.3 (Inkling 2 Mini 56-&gt;80 tok/s M5 Max, finetune); SenseNova U1.6 MLX builds; Linux 7.4-rc5 + kernel security-bug docs; AMD GAIA 0.27 (gaiacpp, MIT); NVDRIVER 0.1. Tool: rapid-mlx finetune. Quick: Cacti 1.2.32 patch status; OpenCSG Agentic-27B-V2 MLX; digiKam 9.2. Watch: Etherpad KEV, Cacti 1.2.32, M5 Pro repro of Rapid-MLX speedup.</description>
-      <itunes:summary>Etherpad CVE-2026-114516 (exploited per Suriq; fix 3.3.3, Apache-2.0); Rapid-MLX 1.1.3 (Inkling 2 Mini 56-&gt;80 tok/s M5 Max, finetune); SenseNova U1.6 MLX builds; Linux 7.4-rc5 + kernel security-bug docs; AMD GAIA 0.27 (gaiacpp, MIT); NVDRIVER 0.1. Tool: rapid-mlx finetune. Quick: Cacti 1.2.32 patch status; OpenCSG Agentic-27B-V2 MLX; digiKam 9.2. Watch: Etherpad KEV, Cacti 1.2.32, M5 Pro repro of Rapid-MLX speedup.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-11-30.mp3" length="8723564" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1090</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
