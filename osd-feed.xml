@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:37:33 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:37:11 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Tuesday, December 8, 2026</title>
+      <description>Cohere Transcribe 2 (Apache-2.0, 2B + Nano 450M, mlx-audio/Handy, vendor WER); Linux CVE-2026-143532 TCP port hijack (fixed 6.1.194/6.6.164/6.12.121/6.18.67/7.3.8) + CVE-2026-139281 distro status; Magnitude 0.3.20 (Apache-2.0, M5 Pro 48GB vendor numbers); Qwen4 Mac status (Ollama qwen4, mlx-lm last release Oct 16); QEMU AI policy + security scope. Tool: gvx v0.36 (Apache-2.0). Quick: FastFlowLM NPU backend open; Ollama 0.40.22-rc0; Linux 7.4-rc6. Watch: distro fixes for both CVEs, Ollama 0.40.22 stable, mlx-lm release.</description>
+      <itunes:summary>Cohere Transcribe 2 (Apache-2.0, 2B + Nano 450M, mlx-audio/Handy, vendor WER); Linux CVE-2026-143532 TCP port hijack (fixed 6.1.194/6.6.164/6.12.121/6.18.67/7.3.8) + CVE-2026-139281 distro status; Magnitude 0.3.20 (Apache-2.0, M5 Pro 48GB vendor numbers); Qwen4 Mac status (Ollama qwen4, mlx-lm last release Oct 16); QEMU AI policy + security scope. Tool: gvx v0.36 (Apache-2.0). Quick: FastFlowLM NPU backend open; Ollama 0.40.22-rc0; Linux 7.4-rc6. Watch: distro fixes for both CVEs, Ollama 0.40.22 stable, mlx-lm release.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-08.mp3" length="8270444" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1033</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Monday, December 7, 2026</title>
       <description>pnpm CVE-2026-145650 + LiteLLM CVE-2026-145672 + Shibboleth/OpenSAML CVE-2026-145755 (CVE records Dec 6, fixes earlier); oMLX 0.8.6rc1 (Apache-2.0; DFlash Qwen4, vendor Ultra numbers); Strata (MIT, trending #1, Mac guide new, no Qwen4/M5 Pro data); Arrosam looped Qwen4 1M-context build (Apache-2.0, unverified at 1M). Tool: OpenWorker (MIT, open beta). Quick: Linux 7.4-rc6; Moose 1.0 (GPL-3.0+); open MT7601U firmware (GPL-2.0+exc); CodeIgniter 4.7.7 SQLi. Watch: oMLX 0.8.6 stable/M5 Pro DFlash, OpenSAML distro updates, Strata Qwen4 on Mac.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1024</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Tuesday, December 1, 2026</title>
-      <description>usb2shell CVE-2026-98232 (Linux USB root, fixed 6.6.158/6.12.112/6.18.54/7.2.8/7.3); Raspberry Pi OS daily images, no bundled browsers; Roc 0.1.0 (UPL-1.0); Phosphene 5.0.98/5.0.99 (MIT, Hailuo H3 compact, 64GB fit, license excludes EU/UK/KR/US); Gemma 3 12B MLX long-prompt RAM test; FujiKit (MIT). Tool: Device DAW 0.5.0 (AGPL-3.0, pre-alpha). Quick: llama.cpp b12856/b12864 Assisted-by commits; Omarchy 4.6-rc2; code.opensuse.org shutdown Dec 7; Fedora 46 DNF4 removal. Watch: distro fixes for CVE-2026-98232, Roc 0.1.1, Phosphene next release.</description>
-      <itunes:summary>usb2shell CVE-2026-98232 (Linux USB root, fixed 6.6.158/6.12.112/6.18.54/7.2.8/7.3); Raspberry Pi OS daily images, no bundled browsers; Roc 0.1.0 (UPL-1.0); Phosphene 5.0.98/5.0.99 (MIT, Hailuo H3 compact, 64GB fit, license excludes EU/UK/KR/US); Gemma 3 12B MLX long-prompt RAM test; FujiKit (MIT). Tool: Device DAW 0.5.0 (AGPL-3.0, pre-alpha). Quick: llama.cpp b12856/b12864 Assisted-by commits; Omarchy 4.6-rc2; code.opensuse.org shutdown Dec 7; Fedora 46 DNF4 removal. Watch: distro fixes for CVE-2026-98232, Roc 0.1.1, Phosphene next release.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-01.mp3" length="8431148" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1053</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
