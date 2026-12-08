@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:16:02 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:11:14 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Tuesday, December 8, 2026</title>
+      <description>Nasdaq selloff Dec 7 (NVDA -5.7%, ANT -8.2%)/Amodei no unilateral pause; Nvidia Teter transcript contradicts Huang/Mellanox clauses; Tesla-SpaceX merger talks end; Interoperable Context consortium (Nvidia/MS/OpenAI/Notion); GitHub Copilot Fusion GA; Anthropic social-science Claude Code RCT; Blue Origin $10B at $140B; security (NHN Cloud GPU-driver breach/HashiCorp CI keys/Exchange zero-day KEV Dec 10/TeamViewer CVSS 10); California Assure Act/UK under-16 ban May 26 2027. Lightning: Jane Street-CoreWeave $3B; NYT-Letterboxd $330M; AMD-Robotec.ai; LG Energy cyberattack; Cognition Devin Red Teaming; Cohere Transcribe 2; Nemotron-Cascade NeurIPS. Hype or Legit: Alpöge Claude abc/Vojta claim (statements-only Lean files, wait for proofs)</description>
+      <itunes:summary>Nasdaq selloff Dec 7 (NVDA -5.7%, ANT -8.2%)/Amodei no unilateral pause; Nvidia Teter transcript contradicts Huang/Mellanox clauses; Tesla-SpaceX merger talks end; Interoperable Context consortium (Nvidia/MS/OpenAI/Notion); GitHub Copilot Fusion GA; Anthropic social-science Claude Code RCT; Blue Origin $10B at $140B; security (NHN Cloud GPU-driver breach/HashiCorp CI keys/Exchange zero-day KEV Dec 10/TeamViewer CVSS 10); California Assure Act/UK under-16 ban May 26 2027. Lightning: Jane Street-CoreWeave $3B; NYT-Letterboxd $330M; AMD-Robotec.ai; LG Energy cyberattack; Cognition Devin Red Teaming; Cohere Transcribe 2; Nemotron-Cascade NeurIPS. Hype or Legit: Alpöge Claude abc/Vojta claim (statements-only Lean files, wait for proofs)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-08.mp3" length="16019756" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>2002</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Monday, December 7, 2026</title>
       <description>NSA weighs clearances/first-look rule for AI crypto research (Reuters)/Axios NSA vets &amp; pulls back models/Italy ACN/Tufekci; Blanche no evidence Nvidia-Huang/DOJ FARA probe Alice Huang/H200 shell OEMs claim/Warren; Anthropic refuses UK Parliament unredacted METR report; Apple App Store for AI agents (Gurman)/Gemini Siri on Nvidia chips; Amazon FAR-1 62B robotics model 500 robots; DeepMind Formal Papers 27,939 Lean/Tencent Hy4 65 open problems; Exchange zero-day CVE-2026-145693/CISA KEV Azure APIM+PingIDM Dec 7/TeamCity/Veeam/OpenEMR; Oracle shareholder suit $2B/Foxconn Nov +49%; Nadella cost-to-outcome; MiniMax MSA2/local models essay. Lightning: Anything shuts down; OCBC blocks Meta Muse; Black Forest Labs $300M; Grok Build multiplayer agents. Hype or Legit: Tencent Hy4 65 open problems (legit release, unverified headline)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1893</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Tuesday, December 1, 2026</title>
-      <description>Anthropic delays pretraining to Jan/Amodei five principles/14-day rule; OpenAI 'People must remain in control' perplexity caps; Anthropic lattice crypto papers (ML-KEM/ML-DSA)/Mark Chen memo; Apple v OpenAI 481 trade secrets/Tang Tan; Nvidia compliance (Fleet Intelligence, CCO)/Huang House briefing; UK DWP AI-enabled attack/Canada/FBI Countershift; Cursor -&gt; Grok Build; Siri AI news publisher deals; GPU rental slide/CoreWeave $4.3B loan/Crux AI; China legged-robot export controls; Chrome libxslt zero-day/Cacti/PolinRider/WP Rocket. Lightning: Nuvacore $2.2B; Google AI-training opt-out; MediaTek custom chip; Eero Enterprise. Hype or Legit: AI labs can break internet encryption (mostly hype, legit signal)</description>
-      <itunes:summary>Anthropic delays pretraining to Jan/Amodei five principles/14-day rule; OpenAI 'People must remain in control' perplexity caps; Anthropic lattice crypto papers (ML-KEM/ML-DSA)/Mark Chen memo; Apple v OpenAI 481 trade secrets/Tang Tan; Nvidia compliance (Fleet Intelligence, CCO)/Huang House briefing; UK DWP AI-enabled attack/Canada/FBI Countershift; Cursor -&gt; Grok Build; Siri AI news publisher deals; GPU rental slide/CoreWeave $4.3B loan/Crux AI; China legged-robot export controls; Chrome libxslt zero-day/Cacti/PolinRider/WP Rocket. Lightning: Nuvacore $2.2B; Google AI-training opt-out; MediaTek custom chip; Eero Enterprise. Hype or Legit: AI labs can break internet encryption (mostly hype, legit signal)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-01.mp3" length="14161388" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1770</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
