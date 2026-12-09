@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:11:14 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:12:02 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Wednesday, December 9, 2026</title>
+      <description>UK AISI Kimi K3.1 Pro matches Mythos 5 on cyber ranges (open-weight gap); Anthropic cryptanalysis usage ban/P-256 browser distrust/NSA restrictions; Poincare 4D exotic sphere two Lean proofs verified by MIT Sutherland; CrowdStrike Apereo CAS AI-assisted campaign/Unit 42 531 domains index.md git exfil/Patch Tuesday 1,329 + OpenAI-found .NET RCE; Brad Smith frontier AI law H1 2027/Amodei California ASSURE Act/White House cyber roundtable Dec 9; Megaspeed Shao superseding indictment/Nvidia GINS team; NYT v SpaceXSI Grok; OpenAI update-aware reasoning (40 of 500k); Nano Banana 3/Meta Muse Ember 1.1; Viktor $100M/Mecka $126M/Datology $100M/Lightcap Exponential. Lightning: OpenRouter State of AI; CIA briefs AI labs; EU DMA AWS+Azure gatekeepers/EU product liability; California AB 1609. Hype or Legit: Brad Smith "AI slipping beyond our control" (legit direction, overstated wording)</description>
+      <itunes:summary>UK AISI Kimi K3.1 Pro matches Mythos 5 on cyber ranges (open-weight gap); Anthropic cryptanalysis usage ban/P-256 browser distrust/NSA restrictions; Poincare 4D exotic sphere two Lean proofs verified by MIT Sutherland; CrowdStrike Apereo CAS AI-assisted campaign/Unit 42 531 domains index.md git exfil/Patch Tuesday 1,329 + OpenAI-found .NET RCE; Brad Smith frontier AI law H1 2027/Amodei California ASSURE Act/White House cyber roundtable Dec 9; Megaspeed Shao superseding indictment/Nvidia GINS team; NYT v SpaceXSI Grok; OpenAI update-aware reasoning (40 of 500k); Nano Banana 3/Meta Muse Ember 1.1; Viktor $100M/Mecka $126M/Datology $100M/Lightcap Exponential. Lightning: OpenRouter State of AI; CIA briefs AI labs; EU DMA AWS+Azure gatekeepers/EU product liability; California AB 1609. Hype or Legit: Brad Smith "AI slipping beyond our control" (legit direction, overstated wording)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-09.mp3" length="15038252" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1879</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Tuesday, December 8, 2026</title>
       <description>Nasdaq selloff Dec 7 (NVDA -5.7%, ANT -8.2%)/Amodei no unilateral pause; Nvidia Teter transcript contradicts Huang/Mellanox clauses; Tesla-SpaceX merger talks end; Interoperable Context consortium (Nvidia/MS/OpenAI/Notion); GitHub Copilot Fusion GA; Anthropic social-science Claude Code RCT; Blue Origin $10B at $140B; security (NHN Cloud GPU-driver breach/HashiCorp CI keys/Exchange zero-day KEV Dec 10/TeamViewer CVSS 10); California Assure Act/UK under-16 ban May 26 2027. Lightning: Jane Street-CoreWeave $3B; NYT-Letterboxd $330M; AMD-Robotec.ai; LG Energy cyberattack; Cognition Devin Red Teaming; Cohere Transcribe 2; Nemotron-Cascade NeurIPS. Hype or Legit: Alpöge Claude abc/Vojta claim (statements-only Lean files, wait for proofs)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>2000</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Wednesday, December 2, 2026</title>
-      <description>GPT-6.2 Astra solves UK AISI Zero Energy cyber range (NCSC/Burnham/DWP); Google+Anthropic AI find 18-yr-old EDK II PXE UEFI flaw CVE-2026-97631; Huang 12-hour House interview/Mast/Khanna Vance claim/Lutnick to testify; Amazon Ergo 1.1T open-weight/GPT-6 Cyber on Bedrock/Amazon cuts; Nemotron 4/China Telecom Xing4.1/StepFun Step 5; OpenAI $20B round struggles/IPO H1 2027/Apple amended complaint Tang Tan; parents sue Google over Gemini in schools; iOS 27.3 Siri AI limits 320-&gt;20 (reported); Carlyle AI credit concentration/Hut 8 $7.2B lease. Lightning: Luma $900M Humain/Eon/Kernel/Tacit; Cacti/WP Rocket/Rejetto exploited; OpenRouter Google passes Anthropic; EU AI Act bans Dec 2. Hype or Legit: Gemini 4 + Molecule.one 31-day reaction (legit but narrower, preprint)</description>
-      <itunes:summary>GPT-6.2 Astra solves UK AISI Zero Energy cyber range (NCSC/Burnham/DWP); Google+Anthropic AI find 18-yr-old EDK II PXE UEFI flaw CVE-2026-97631; Huang 12-hour House interview/Mast/Khanna Vance claim/Lutnick to testify; Amazon Ergo 1.1T open-weight/GPT-6 Cyber on Bedrock/Amazon cuts; Nemotron 4/China Telecom Xing4.1/StepFun Step 5; OpenAI $20B round struggles/IPO H1 2027/Apple amended complaint Tang Tan; parents sue Google over Gemini in schools; iOS 27.3 Siri AI limits 320-&gt;20 (reported); Carlyle AI credit concentration/Hut 8 $7.2B lease. Lightning: Luma $900M Humain/Eon/Kernel/Tacit; Cacti/WP Rocket/Rejetto exploited; OpenRouter Google passes Anthropic; EU AI Act bans Dec 2. Hype or Legit: Gemini 4 + Molecule.one 31-day reaction (legit but narrower, preprint)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-02.mp3" length="15147692" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1893</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
