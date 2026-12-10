@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:12:02 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:08:33 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Thursday, December 10, 2026</title>
+      <description>Nvidia 10-Q (11 risk factors/controls/H200 $2.4B &amp; $0.4B charge/neocloud purchase guarantees/$1 Huang salary 8-K/Kress $20M)/Huang HPSCI classified Dec 10 2pm ET/Megaspeed MSS-NYT/Supermicro whistleblower suit/Culpium AWS-MSFT/NDAA AI Overwatch-Chip Security-MATCH/ASML; Google Gemini agent global + minis (Claude/OpenAI models, Axios/CNBC)/Anthropic Explore+M365 default/Gartner agents $67B; Broadcom Q4 $35.4B AI $22.3B +245%/$20B buyback; neocloud stress (Nscale pause Monarch WV for Anthropic, Anyscale deal cancelled, Lambda round passed, BI capex cut $1.27T to $755B); Magic lays off third/rejects $10B for alignment (Longrun); Hawley data center moratorium/Pew AI attitudes; AP 17+ states unemployment sites AI-enabled attacks/State Dept SHIFTS/Hargreaves Lansdown/.NET exploited/Kodak microfilm. Lightning: UK CMA Meta WhatsApp agents; Exa $500M at $7B; OpenAI Dots outbound calls; Apple v EU fine + Adobe guide miss; Muse Ember 1.1 price; Samsung-Modexus $14.5B/Intel CPU shortage; NYT Anthropic ECC cost/Grubbs essay. Hype or Legit: Claude-found dwarf planet candidate TESS TNO-2 (legit as candidate)</description>
+      <itunes:summary>Nvidia 10-Q (11 risk factors/controls/H200 $2.4B &amp; $0.4B charge/neocloud purchase guarantees/$1 Huang salary 8-K/Kress $20M)/Huang HPSCI classified Dec 10 2pm ET/Megaspeed MSS-NYT/Supermicro whistleblower suit/Culpium AWS-MSFT/NDAA AI Overwatch-Chip Security-MATCH/ASML; Google Gemini agent global + minis (Claude/OpenAI models, Axios/CNBC)/Anthropic Explore+M365 default/Gartner agents $67B; Broadcom Q4 $35.4B AI $22.3B +245%/$20B buyback; neocloud stress (Nscale pause Monarch WV for Anthropic, Anyscale deal cancelled, Lambda round passed, BI capex cut $1.27T to $755B); Magic lays off third/rejects $10B for alignment (Longrun); Hawley data center moratorium/Pew AI attitudes; AP 17+ states unemployment sites AI-enabled attacks/State Dept SHIFTS/Hargreaves Lansdown/.NET exploited/Kodak microfilm. Lightning: UK CMA Meta WhatsApp agents; Exa $500M at $7B; OpenAI Dots outbound calls; Apple v EU fine + Adobe guide miss; Muse Ember 1.1 price; Samsung-Modexus $14.5B/Intel CPU shortage; NYT Anthropic ECC cost/Grubbs essay. Hype or Legit: Claude-found dwarf planet candidate TESS TNO-2 (legit as candidate)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-10.mp3" length="13531628" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1691</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Wednesday, December 9, 2026</title>
       <description>UK AISI Kimi K3.1 Pro matches Mythos 5 on cyber ranges (open-weight gap); Anthropic cryptanalysis usage ban/P-256 browser distrust/NSA restrictions; Poincare 4D exotic sphere two Lean proofs verified by MIT Sutherland; CrowdStrike Apereo CAS AI-assisted campaign/Unit 42 531 domains index.md git exfil/Patch Tuesday 1,329 + OpenAI-found .NET RCE; Brad Smith frontier AI law H1 2027/Amodei California ASSURE Act/White House cyber roundtable Dec 9; Megaspeed Shao superseding indictment/Nvidia GINS team; NYT v SpaceXSI Grok; OpenAI update-aware reasoning (40 of 500k); Nano Banana 3/Meta Muse Ember 1.1; Viktor $100M/Mecka $126M/Datology $100M/Lightcap Exponential. Lightning: OpenRouter State of AI; CIA briefs AI labs; EU DMA AWS+Azure gatekeepers/EU product liability; California AB 1609. Hype or Legit: Brad Smith "AI slipping beyond our control" (legit direction, overstated wording)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1661</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Thursday, December 3, 2026</title>
-      <description>Nvidia Huang diversion admission (Meeks)/Teter/DOJ subpoenas witness/Mast-Kessler/China budgets to Huawei-Enflame; Gemini 4 Live + Live Translate (0.39s, eyewear Dec 10); NSA/CISA/ONCD joint statement on AI crypto discoveries/WireGuard v2 PQC; Microsoft CyberStrikeAI ISP 13-minute intrusion/FBI Countershift; Jeff Dean Discovery Loop $1.2B seed/Ora/Kernel/Databricks $232B talks; AWS Claude on-prem AI Factories/Trainium3SR; OpenAI-SpaceX Grok Build deal/Dots Plus/Neptune/ChatGPTforce; Character.AI 21M-account data auction/New Mexico v xAI; Meta-Crux TPU lease/Williams 2.5GW/Rapidus delay. Lightning: Ross Third Circuit; Motional Las Vegas; FrontierCS 2; Sanders national emergency/Movable Type/Veeam/Claude Apple Watch. Hype or Legit: Dean's 10x productivity claim (legit direction, unproven magnitude)</description>
-      <itunes:summary>Nvidia Huang diversion admission (Meeks)/Teter/DOJ subpoenas witness/Mast-Kessler/China budgets to Huawei-Enflame; Gemini 4 Live + Live Translate (0.39s, eyewear Dec 10); NSA/CISA/ONCD joint statement on AI crypto discoveries/WireGuard v2 PQC; Microsoft CyberStrikeAI ISP 13-minute intrusion/FBI Countershift; Jeff Dean Discovery Loop $1.2B seed/Ora/Kernel/Databricks $232B talks; AWS Claude on-prem AI Factories/Trainium3SR; OpenAI-SpaceX Grok Build deal/Dots Plus/Neptune/ChatGPTforce; Character.AI 21M-account data auction/New Mexico v xAI; Meta-Crux TPU lease/Williams 2.5GW/Rapidus delay. Lightning: Ross Third Circuit; Motional Las Vegas; FrontierCS 2; Sanders national emergency/Movable Type/Veeam/Claude Apple Watch. Hype or Legit: Dean's 10x productivity claim (legit direction, unproven magnitude)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-03.mp3" length="16000748" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>2000</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
