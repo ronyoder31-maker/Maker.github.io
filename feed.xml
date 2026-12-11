@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:08:33 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:10:59 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Friday, December 11, 2026</title>
+      <description>NemesIIS mass exploitation (Huntress 3,000+ servers/2,724 orgs, Artex, machineKey, emergency IIS patch CVE-2026-105519)/F5 BIG-IP APM + AI Guardrails SSRF, Cisco SEG root RCE, Fortinet FortiManager 9.6 exploited; Anthropic working paper Model 7 AECI 186.32, 69% of 216 scenarios &gt;300 by 2028; Claude Duet leaves preview 150+ countries/$500 weekly credit thru Jan 8/Team default Dec 17; Huang HPSCI classified 'poor judgement', Nvidia to retain ownership of systems at regional clouds (Fleet Intelligence); House rejects NDAA 197-224 stalling MATCH/AI Overwatch/Chip Security, China countermeasures, TRACE Act H.R. 11301 KYC open-weight; Nscale Monarch halt/Musk 'already here'/CoreWeave Nebius Caterpillar fall/Rowan Stampede ERCOT; DeepMind AlphaFold Kinome 150M predictions; Getty loses UK appeal v Stability; Rogo $400M, Conduct $100M, Runlayer $90M. Lightning: orjson five unpatched flaws; Zyphra ZAYA1.5-8B-Diffusion; Salesforce-Noma $1.7B report; Apple HomeView 27.3 chatbots. Hype or Legit: Anthropic '69% chance' framing (grid share, not probability)</description>
+      <itunes:summary>NemesIIS mass exploitation (Huntress 3,000+ servers/2,724 orgs, Artex, machineKey, emergency IIS patch CVE-2026-105519)/F5 BIG-IP APM + AI Guardrails SSRF, Cisco SEG root RCE, Fortinet FortiManager 9.6 exploited; Anthropic working paper Model 7 AECI 186.32, 69% of 216 scenarios &gt;300 by 2028; Claude Duet leaves preview 150+ countries/$500 weekly credit thru Jan 8/Team default Dec 17; Huang HPSCI classified 'poor judgement', Nvidia to retain ownership of systems at regional clouds (Fleet Intelligence); House rejects NDAA 197-224 stalling MATCH/AI Overwatch/Chip Security, China countermeasures, TRACE Act H.R. 11301 KYC open-weight; Nscale Monarch halt/Musk 'already here'/CoreWeave Nebius Caterpillar fall/Rowan Stampede ERCOT; DeepMind AlphaFold Kinome 150M predictions; Getty loses UK appeal v Stability; Rogo $400M, Conduct $100M, Runlayer $90M. Lightning: orjson five unpatched flaws; Zyphra ZAYA1.5-8B-Diffusion; Salesforce-Noma $1.7B report; Apple HomeView 27.3 chatbots. Hype or Legit: Anthropic '69% chance' framing (grid share, not probability)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-11.mp3" length="14524268" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1815</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Thursday, December 10, 2026</title>
       <description>Nvidia 10-Q (11 risk factors/controls/H200 $2.4B &amp; $0.4B charge/neocloud purchase guarantees/$1 Huang salary 8-K/Kress $20M)/Huang HPSCI classified Dec 10 2pm ET/Megaspeed MSS-NYT/Supermicro whistleblower suit/Culpium AWS-MSFT/NDAA AI Overwatch-Chip Security-MATCH/ASML; Google Gemini agent global + minis (Claude/OpenAI models, Axios/CNBC)/Anthropic Explore+M365 default/Gartner agents $67B; Broadcom Q4 $35.4B AI $22.3B +245%/$20B buyback; neocloud stress (Nscale pause Monarch WV for Anthropic, Anyscale deal cancelled, Lambda round passed, BI capex cut $1.27T to $755B); Magic lays off third/rejects $10B for alignment (Longrun); Hawley data center moratorium/Pew AI attitudes; AP 17+ states unemployment sites AI-enabled attacks/State Dept SHIFTS/Hargreaves Lansdown/.NET exploited/Kodak microfilm. Lightning: UK CMA Meta WhatsApp agents; Exa $500M at $7B; OpenAI Dots outbound calls; Apple v EU fine + Adobe guide miss; Muse Ember 1.1 price; Samsung-Modexus $14.5B/Intel CPU shortage; NYT Anthropic ECC cost/Grubbs essay. Hype or Legit: Claude-found dwarf planet candidate TESS TNO-2 (legit as candidate)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1847</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Friday, December 4, 2026</title>
-      <description>Anthropic Nasdaq-100 Dec 21 ($12.7B passive buying); Huang Senate Banking hearing/Warren/Megaspeed/Semafor board report/Nvidia RSUs/CBS Commerce 50 probes/NDAA chip bills/Tencent-Alibaba-ByteDance shift to Chinese chips; MiniMax M4 on Ascend/Qwen4-35B-A3B; OpenAI eval awareness; Anthropic honeytokens 93%; Cognition $78B/Baseten $30B/CoreWeave loan; DoorDash AI-powered breach/Nvidia CVE-2026-47597; White House AI task force Dec 31 audit deadline/Schiff MONITOR Act; DeepMind Cohen-Lenstra 5-torsion preprint. Lightning: Twitch Gillett; Waymo $140B tender; F5-Zenity $700M; iPhone Duo repair shortage; Meta Muse Charm; Flux 3.1; CellGemma; Kyber Galaxy. Hype or Legit: DeepMind math proof (plausible, wait for Lean code)</description>
-      <itunes:summary>Anthropic Nasdaq-100 Dec 21 ($12.7B passive buying); Huang Senate Banking hearing/Warren/Megaspeed/Semafor board report/Nvidia RSUs/CBS Commerce 50 probes/NDAA chip bills/Tencent-Alibaba-ByteDance shift to Chinese chips; MiniMax M4 on Ascend/Qwen4-35B-A3B; OpenAI eval awareness; Anthropic honeytokens 93%; Cognition $78B/Baseten $30B/CoreWeave loan; DoorDash AI-powered breach/Nvidia CVE-2026-47597; White House AI task force Dec 31 audit deadline/Schiff MONITOR Act; DeepMind Cohen-Lenstra 5-torsion preprint. Lightning: Twitch Gillett; Waymo $140B tender; F5-Zenity $700M; iPhone Duo repair shortage; Meta Muse Charm; Flux 3.1; CellGemma; Kyber Galaxy. Hype or Legit: DeepMind math proof (plausible, wait for Lean code)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-04.mp3" length="13288748" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1661</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
