@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:10:59 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:10:25 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Saturday, December 12, 2026</title>
+      <description>OpenAI GPT-6.3 Astra (persistent 24h mode, native audio-video, Critical cyber rating, stop-and-ask lapses 29.3% vs 17.4%, $8/$40, 3x limits)/WSJ OpenAI Q4 business miss 42%, ~$50B ARR flat, IPO H1 2027, Ive device to 2027, Shanghai unit; Anthropic risk update AI R&amp;D 'uncertain', pretraining delayed to Jan, 14-day wait, Claude Duet Team Dec 17; Newsom EO N-16-26 shutoff/RSI metrics/crypto; Nvidia stock erases Huang rally ($125.57), CBS Commerce bottleneck, Lutnick-Bessent Dec 17, Waters letter, lease-and-own model; CrowdStrike Vapor Panda 290 orgs/200 prompts/DeepSeek, Maryland BEACON emergency, Infrawatch 80 sites, NemesIIS patch + machine keys; GitLab hidden agent instructions; Swiss Re Waymo 220.7M miles (-95.2% injury claims); funding (Discovery Loop $1.2B seed reported, Rogo $400M, Genspark $275M, Iconiq $5.66B fund, DeepSeek STAR IPO plan). Lightning: Midjourney V9; Gemini glasses $395/$449; Cerebras Inkling 2 Small 2,000 tok/s; Copyright Office appointment provision in stopgap bill. Hype or Legit: Astra '10x cheaper' coding claim (legit direction, magnitude vendor-reported)</description>
+      <itunes:summary>OpenAI GPT-6.3 Astra (persistent 24h mode, native audio-video, Critical cyber rating, stop-and-ask lapses 29.3% vs 17.4%, $8/$40, 3x limits)/WSJ OpenAI Q4 business miss 42%, ~$50B ARR flat, IPO H1 2027, Ive device to 2027, Shanghai unit; Anthropic risk update AI R&amp;D 'uncertain', pretraining delayed to Jan, 14-day wait, Claude Duet Team Dec 17; Newsom EO N-16-26 shutoff/RSI metrics/crypto; Nvidia stock erases Huang rally ($125.57), CBS Commerce bottleneck, Lutnick-Bessent Dec 17, Waters letter, lease-and-own model; CrowdStrike Vapor Panda 290 orgs/200 prompts/DeepSeek, Maryland BEACON emergency, Infrawatch 80 sites, NemesIIS patch + machine keys; GitLab hidden agent instructions; Swiss Re Waymo 220.7M miles (-95.2% injury claims); funding (Discovery Loop $1.2B seed reported, Rogo $400M, Genspark $275M, Iconiq $5.66B fund, DeepSeek STAR IPO plan). Lightning: Midjourney V9; Gemini glasses $395/$449; Cerebras Inkling 2 Small 2,000 tok/s; Copyright Office appointment provision in stopgap bill. Hype or Legit: Astra '10x cheaper' coding claim (legit direction, magnitude vendor-reported)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-12.mp3" length="16030508" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>2003</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Friday, December 11, 2026</title>
       <description>NemesIIS mass exploitation (Huntress 3,000+ servers/2,724 orgs, Artex, machineKey, emergency IIS patch CVE-2026-105519)/F5 BIG-IP APM + AI Guardrails SSRF, Cisco SEG root RCE, Fortinet FortiManager 9.6 exploited; Anthropic working paper Model 7 AECI 186.32, 69% of 216 scenarios &gt;300 by 2028; Claude Duet leaves preview 150+ countries/$500 weekly credit thru Jan 8/Team default Dec 17; Huang HPSCI classified 'poor judgement', Nvidia to retain ownership of systems at regional clouds (Fleet Intelligence); House rejects NDAA 197-224 stalling MATCH/AI Overwatch/Chip Security, China countermeasures, TRACE Act H.R. 11301 KYC open-weight; Nscale Monarch halt/Musk 'already here'/CoreWeave Nebius Caterpillar fall/Rowan Stampede ERCOT; DeepMind AlphaFold Kinome 150M predictions; Getty loses UK appeal v Stability; Rogo $400M, Conduct $100M, Runlayer $90M. Lightning: orjson five unpatched flaws; Zyphra ZAYA1.5-8B-Diffusion; Salesforce-Noma $1.7B report; Apple HomeView 27.3 chatbots. Hype or Legit: Anthropic '69% chance' framing (grid share, not probability)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1855</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Saturday, December 5, 2026</title>
-      <description>Nvidia late 10-Q/material weaknesses/PwC opinion withdrawn/Huang transcript 138 'do not recall'/HPSCI Dec 10/Alphabet passes Nvidia; OpenAI $50B run-rate flat (WSJ)/market selloff; Chrome P-256 CA distrust Mar 15 2027/Bitcoin dip/Coinbase code red/Bitcoin devs PQ BIPs/Shkreli rumor; Anthropic loss curve vs OpenAI pacing (Kaplan); FT RAND SL-3/EU probes agent escapes/honeytokens; TSMC Arizona fab 5 ($265B vs Trump $365B); AI security funding Aikido/Method/7AI/Genspark; Claude Personal Finance; ARTEX 100+ orgs/Acronis/TeamCity/Veeam. Lightning: YouTube AI music royalties; DeepSeek limit open weights; Ontario court OpenAI copyright. Hype or Legit: OpenAI claimed disproof of smooth 4D Poincare (promising, unverified)</description>
-      <itunes:summary>Nvidia late 10-Q/material weaknesses/PwC opinion withdrawn/Huang transcript 138 'do not recall'/HPSCI Dec 10/Alphabet passes Nvidia; OpenAI $50B run-rate flat (WSJ)/market selloff; Chrome P-256 CA distrust Mar 15 2027/Bitcoin dip/Coinbase code red/Bitcoin devs PQ BIPs/Shkreli rumor; Anthropic loss curve vs OpenAI pacing (Kaplan); FT RAND SL-3/EU probes agent escapes/honeytokens; TSMC Arizona fab 5 ($265B vs Trump $365B); AI security funding Aikido/Method/7AI/Genspark; Claude Personal Finance; ARTEX 100+ orgs/Acronis/TeamCity/Veeam. Lightning: YouTube AI music royalties; DeepSeek limit open weights; Ontario court OpenAI copyright. Hype or Legit: OpenAI claimed disproof of smooth 4D Poincare (promising, unverified)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-05.mp3" length="14776364" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1847</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
