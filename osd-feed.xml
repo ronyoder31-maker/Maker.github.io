@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:38:20 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:37:12 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Saturday, December 12, 2026</title>
+      <description>Home Assistant 2026.12.2 orjson/meteorjson fix (Apache-2.0; Nabu Casa remote access disabled, core/supervised no update); Ollama 0.40.22 MLX conversation paging (MIT; DeepSeek V4.1 Flash 300GB no fit); MTPLX 3.0/3.0.1 (Apache-2.0 + attribution, vendor M5 Max/Ultra numbers, 64GB Optimized Speed 26GiB); Inkling 2 Mini Base (Apache-2.0, research base, NVIDIA-only card); PostHog breach Dec 6-8 (MIT outside ee, 329 AI keys). Tool: Crush 1.0 (FSL-1.1-MIT). Quick: Cosmopolitan 5.0 (ISC); OpenWrt support policy; Ideogram 4.6 dev (weights NC &lt;$1M); Unsloth Qwen4 MLX 4-bit. Watch: HA core/supervised fix, orjson replacements, MTPLX M5 Pro numbers.</description>
+      <itunes:summary>Home Assistant 2026.12.2 orjson/meteorjson fix (Apache-2.0; Nabu Casa remote access disabled, core/supervised no update); Ollama 0.40.22 MLX conversation paging (MIT; DeepSeek V4.1 Flash 300GB no fit); MTPLX 3.0/3.0.1 (Apache-2.0 + attribution, vendor M5 Max/Ultra numbers, 64GB Optimized Speed 26GiB); Inkling 2 Mini Base (Apache-2.0, research base, NVIDIA-only card); PostHog breach Dec 6-8 (MIT outside ee, 329 AI keys). Tool: Crush 1.0 (FSL-1.1-MIT). Quick: Cosmopolitan 5.0 (ISC); OpenWrt support policy; Ideogram 4.6 dev (weights NC &lt;$1M); Unsloth Qwen4 MLX 4-bit. Watch: HA core/supervised fix, orjson replacements, MTPLX M5 Pro numbers.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-12.mp3" length="9381356" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1172</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Friday, December 11, 2026</title>
       <description>orjson five unpatched flaws (Trail of Bits/OpenAI, CVE-2026-111182, meteorjson fork, Apache/MIT/MPL); GitLab hidden AI-context block 19.2+ (MR 280416 rewording); Rapid-MLX 1.1.6/1.1.7 (Apache-2.0, agent setup + background service, adaptive-looped Qwen4 31.3GB fits 64GB); Grafana O11y-1 Flash + Gavel-1 Flash/Nano (Apache-2.0); ZAYA1.5-8B-Diffusion (Apache-2.0, no Mac path); TranscribePsy2 (Apache-2.0, research/education). Tool: Nanbeige4.3-3B (Apache-2.0, Ollama q6_k). Quick: Red Hat Lightwell 1,000 vulns; Godot 4.8; Linux 7.5 Apple M4/M5 DT. Watch: orjson patch/meteorjson adoption, GitLab MR merge/opt-out, mlx-lm still v0.32.2.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1087</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Saturday, December 5, 2026</title>
-      <description>oMLX 0.8.5 (Apache-2.0; Qwen4 support, Transformers engine, affine8 KV); Qwen4-35B-A3B on 64GB M5 Pro field notes (69.8 tok/s, 31GB 4-bit, mlx-lm PR 2140 draft); OpenEMR exploited (VulnCheck, GPL-3.0, fix 8.5.0); Bald linker (MIT, vendor benchmarks); Granite Speech TurboCTC MLX + LivePortrait-MLX. Tool: Weavon 0.2.0 (MIT/Apache-2.0). Quick: Thunderbird Technologies Corp rename; Wine 12.0-rc1; Weblate GHSA-q2qw critical; Wasmtime Cranelift GHSA-wpp4 critical. Watch: mlx-lm Qwen4 PRs, OpenEMR KEV, Bald independent benchmarks.</description>
-      <itunes:summary>oMLX 0.8.5 (Apache-2.0; Qwen4 support, Transformers engine, affine8 KV); Qwen4-35B-A3B on 64GB M5 Pro field notes (69.8 tok/s, 31GB 4-bit, mlx-lm PR 2140 draft); OpenEMR exploited (VulnCheck, GPL-3.0, fix 8.5.0); Bald linker (MIT, vendor benchmarks); Granite Speech TurboCTC MLX + LivePortrait-MLX. Tool: Weavon 0.2.0 (MIT/Apache-2.0). Quick: Thunderbird Technologies Corp rename; Wine 12.0-rc1; Weblate GHSA-q2qw critical; Wasmtime Cranelift GHSA-wpp4 critical. Watch: mlx-lm Qwen4 PRs, OpenEMR KEV, Bald independent benchmarks.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-05.mp3" length="8023724" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1002</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
