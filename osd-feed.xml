@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:37:12 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:37:23 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Sunday, December 13, 2026</title>
+      <description>ACE Music V1 Flash (code Apache-2.0, weights custom community license, MLX, vendor M5 Max numbers); MediaTek mt_wifi proprietary AP driver flaws (oss-security Dec 12, GL-MT6000 tested, no CVEs); Qwen4-35B-A3B 64GB Mac follow-up (LM Studio 4-bit 32.1GB, oQ6e-mtp 48.7/30.8GB, M4 Max community benchmark, mlx-lm still v0.32.2); Bcachefs 1.40 100% Rust (GPL-2.0); MidnightBSD 4.1 age verification. Tool: Egron 1.7.1 (AGPL-3.0, macOS 15+). Quick: context-mode ELv2 source-available; Intel TSNC (MIT, Windows/D3D12); Linux 7.4-rc7 + Wine 12.0-rc2; Torvalds filename limits. Watch: MediaTek/router vendor responses, CVE IDs.</description>
+      <itunes:summary>ACE Music V1 Flash (code Apache-2.0, weights custom community license, MLX, vendor M5 Max numbers); MediaTek mt_wifi proprietary AP driver flaws (oss-security Dec 12, GL-MT6000 tested, no CVEs); Qwen4-35B-A3B 64GB Mac follow-up (LM Studio 4-bit 32.1GB, oQ6e-mtp 48.7/30.8GB, M4 Max community benchmark, mlx-lm still v0.32.2); Bcachefs 1.40 100% Rust (GPL-2.0); MidnightBSD 4.1 age verification. Tool: Egron 1.7.1 (AGPL-3.0, macOS 15+). Quick: context-mode ELv2 source-available; Intel TSNC (MIT, Windows/D3D12); Linux 7.4-rc7 + Wine 12.0-rc2; Torvalds filename limits. Watch: MediaTek/router vendor responses, CVE IDs.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-13.mp3" length="8938988" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1117</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Saturday, December 12, 2026</title>
       <description>Home Assistant 2026.12.2 orjson/meteorjson fix (Apache-2.0; Nabu Casa remote access disabled, core/supervised no update); Ollama 0.40.22 MLX conversation paging (MIT; DeepSeek V4.1 Flash 300GB no fit); MTPLX 3.0/3.0.1 (Apache-2.0 + attribution, vendor M5 Max/Ultra numbers, 64GB Optimized Speed 26GiB); Inkling 2 Mini Base (Apache-2.0, research base, NVIDIA-only card); PostHog breach Dec 6-8 (MIT outside ee, 329 AI keys). Tool: Crush 1.0 (FSL-1.1-MIT). Quick: Cosmopolitan 5.0 (ISC); OpenWrt support policy; Ideogram 4.6 dev (weights NC &lt;$1M); Unsloth Qwen4 MLX 4-bit. Watch: HA core/supervised fix, orjson replacements, MTPLX M5 Pro numbers.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>986</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Sunday, December 6, 2026</title>
-      <description>Rapid-MLX 1.1.5 (Apache-2.0; Qwen4 speedups, --ssd-offload 32-&gt;20GB, --loop 3, vendor numbers); FLUNG 8B (BFL, CC BY-NC 4.0, language flow model, research only); llamafile 0.10.7 (Apache-2.0; llama.cpp 0.8, chat heap overflow fix, Agentfile); mlx-vlm 0.8.3 + Ollama 0.40.22-rc0 + HF note mlx-lm Qwen4 pending; FreeBSD 15.2-RC2 (9 advisories, release ~1 week late); Vino vs Synaptics patents (no license file). Tool: Unsloth (Apache-2.0/AGPL-3.0). Quick: Omarchy 4.6; Mistral Vibe; Jani Nikula leaves Intel. Watch: code.opensuse.org shutdown Dec 7, mlx-lm Qwen4 PRs.</description>
-      <itunes:summary>Rapid-MLX 1.1.5 (Apache-2.0; Qwen4 speedups, --ssd-offload 32-&gt;20GB, --loop 3, vendor numbers); FLUNG 8B (BFL, CC BY-NC 4.0, language flow model, research only); llamafile 0.10.7 (Apache-2.0; llama.cpp 0.8, chat heap overflow fix, Agentfile); mlx-vlm 0.8.3 + Ollama 0.40.22-rc0 + HF note mlx-lm Qwen4 pending; FreeBSD 15.2-RC2 (9 advisories, release ~1 week late); Vino vs Synaptics patents (no license file). Tool: Unsloth (Apache-2.0/AGPL-3.0). Quick: Omarchy 4.6; Mistral Vibe; Jani Nikula leaves Intel. Watch: code.opensuse.org shutdown Dec 7, mlx-lm Qwen4 PRs.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-06.mp3" length="8701100" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1087</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
