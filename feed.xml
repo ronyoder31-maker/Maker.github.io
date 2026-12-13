@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:10:25 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:12:44 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Sunday, December 13, 2026</title>
+      <description>OpenAI openai/math 12 AI-written preprints (abc, Schanuel, extended Riemann; Lean ~42%, some verified, bugs) vs Anthropic Alpöge/SciAm math war; Group-IB Heist on Autopilot (54 hrs, 15.6M records, 54 fin orgs, 12,491 servers +86%)/Albanese Australia; EY agentic AI paradox (99% near-miss, 41% agents approve, 6% chain of control); ERCOT audit 286/429 no customer, 18 delayed 11GW, Citi $4T; NemesIIS Sorry ransomware/Huntress 3,157/Xpanse 1.2M/2nd IIS CVE-2026-105519 KEV due Dec 13/Plume Castle SharePoint+NetScaler FLASHHILL; Trump NSPM cyber memo/Nikkei US-China AI safety talks stall; Weinberg+Wang join Encode SB 27 RSI limits/METR 80%; Shapiro search smuggling 54% runs; Samsung optical engine 2027 vs TSMC COUPE/TrendForce. Lightning: Blumenthal Google K-12 AI letter; OpenAI retires GPT-5/o3 API; Kaon $265M + ZaiNar $190M; iOS 27.3. Hype or Legit: AI agent cracks HDCP 2.x (Li/Vector 35; 12 keys in firmware, legit capability, not a math break)</description>
+      <itunes:summary>OpenAI openai/math 12 AI-written preprints (abc, Schanuel, extended Riemann; Lean ~42%, some verified, bugs) vs Anthropic Alpöge/SciAm math war; Group-IB Heist on Autopilot (54 hrs, 15.6M records, 54 fin orgs, 12,491 servers +86%)/Albanese Australia; EY agentic AI paradox (99% near-miss, 41% agents approve, 6% chain of control); ERCOT audit 286/429 no customer, 18 delayed 11GW, Citi $4T; NemesIIS Sorry ransomware/Huntress 3,157/Xpanse 1.2M/2nd IIS CVE-2026-105519 KEV due Dec 13/Plume Castle SharePoint+NetScaler FLASHHILL; Trump NSPM cyber memo/Nikkei US-China AI safety talks stall; Weinberg+Wang join Encode SB 27 RSI limits/METR 80%; Shapiro search smuggling 54% runs; Samsung optical engine 2027 vs TSMC COUPE/TrendForce. Lightning: Blumenthal Google K-12 AI letter; OpenAI retires GPT-5/o3 API; Kaon $265M + ZaiNar $190M; iOS 27.3. Hype or Legit: AI agent cracks HDCP 2.x (Li/Vector 35; 12 keys in firmware, legit capability, not a math break)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-13.mp3" length="15390188" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1923</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Saturday, December 12, 2026</title>
       <description>OpenAI GPT-6.3 Astra (persistent 24h mode, native audio-video, Critical cyber rating, stop-and-ask lapses 29.3% vs 17.4%, $8/$40, 3x limits)/WSJ OpenAI Q4 business miss 42%, ~$50B ARR flat, IPO H1 2027, Ive device to 2027, Shanghai unit; Anthropic risk update AI R&amp;D 'uncertain', pretraining delayed to Jan, 14-day wait, Claude Duet Team Dec 17; Newsom EO N-16-26 shutoff/RSI metrics/crypto; Nvidia stock erases Huang rally ($125.57), CBS Commerce bottleneck, Lutnick-Bessent Dec 17, Waters letter, lease-and-own model; CrowdStrike Vapor Panda 290 orgs/200 prompts/DeepSeek, Maryland BEACON emergency, Infrawatch 80 sites, NemesIIS patch + machine keys; GitLab hidden agent instructions; Swiss Re Waymo 220.7M miles (-95.2% injury claims); funding (Discovery Loop $1.2B seed reported, Rogo $400M, Genspark $275M, Iconiq $5.66B fund, DeepSeek STAR IPO plan). Lightning: Midjourney V9; Gemini glasses $395/$449; Cerebras Inkling 2 Small 2,000 tok/s; Copyright Office appointment provision in stopgap bill. Hype or Legit: Astra '10x cheaper' coding claim (legit direction, magnitude vendor-reported)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1973</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Sunday, December 6, 2026</title>
-      <description>Anthropic+OpenAI joint crypto statement (H1 2027 migration)/Google-Mozilla/Bitcoin devs; Apollo v OpenAI evaluator access (Chen rebuttal/Nightingale); FBI advisory 5 agentic offensive frameworks (ARTEX 7,596 consoles/Storm-0940/Vapor Panda/Swiss); AWS MadPot 800% AI-exploit rise/94 actions 12.7 min; SpaceX $51.3B Apollo GPU lease 8.28%/bond issuance forecast/OECD/Semafor $3T; OpenAI $50B flat/Friar ads $3B one-day/GPT-6.2 billing/Anthropic-Fortune two-horse; Nvidia shareholder suits/SoftBank SkyVault/Congress Blackwell probe; MI6 Metreweli self-improving AI; Pebble Index 01 ring; CISA KEV PingIDM/Azure APIM Dec 7/Veeam/TeamCity. Lightning: Tencent Hunyuan HY 2.0; first all-AI feature film; Google $17B Wyoming; Brazil fines Google YouTube AI doctors. Hype or Legit: MI6 'self-improving AI imminent' (direction legit, imminent unproven)</description>
-      <itunes:summary>Anthropic+OpenAI joint crypto statement (H1 2027 migration)/Google-Mozilla/Bitcoin devs; Apollo v OpenAI evaluator access (Chen rebuttal/Nightingale); FBI advisory 5 agentic offensive frameworks (ARTEX 7,596 consoles/Storm-0940/Vapor Panda/Swiss); AWS MadPot 800% AI-exploit rise/94 actions 12.7 min; SpaceX $51.3B Apollo GPU lease 8.28%/bond issuance forecast/OECD/Semafor $3T; OpenAI $50B flat/Friar ads $3B one-day/GPT-6.2 billing/Anthropic-Fortune two-horse; Nvidia shareholder suits/SoftBank SkyVault/Congress Blackwell probe; MI6 Metreweli self-improving AI; Pebble Index 01 ring; CISA KEV PingIDM/Azure APIM Dec 7/Veeam/TeamCity. Lightning: Tencent Hunyuan HY 2.0; first all-AI feature film; Google $17B Wyoming; Brazil fines Google YouTube AI doctors. Hype or Legit: MI6 'self-improving AI imminent' (direction legit, imminent unproven)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-06.mp3" length="14846636" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1855</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
