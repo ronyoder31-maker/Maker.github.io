@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:37:23 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:38:52 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Monday, December 14, 2026</title>
+      <description>oMLX 0.8.6rc2 (Apache-2.0; oQh trellis quants, faster DFlash, M5 Pro maintainer numbers); Oxil 0.1 (Apache-2.0, Rust+Metal, Qwen4 only, author numbers); Dropbear 2026.95 CVE-2026-146431 (ECDSA timing leak, libtomcrypt); Bienenelfe-Mini (Apache-2.0, research); Cloudflare Clef 2 (Apache-2.0 decision model); Gravity Linux M4 alpha (GPL-2.0). Tool: llmfit (MIT). Quick: PureDarwin 2026.12; ReFS Linux write support; Pirate Face CLI. Watch: libtomcrypt distro fixes, Oxil M5 benchmarks, oMLX 0.8.6 stable.</description>
+      <itunes:summary>oMLX 0.8.6rc2 (Apache-2.0; oQh trellis quants, faster DFlash, M5 Pro maintainer numbers); Oxil 0.1 (Apache-2.0, Rust+Metal, Qwen4 only, author numbers); Dropbear 2026.95 CVE-2026-146431 (ECDSA timing leak, libtomcrypt); Bienenelfe-Mini (Apache-2.0, research); Cloudflare Clef 2 (Apache-2.0 decision model); Gravity Linux M4 alpha (GPL-2.0). Tool: llmfit (MIT). Quick: PureDarwin 2026.12; ReFS Linux write support; Pirate Face CLI. Watch: libtomcrypt distro fixes, Oxil M5 benchmarks, oMLX 0.8.6 stable.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-14.mp3" length="8491244" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1061</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Sunday, December 13, 2026</title>
       <description>ACE Music V1 Flash (code Apache-2.0, weights custom community license, MLX, vendor M5 Max numbers); MediaTek mt_wifi proprietary AP driver flaws (oss-security Dec 12, GL-MT6000 tested, no CVEs); Qwen4-35B-A3B 64GB Mac follow-up (LM Studio 4-bit 32.1GB, oQ6e-mtp 48.7/30.8GB, M4 Max community benchmark, mlx-lm still v0.32.2); Bcachefs 1.40 100% Rust (GPL-2.0); MidnightBSD 4.1 age verification. Tool: Egron 1.7.1 (AGPL-3.0, macOS 15+). Quick: context-mode ELv2 source-available; Intel TSNC (MIT, Windows/D3D12); Linux 7.4-rc7 + Wine 12.0-rc2; Torvalds filename limits. Watch: MediaTek/router vendor responses, CVE IDs.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1033</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Monday, December 7, 2026</title>
-      <description>pnpm CVE-2026-145650 + LiteLLM CVE-2026-145672 + Shibboleth/OpenSAML CVE-2026-145755 (CVE records Dec 6, fixes earlier); oMLX 0.8.6rc1 (Apache-2.0; DFlash Qwen4, vendor Ultra numbers); Strata (MIT, trending #1, Mac guide new, no Qwen4/M5 Pro data); Arrosam looped Qwen4 1M-context build (Apache-2.0, unverified at 1M). Tool: OpenWorker (MIT, open beta). Quick: Linux 7.4-rc6; Moose 1.0 (GPL-3.0+); open MT7601U firmware (GPL-2.0+exc); CodeIgniter 4.7.7 SQLi. Watch: oMLX 0.8.6 stable/M5 Pro DFlash, OpenSAML distro updates, Strata Qwen4 on Mac.</description>
-      <itunes:summary>pnpm CVE-2026-145650 + LiteLLM CVE-2026-145672 + Shibboleth/OpenSAML CVE-2026-145755 (CVE records Dec 6, fixes earlier); oMLX 0.8.6rc1 (Apache-2.0; DFlash Qwen4, vendor Ultra numbers); Strata (MIT, trending #1, Mac guide new, no Qwen4/M5 Pro data); Arrosam looped Qwen4 1M-context build (Apache-2.0, unverified at 1M). Tool: OpenWorker (MIT, open beta). Quick: Linux 7.4-rc6; Moose 1.0 (GPL-3.0+); open MT7601U firmware (GPL-2.0+exc); CodeIgniter 4.7.7 SQLi. Watch: oMLX 0.8.6 stable/M5 Pro DFlash, OpenSAML distro updates, Strata Qwen4 on Mac.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-07.mp3" length="7890284" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>986</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
