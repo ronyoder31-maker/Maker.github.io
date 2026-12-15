@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:11:02 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:09:22 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Tuesday, December 15, 2026</title>
+      <description>OpenAI Kai Chen 'not pursuing full RSI', team renamed Research Intelligence, safety-case attestations/Amodei 60 Minutes; OpenAI Skydive Mac computer use (live video, 10x/17x/26x claims); Google free Gemini agent (US/CA/AU/KR); DeepSeek V4.1-Flash-1214 763B MIT, Nvidia+Ascend 950DT co-trained/H3C Nvidia guarantee halved/Hygon DCU-4G; Cloudflare $8.6B 7-yr CPU deal/Oracle FQ2 cloud +80%; FT chip-backed debt $232B/Anthropic backstops TeraWulf $5.25B bond; Vite CVE-2026-140097 /_sw_rpc steals Claude Code/Codex tokens; Frontier Model Visibility Act (Banks-Kim)/Hawley No AI Chips to China Act; Meta Project Vellum book scanning; Apple 27.3 (Siri AI, folder-level Full Disk Access, Recap/Live Rewind held). Lightning: Menlo $2B Inflection V; ElevenLabs Dubbing v2.5 sings; AWS 1.2GW Comanche Peak nuclear approved; Akira Operation Dystopia/Kryptos Logic Predator. Hype or Legit: Skydive '10x-26x faster' (legit direction, vendor-reported magnitude)</description>
+      <itunes:summary>OpenAI Kai Chen 'not pursuing full RSI', team renamed Research Intelligence, safety-case attestations/Amodei 60 Minutes; OpenAI Skydive Mac computer use (live video, 10x/17x/26x claims); Google free Gemini agent (US/CA/AU/KR); DeepSeek V4.1-Flash-1214 763B MIT, Nvidia+Ascend 950DT co-trained/H3C Nvidia guarantee halved/Hygon DCU-4G; Cloudflare $8.6B 7-yr CPU deal/Oracle FQ2 cloud +80%; FT chip-backed debt $232B/Anthropic backstops TeraWulf $5.25B bond; Vite CVE-2026-140097 /_sw_rpc steals Claude Code/Codex tokens; Frontier Model Visibility Act (Banks-Kim)/Hawley No AI Chips to China Act; Meta Project Vellum book scanning; Apple 27.3 (Siri AI, folder-level Full Disk Access, Recap/Live Rewind held). Lightning: Menlo $2B Inflection V; ElevenLabs Dubbing v2.5 sings; AWS 1.2GW Comanche Peak nuclear approved; Akira Operation Dystopia/Kryptos Logic Predator. Hype or Legit: Skydive '10x-26x faster' (legit direction, vendor-reported magnitude)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-15.mp3" length="15048812" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1881</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Monday, December 14, 2026</title>
       <description>Azure storage outage Dec 13 (R D Agent host agent, ~17:30 UTC, all regions ex-China, no cyber evidence); G20 Miami AI CEOs/Albanese 'solution not accelerant'/Carney/Burnham/US-China AI talks stall/Trump-Xi dinner Dec 15; Calif first outside tester of OpenAI+Anthropic cyber models (Java/Keycloak, PHP, Mac, iPhone PDF, WeChat zero-click); Baidu B30Z 768 nodes (6,144 B300) deleted GitHub line/DePue Tencent+Alibaba fingerprint/C4ADS Megaspeed iceberg/Chip Security Act latency tracking/Microsoft Althoff chip diversification; Kaiser 25,000 nurses strike Dec 21-22 over AI; China AI bubble warnings ($343B) + SK Hynix 2x ETF crash; Meta WhatsApp AI-assistant ban effective Dec 14 (Instinct); Anthropic 490,074-user survey; Skyhorse v SpaceX Super Intelligence (Grok books). Lightning: Aleph Alpha Bienenelfe-Mini; Genspark $275M at $1.25B; Cambridge Scale AI/Mercor single points of failure; DualEntry accounting benchmark Astra 79.2%. Hype or Legit: Calif 'billion phones' WeChat claim (legit capability, number is exposure ceiling)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1879</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Tuesday, December 8, 2026</title>
-      <description>Nasdaq selloff Dec 7 (NVDA -5.7%, ANT -8.2%)/Amodei no unilateral pause; Nvidia Teter transcript contradicts Huang/Mellanox clauses; Tesla-SpaceX merger talks end; Interoperable Context consortium (Nvidia/MS/OpenAI/Notion); GitHub Copilot Fusion GA; Anthropic social-science Claude Code RCT; Blue Origin $10B at $140B; security (NHN Cloud GPU-driver breach/HashiCorp CI keys/Exchange zero-day KEV Dec 10/TeamViewer CVSS 10); California Assure Act/UK under-16 ban May 26 2027. Lightning: Jane Street-CoreWeave $3B; NYT-Letterboxd $330M; AMD-Robotec.ai; LG Energy cyberattack; Cognition Devin Red Teaming; Cohere Transcribe 2; Nemotron-Cascade NeurIPS. Hype or Legit: Alpöge Claude abc/Vojta claim (statements-only Lean files, wait for proofs)</description>
-      <itunes:summary>Nasdaq selloff Dec 7 (NVDA -5.7%, ANT -8.2%)/Amodei no unilateral pause; Nvidia Teter transcript contradicts Huang/Mellanox clauses; Tesla-SpaceX merger talks end; Interoperable Context consortium (Nvidia/MS/OpenAI/Notion); GitHub Copilot Fusion GA; Anthropic social-science Claude Code RCT; Blue Origin $10B at $140B; security (NHN Cloud GPU-driver breach/HashiCorp CI keys/Exchange zero-day KEV Dec 10/TeamViewer CVSS 10); California Assure Act/UK under-16 ban May 26 2027. Lightning: Jane Street-CoreWeave $3B; NYT-Letterboxd $330M; AMD-Robotec.ai; LG Energy cyberattack; Cognition Devin Red Teaming; Cohere Transcribe 2; Nemotron-Cascade NeurIPS. Hype or Legit: Alpöge Claude abc/Vojta claim (statements-only Lean files, wait for proofs)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-08.mp3" length="16019756" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>2002</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
