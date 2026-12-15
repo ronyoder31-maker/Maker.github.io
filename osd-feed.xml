@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:38:52 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:37:16 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Tuesday, December 15, 2026</title>
+      <description>keytremor (MIT, MacBook motion-sensor keystroke inference, MacBook Air M5 author numbers); MLX-Serve 26.12.4 hotfix (MIT, Qwen4 KV cache bug &gt;32k tokens, macOS 26.2+); DeepSeek V4.1 Flash 1214 MLX oQ4e (MIT, 512GB, no 64GB fit); Oracle VirtualBox apparent end (GPL-3.0, unconfirmed); Haiku Nov report LLM bug flood; FreeBSD 15.2 (OpenSSH 10.6p2 PQ host keys); Grad (MIT beta post-training). Tool: Silica 0.1.0 (Apache-2.0, local MLX server). Quick: PrismMLX (Apache-2.0); Raschka LLM Memory Calculator; Linux stable 7.3.9 etc.; openSUSE governance vote. Watch: Oracle VirtualBox statement/fork, keytremor other-model reports.</description>
+      <itunes:summary>keytremor (MIT, MacBook motion-sensor keystroke inference, MacBook Air M5 author numbers); MLX-Serve 26.12.4 hotfix (MIT, Qwen4 KV cache bug &gt;32k tokens, macOS 26.2+); DeepSeek V4.1 Flash 1214 MLX oQ4e (MIT, 512GB, no 64GB fit); Oracle VirtualBox apparent end (GPL-3.0, unconfirmed); Haiku Nov report LLM bug flood; FreeBSD 15.2 (OpenSSH 10.6p2 PQ host keys); Grad (MIT beta post-training). Tool: Silica 0.1.0 (Apache-2.0, local MLX server). Quick: PrismMLX (Apache-2.0); Raschka LLM Memory Calculator; Linux stable 7.3.9 etc.; openSUSE governance vote. Watch: Oracle VirtualBox statement/fork, keytremor other-model reports.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-15.mp3" length="9083180" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1135</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Monday, December 14, 2026</title>
       <description>oMLX 0.8.6rc2 (Apache-2.0; oQh trellis quants, faster DFlash, M5 Pro maintainer numbers); Oxil 0.1 (Apache-2.0, Rust+Metal, Qwen4 only, author numbers); Dropbear 2026.95 CVE-2026-146431 (ECDSA timing leak, libtomcrypt); Bienenelfe-Mini (Apache-2.0, research); Cloudflare Clef 2 (Apache-2.0 decision model); Gravity Linux M4 alpha (GPL-2.0). Tool: llmfit (MIT). Quick: PureDarwin 2026.12; ReFS Linux write support; Pirate Face CLI. Watch: libtomcrypt distro fixes, Oxil M5 benchmarks, oMLX 0.8.6 stable.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1116</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Tuesday, December 8, 2026</title>
-      <description>Cohere Transcribe 2 (Apache-2.0, 2B + Nano 450M, mlx-audio/Handy, vendor WER); Linux CVE-2026-143532 TCP port hijack (fixed 6.1.194/6.6.164/6.12.121/6.18.67/7.3.8) + CVE-2026-139281 distro status; Magnitude 0.3.20 (Apache-2.0, M5 Pro 48GB vendor numbers); Qwen4 Mac status (Ollama qwen4, mlx-lm last release Oct 16); QEMU AI policy + security scope. Tool: gvx v0.36 (Apache-2.0). Quick: FastFlowLM NPU backend open; Ollama 0.40.22-rc0; Linux 7.4-rc6. Watch: distro fixes for both CVEs, Ollama 0.40.22 stable, mlx-lm release.</description>
-      <itunes:summary>Cohere Transcribe 2 (Apache-2.0, 2B + Nano 450M, mlx-audio/Handy, vendor WER); Linux CVE-2026-143532 TCP port hijack (fixed 6.1.194/6.6.164/6.12.121/6.18.67/7.3.8) + CVE-2026-139281 distro status; Magnitude 0.3.20 (Apache-2.0, M5 Pro 48GB vendor numbers); Qwen4 Mac status (Ollama qwen4, mlx-lm last release Oct 16); QEMU AI policy + security scope. Tool: gvx v0.36 (Apache-2.0). Quick: FastFlowLM NPU backend open; Ollama 0.40.22-rc0; Linux 7.4-rc6. Watch: distro fixes for both CVEs, Ollama 0.40.22 stable, mlx-lm release.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-08.mp3" length="8270444" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1033</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
