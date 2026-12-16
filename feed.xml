@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:09:22 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:10:15 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Wednesday, December 16, 2026</title>
+      <description>Nvidia halts China shipments of compliant chips (L20/RTX Pro 5000/6000D/5500, &gt;3M cards $35B orders, China rev $11.05B)/FT Nvidia Amazon 364 days Meta 90 days receivables; Anthropic 'scaling agents' (43,000 agents vs 5,300 staff, team scaling factor 0.38-0.91); OpenAI dynamic weird machine programming GPT-6 Cyber NGINX; Microsoft DEUTZ SerDia agentic supply chain (7 revisions in 1h43)/Citrix NetScaler AI agent/NemesIIS Autohunt worm; Anthropic-OpenAI-Meta Skala Technologies Russian recruitment network; Altman-Brockman federal AI agency pitch/Open Intelligence Foundation letter/Pentagon $50B AI compute; OpenAI Jalapeño 17x perf/watt SemiAnalysis/TSMC Texas $22.6B/Anthropic Sydney Macquarie A$3B; funding (Goodfire $200M, Irregular $200M, All Purpose $180M, BFL $300M, ClickHouse $500M, Doppel $150M); Anthropic Economic Index Undercurrents. Lightning: Boston Dynamics Atlas Prasad; Michigan AG v Meta ads; Wikimedia $13M hardware; Gemini Decision 2 + Nemotron 3.5 Decision. Hype or Legit: OpenAI Beal's conjecture Lean proof (legit direction, pending verification; Sutherland checks)</description>
+      <itunes:summary>Nvidia halts China shipments of compliant chips (L20/RTX Pro 5000/6000D/5500, &gt;3M cards $35B orders, China rev $11.05B)/FT Nvidia Amazon 364 days Meta 90 days receivables; Anthropic 'scaling agents' (43,000 agents vs 5,300 staff, team scaling factor 0.38-0.91); OpenAI dynamic weird machine programming GPT-6 Cyber NGINX; Microsoft DEUTZ SerDia agentic supply chain (7 revisions in 1h43)/Citrix NetScaler AI agent/NemesIIS Autohunt worm; Anthropic-OpenAI-Meta Skala Technologies Russian recruitment network; Altman-Brockman federal AI agency pitch/Open Intelligence Foundation letter/Pentagon $50B AI compute; OpenAI Jalapeño 17x perf/watt SemiAnalysis/TSMC Texas $22.6B/Anthropic Sydney Macquarie A$3B; funding (Goodfire $200M, Irregular $200M, All Purpose $180M, BFL $300M, ClickHouse $500M, Doppel $150M); Anthropic Economic Index Undercurrents. Lightning: Boston Dynamics Atlas Prasad; Michigan AG v Meta ads; Wikimedia $13M hardware; Gemini Decision 2 + Nemotron 3.5 Decision. Hype or Legit: OpenAI Beal's conjecture Lean proof (legit direction, pending verification; Sutherland checks)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-16.mp3" length="14041196" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1755</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Tuesday, December 15, 2026</title>
       <description>OpenAI Kai Chen 'not pursuing full RSI', team renamed Research Intelligence, safety-case attestations/Amodei 60 Minutes; OpenAI Skydive Mac computer use (live video, 10x/17x/26x claims); Google free Gemini agent (US/CA/AU/KR); DeepSeek V4.1-Flash-1214 763B MIT, Nvidia+Ascend 950DT co-trained/H3C Nvidia guarantee halved/Hygon DCU-4G; Cloudflare $8.6B 7-yr CPU deal/Oracle FQ2 cloud +80%; FT chip-backed debt $232B/Anthropic backstops TeraWulf $5.25B bond; Vite CVE-2026-140097 /_sw_rpc steals Claude Code/Codex tokens; Frontier Model Visibility Act (Banks-Kim)/Hawley No AI Chips to China Act; Meta Project Vellum book scanning; Apple 27.3 (Siri AI, folder-level Full Disk Access, Recap/Live Rewind held). Lightning: Menlo $2B Inflection V; ElevenLabs Dubbing v2.5 sings; AWS 1.2GW Comanche Peak nuclear approved; Akira Operation Dystopia/Kryptos Logic Predator. Hype or Legit: Skydive '10x-26x faster' (legit direction, vendor-reported magnitude)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1691</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Wednesday, December 9, 2026</title>
-      <description>UK AISI Kimi K3.1 Pro matches Mythos 5 on cyber ranges (open-weight gap); Anthropic cryptanalysis usage ban/P-256 browser distrust/NSA restrictions; Poincare 4D exotic sphere two Lean proofs verified by MIT Sutherland; CrowdStrike Apereo CAS AI-assisted campaign/Unit 42 531 domains index.md git exfil/Patch Tuesday 1,329 + OpenAI-found .NET RCE; Brad Smith frontier AI law H1 2027/Amodei California ASSURE Act/White House cyber roundtable Dec 9; Megaspeed Shao superseding indictment/Nvidia GINS team; NYT v SpaceXSI Grok; OpenAI update-aware reasoning (40 of 500k); Nano Banana 3/Meta Muse Ember 1.1; Viktor $100M/Mecka $126M/Datology $100M/Lightcap Exponential. Lightning: OpenRouter State of AI; CIA briefs AI labs; EU DMA AWS+Azure gatekeepers/EU product liability; California AB 1609. Hype or Legit: Brad Smith "AI slipping beyond our control" (legit direction, overstated wording)</description>
-      <itunes:summary>UK AISI Kimi K3.1 Pro matches Mythos 5 on cyber ranges (open-weight gap); Anthropic cryptanalysis usage ban/P-256 browser distrust/NSA restrictions; Poincare 4D exotic sphere two Lean proofs verified by MIT Sutherland; CrowdStrike Apereo CAS AI-assisted campaign/Unit 42 531 domains index.md git exfil/Patch Tuesday 1,329 + OpenAI-found .NET RCE; Brad Smith frontier AI law H1 2027/Amodei California ASSURE Act/White House cyber roundtable Dec 9; Megaspeed Shao superseding indictment/Nvidia GINS team; NYT v SpaceXSI Grok; OpenAI update-aware reasoning (40 of 500k); Nano Banana 3/Meta Muse Ember 1.1; Viktor $100M/Mecka $126M/Datology $100M/Lightcap Exponential. Lightning: OpenRouter State of AI; CIA briefs AI labs; EU DMA AWS+Azure gatekeepers/EU product liability; California AB 1609. Hype or Legit: Brad Smith "AI slipping beyond our control" (legit direction, overstated wording)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-09.mp3" length="15038252" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1879</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
