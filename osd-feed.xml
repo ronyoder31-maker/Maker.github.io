@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:38:32 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:36:23 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Friday, December 18, 2026</title>
+      <description>Mistral 5 Nano (modified-MIT license, 95B/6.7B active, 64GB Mac fit via community MLX 3-bit, mlx-lm PR 2203 unmerged); PHP CVE-2026-128988 (BSD-3, 8.6.1 etc.); Keycloak CVE-2026-127227 (Apache-2.0, 26.8.3, CERT-EU Dec 17); OpenCode 2.6.0 (MIT, Rune desktop); Phonon tiny TTS (CC BY-NC, M5 Pro Mac mini numbers). Tool: Caramel-2 (Apache-2.0, MLX TTS). Quick: Ollama 0.40.24-rc2 MolmoWeb2; VirtualBox fork; Magnolia PQ CA; systemd 263. Watch: mlx-lm PR 2203/LM Studio/Ollama Mistral 5 support, PHP/Keycloak distro updates.</description>
+      <itunes:summary>Mistral 5 Nano (modified-MIT license, 95B/6.7B active, 64GB Mac fit via community MLX 3-bit, mlx-lm PR 2203 unmerged); PHP CVE-2026-128988 (BSD-3, 8.6.1 etc.); Keycloak CVE-2026-127227 (Apache-2.0, 26.8.3, CERT-EU Dec 17); OpenCode 2.6.0 (MIT, Rune desktop); Phonon tiny TTS (CC BY-NC, M5 Pro Mac mini numbers). Tool: Caramel-2 (Apache-2.0, MLX TTS). Quick: Ollama 0.40.24-rc2 MolmoWeb2; VirtualBox fork; Magnolia PQ CA; systemd 263. Watch: mlx-lm PR 2203/LM Studio/Ollama Mistral 5 support, PHP/Keycloak distro updates.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-18.mp3" length="8645036" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1080</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Thursday, December 17, 2026</title>
       <description>Dirty Wrap CVE-2026-145930 kTLS Linux LPE (GPL-2.0, fixes 6.1.195/6.6.165/6.12.122/6.18.68/7.3.9, public exploit); Genie (MIT, Apple Silicon coding-agent engine, vendor 4.6x vs mlx-lm); Ollama 0.40.23 final (MIT, decision models nemotron/clef-2/d3.1-nano); PgBouncer 1.26.2 (ISC, 10 CVEs, auth_query md5 login); Opensky 0.8.0 (MIT, Skydive alternative); Redis dev-systems breach (APT/RPM key rotation, Terraform 2.21.0 pending). Tool: Raon-1 mini (Apache-2.0, MLX NVFP4 ~18.7GB, gated). Quick: Loyal 6GB; X.Org Server 26.1.0; mlx-vlm 0.8.5; PHP critical security release Dec 17 14:00 UTC. Watch: PHP release, Redis Terraform 2.21.0, distro Dirty Wrap advisories.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1172</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Friday, December 11, 2026</title>
-      <description>orjson five unpatched flaws (Trail of Bits/OpenAI, CVE-2026-111182, meteorjson fork, Apache/MIT/MPL); GitLab hidden AI-context block 19.2+ (MR 280416 rewording); Rapid-MLX 1.1.6/1.1.7 (Apache-2.0, agent setup + background service, adaptive-looped Qwen4 31.3GB fits 64GB); Grafana O11y-1 Flash + Gavel-1 Flash/Nano (Apache-2.0); ZAYA1.5-8B-Diffusion (Apache-2.0, no Mac path); TranscribePsy2 (Apache-2.0, research/education). Tool: Nanbeige4.3-3B (Apache-2.0, Ollama q6_k). Quick: Red Hat Lightwell 1,000 vulns; Godot 4.8; Linux 7.5 Apple M4/M5 DT. Watch: orjson patch/meteorjson adoption, GitLab MR merge/opt-out, mlx-lm still v0.32.2.</description>
-      <itunes:summary>orjson five unpatched flaws (Trail of Bits/OpenAI, CVE-2026-111182, meteorjson fork, Apache/MIT/MPL); GitLab hidden AI-context block 19.2+ (MR 280416 rewording); Rapid-MLX 1.1.6/1.1.7 (Apache-2.0, agent setup + background service, adaptive-looped Qwen4 31.3GB fits 64GB); Grafana O11y-1 Flash + Gavel-1 Flash/Nano (Apache-2.0); ZAYA1.5-8B-Diffusion (Apache-2.0, no Mac path); TranscribePsy2 (Apache-2.0, research/education). Tool: Nanbeige4.3-3B (Apache-2.0, Ollama q6_k). Quick: Red Hat Lightwell 1,000 vulns; Godot 4.8; Linux 7.5 Apple M4/M5 DT. Watch: orjson patch/meteorjson adoption, GitLab MR merge/opt-out, mlx-lm still v0.32.2.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-11.mp3" length="10286444" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1285</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
