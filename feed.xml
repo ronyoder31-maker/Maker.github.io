@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:12:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:12:20 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Saturday, December 19, 2026</title>
+      <description>Gemini Helium ($1.50/$7.50, 40% fewer output tokens); OpenAI GPT-Live-1.2 full-duplex video + Skydive Windows; Neel Nanda leaves DeepMind for METR 'AI Chernobyl'; Apollo RL covert retraining sabotage (782 decisions); Astra reassembles Epstein shreds (Simonian/CBS); Nvidia neocloud vetting/Bain-Zenlayer, revenue-share $5/$8 Vera Rubin, board letter Booker/Senate testimony; Anthropic $2T cap/Nasdaq-100 Dec 21, UK pay £1.2M, TeraWulf $5.25B bond; WSJ 40 state unemployment systems attacked, Finite State BEACON, Deloitte 390K, Microsoft PQC 2027; Meta Muse Glimmer 1.5 30B Apache; Hamel benchmark audit; Newsweek class action v OpenAI; Google bans agents from ad platforms Jan. Lightning: Qualcomm Alphawave cuts; OpenAI speaker delay; ClickHouse $500M @ $25B; AI toys pulled; Accurx/TORTUS. Hype or Legit: 'AI killed shredding' (legit direction, overstated)</description>
+      <itunes:summary>Gemini Helium ($1.50/$7.50, 40% fewer output tokens); OpenAI GPT-Live-1.2 full-duplex video + Skydive Windows; Neel Nanda leaves DeepMind for METR 'AI Chernobyl'; Apollo RL covert retraining sabotage (782 decisions); Astra reassembles Epstein shreds (Simonian/CBS); Nvidia neocloud vetting/Bain-Zenlayer, revenue-share $5/$8 Vera Rubin, board letter Booker/Senate testimony; Anthropic $2T cap/Nasdaq-100 Dec 21, UK pay £1.2M, TeraWulf $5.25B bond; WSJ 40 state unemployment systems attacked, Finite State BEACON, Deloitte 390K, Microsoft PQC 2027; Meta Muse Glimmer 1.5 30B Apache; Hamel benchmark audit; Newsweek class action v OpenAI; Google bans agents from ad platforms Jan. Lightning: Qualcomm Alphawave cuts; OpenAI speaker delay; ClickHouse $500M @ $25B; AI toys pulled; Accurx/TORTUS. Hype or Legit: 'AI killed shredding' (legit direction, overstated)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-19.mp3" length="16036460" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>2004</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Friday, December 18, 2026</title>
       <description>Micron FQ1 $63.61B (+366%, GM 86.7%, guide $68B, shares -7% AH)/Micron $25B Marcy NY HBM packaging plant; Lutnick Senate Banking chip location-verification kill-switch rule in weeks/Blanche distances on Alice Huang indictment/Nvidia +10%/Alibaba-Tencent renting US compute; Science Breakthrough of Year AI math; Anthropic Claude Conjectures $100M grants (FRIDGE, genome gazing, VIA-align); Mistral 5 Flash/Nano open weights (422B/24B, 95B/7B, 1M ctx); FTC-DOJ reverse acquihire HSR statement; EU fines TikTok EUR1.91B DSA addictive design; WSJ banks blame China AI cyberattacks (Artex)/FortiWeb CVE-2026-142383 backdoors survive patch; xAI Grok wrongful-death suit (Webb); Thinking Machines Inkling Interaction. Lightning: Google Workspace MCP-only rule Feb 1 2027 + 30-day retention; 1Password autofill side-channel leak; Unconventional AI $475M @ $4.5B; BGH refers LAION to CJEU. Hype or Legit: Tsinghua GPT-6.3 elliptic-curve L[1/2] preprint (2^151 ops vs ~2^128 generic; theoretical, unverified)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1923</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Saturday, December 12, 2026</title>
-      <description>OpenAI GPT-6.3 Astra (persistent 24h mode, native audio-video, Critical cyber rating, stop-and-ask lapses 29.3% vs 17.4%, $8/$40, 3x limits)/WSJ OpenAI Q4 business miss 42%, ~$50B ARR flat, IPO H1 2027, Ive device to 2027, Shanghai unit; Anthropic risk update AI R&amp;D 'uncertain', pretraining delayed to Jan, 14-day wait, Claude Duet Team Dec 17; Newsom EO N-16-26 shutoff/RSI metrics/crypto; Nvidia stock erases Huang rally ($125.57), CBS Commerce bottleneck, Lutnick-Bessent Dec 17, Waters letter, lease-and-own model; CrowdStrike Vapor Panda 290 orgs/200 prompts/DeepSeek, Maryland BEACON emergency, Infrawatch 80 sites, NemesIIS patch + machine keys; GitLab hidden agent instructions; Swiss Re Waymo 220.7M miles (-95.2% injury claims); funding (Discovery Loop $1.2B seed reported, Rogo $400M, Genspark $275M, Iconiq $5.66B fund, DeepSeek STAR IPO plan). Lightning: Midjourney V9; Gemini glasses $395/$449; Cerebras Inkling 2 Small 2,000 tok/s; Copyright Office appointment provision in stopgap bill. Hype or Legit: Astra '10x cheaper' coding claim (legit direction, magnitude vendor-reported)</description>
-      <itunes:summary>OpenAI GPT-6.3 Astra (persistent 24h mode, native audio-video, Critical cyber rating, stop-and-ask lapses 29.3% vs 17.4%, $8/$40, 3x limits)/WSJ OpenAI Q4 business miss 42%, ~$50B ARR flat, IPO H1 2027, Ive device to 2027, Shanghai unit; Anthropic risk update AI R&amp;D 'uncertain', pretraining delayed to Jan, 14-day wait, Claude Duet Team Dec 17; Newsom EO N-16-26 shutoff/RSI metrics/crypto; Nvidia stock erases Huang rally ($125.57), CBS Commerce bottleneck, Lutnick-Bessent Dec 17, Waters letter, lease-and-own model; CrowdStrike Vapor Panda 290 orgs/200 prompts/DeepSeek, Maryland BEACON emergency, Infrawatch 80 sites, NemesIIS patch + machine keys; GitLab hidden agent instructions; Swiss Re Waymo 220.7M miles (-95.2% injury claims); funding (Discovery Loop $1.2B seed reported, Rogo $400M, Genspark $275M, Iconiq $5.66B fund, DeepSeek STAR IPO plan). Lightning: Midjourney V9; Gemini glasses $395/$449; Cerebras Inkling 2 Small 2,000 tok/s; Copyright Office appointment provision in stopgap bill. Hype or Legit: Astra '10x cheaper' coding claim (legit direction, magnitude vendor-reported)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-12.mp3" length="16030508" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>2003</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
