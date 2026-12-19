@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:36:23 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:35:18 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Saturday, December 19, 2026</title>
+      <description>Immich 4.0.0 (AGPL-3.0, Postgres 19, FUTO Backups paid from Jan); MLX 0.33.0 (MIT, opt-in int8 NAX); oMLX 0.8.7 (Apache-2.0, NemoChonk Nano 58.4GB tight on 64GB, oQh); Muse Glimmer 1.5 30B (Apache-2.0, INT4 for M5+, no native engine support yet); libjpeg-turbo maintainer burnout (AI bug reports, frozen to 2028); Anthropic Rattle/AnTT (Apache-2.0, research preview, parser spec bugs). Tool: FLiTo (Apple AMLR, MLX image-to-3D). Quick: CockroachDB private development; Linux Mint 27; Git 2.98-rc2; Rapid-MLX 1.2.0. Watch: Muse Glimmer engine support, Immich 4.0.x.</description>
+      <itunes:summary>Immich 4.0.0 (AGPL-3.0, Postgres 19, FUTO Backups paid from Jan); MLX 0.33.0 (MIT, opt-in int8 NAX); oMLX 0.8.7 (Apache-2.0, NemoChonk Nano 58.4GB tight on 64GB, oQh); Muse Glimmer 1.5 30B (Apache-2.0, INT4 for M5+, no native engine support yet); libjpeg-turbo maintainer burnout (AI bug reports, frozen to 2028); Anthropic Rattle/AnTT (Apache-2.0, research preview, parser spec bugs). Tool: FLiTo (Apple AMLR, MLX image-to-3D). Quick: CockroachDB private development; Linux Mint 27; Git 2.98-rc2; Rapid-MLX 1.2.0. Watch: Muse Glimmer engine support, Immich 4.0.x.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-19.mp3" length="9092396" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1136</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Friday, December 18, 2026</title>
       <description>Mistral 5 Nano (modified-MIT license, 95B/6.7B active, 64GB Mac fit via community MLX 3-bit, mlx-lm PR 2203 unmerged); PHP CVE-2026-128988 (BSD-3, 8.6.1 etc.); Keycloak CVE-2026-127227 (Apache-2.0, 26.8.3, CERT-EU Dec 17); OpenCode 2.6.0 (MIT, Rune desktop); Phonon tiny TTS (CC BY-NC, M5 Pro Mac mini numbers). Tool: Caramel-2 (Apache-2.0, MLX TTS). Quick: Ollama 0.40.24-rc2 MolmoWeb2; VirtualBox fork; Magnolia PQ CA; systemd 263. Watch: mlx-lm PR 2203/LM Studio/Ollama Mistral 5 support, PHP/Keycloak distro updates.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1117</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Saturday, December 12, 2026</title>
-      <description>Home Assistant 2026.12.2 orjson/meteorjson fix (Apache-2.0; Nabu Casa remote access disabled, core/supervised no update); Ollama 0.40.22 MLX conversation paging (MIT; DeepSeek V4.1 Flash 300GB no fit); MTPLX 3.0/3.0.1 (Apache-2.0 + attribution, vendor M5 Max/Ultra numbers, 64GB Optimized Speed 26GiB); Inkling 2 Mini Base (Apache-2.0, research base, NVIDIA-only card); PostHog breach Dec 6-8 (MIT outside ee, 329 AI keys). Tool: Crush 1.0 (FSL-1.1-MIT). Quick: Cosmopolitan 5.0 (ISC); OpenWrt support policy; Ideogram 4.6 dev (weights NC &lt;$1M); Unsloth Qwen4 MLX 4-bit. Watch: HA core/supervised fix, orjson replacements, MTPLX M5 Pro numbers.</description>
-      <itunes:summary>Home Assistant 2026.12.2 orjson/meteorjson fix (Apache-2.0; Nabu Casa remote access disabled, core/supervised no update); Ollama 0.40.22 MLX conversation paging (MIT; DeepSeek V4.1 Flash 300GB no fit); MTPLX 3.0/3.0.1 (Apache-2.0 + attribution, vendor M5 Max/Ultra numbers, 64GB Optimized Speed 26GiB); Inkling 2 Mini Base (Apache-2.0, research base, NVIDIA-only card); PostHog breach Dec 6-8 (MIT outside ee, 329 AI keys). Tool: Crush 1.0 (FSL-1.1-MIT). Quick: Cosmopolitan 5.0 (ISC); OpenWrt support policy; Ideogram 4.6 dev (weights NC &lt;$1M); Unsloth Qwen4 MLX 4-bit. Watch: HA core/supervised fix, orjson replacements, MTPLX M5 Pro numbers.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-12.mp3" length="9381356" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1172</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
