@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:35:18 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:36:48 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Sunday, December 20, 2026</title>
+      <description>Node.js 26.15.1 CVE-2026-143945 (MIT, JSON.parse UAF 9.8); Starship 1.28.1 GHSA-m9f3 (ISC); MITNC-1.0 license (source-available); SSHush (MIT, early preview); Rush-Omni-2B (Apache-2.0, self-reported); SVT-AV2 v0.1-rc2 (BSD-3-Clause-Clear); FLAME (LGPL-2+). Tool: DwarfStar ds4 (MIT, 64GB Qwen4 Q4/Mistral5 nano-balanced). Quick: krb5 1.22.5 CVE-2026-155441; Apache Traffic Server 39 CVEs; mlx-serve 26.12.6 (96GB for Nemochonk original); 1Password postmortem. Watch: Linux 7.4, Starship CVE, Node exploitation.</description>
+      <itunes:summary>Node.js 26.15.1 CVE-2026-143945 (MIT, JSON.parse UAF 9.8); Starship 1.28.1 GHSA-m9f3 (ISC); MITNC-1.0 license (source-available); SSHush (MIT, early preview); Rush-Omni-2B (Apache-2.0, self-reported); SVT-AV2 v0.1-rc2 (BSD-3-Clause-Clear); FLAME (LGPL-2+). Tool: DwarfStar ds4 (MIT, 64GB Qwen4 Q4/Mistral5 nano-balanced). Quick: krb5 1.22.5 CVE-2026-155441; Apache Traffic Server 39 CVEs; mlx-serve 26.12.6 (96GB for Nemochonk original); 1Password postmortem. Watch: Linux 7.4, Starship CVE, Node exploitation.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-20.mp3" length="9733676" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1216</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Saturday, December 19, 2026</title>
       <description>Immich 4.0.0 (AGPL-3.0, Postgres 19, FUTO Backups paid from Jan); MLX 0.33.0 (MIT, opt-in int8 NAX); oMLX 0.8.7 (Apache-2.0, NemoChonk Nano 58.4GB tight on 64GB, oQh); Muse Glimmer 1.5 30B (Apache-2.0, INT4 for M5+, no native engine support yet); libjpeg-turbo maintainer burnout (AI bug reports, frozen to 2028); Anthropic Rattle/AnTT (Apache-2.0, research preview, parser spec bugs). Tool: FLiTo (Apple AMLR, MLX image-to-3D). Quick: CockroachDB private development; Linux Mint 27; Git 2.98-rc2; Rapid-MLX 1.2.0. Watch: Muse Glimmer engine support, Immich 4.0.x.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1061</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Sunday, December 13, 2026</title>
-      <description>ACE Music V1 Flash (code Apache-2.0, weights custom community license, MLX, vendor M5 Max numbers); MediaTek mt_wifi proprietary AP driver flaws (oss-security Dec 12, GL-MT6000 tested, no CVEs); Qwen4-35B-A3B 64GB Mac follow-up (LM Studio 4-bit 32.1GB, oQ6e-mtp 48.7/30.8GB, M4 Max community benchmark, mlx-lm still v0.32.2); Bcachefs 1.40 100% Rust (GPL-2.0); MidnightBSD 4.1 age verification. Tool: Egron 1.7.1 (AGPL-3.0, macOS 15+). Quick: context-mode ELv2 source-available; Intel TSNC (MIT, Windows/D3D12); Linux 7.4-rc7 + Wine 12.0-rc2; Torvalds filename limits. Watch: MediaTek/router vendor responses, CVE IDs.</description>
-      <itunes:summary>ACE Music V1 Flash (code Apache-2.0, weights custom community license, MLX, vendor M5 Max numbers); MediaTek mt_wifi proprietary AP driver flaws (oss-security Dec 12, GL-MT6000 tested, no CVEs); Qwen4-35B-A3B 64GB Mac follow-up (LM Studio 4-bit 32.1GB, oQ6e-mtp 48.7/30.8GB, M4 Max community benchmark, mlx-lm still v0.32.2); Bcachefs 1.40 100% Rust (GPL-2.0); MidnightBSD 4.1 age verification. Tool: Egron 1.7.1 (AGPL-3.0, macOS 15+). Quick: context-mode ELv2 source-available; Intel TSNC (MIT, Windows/D3D12); Linux 7.4-rc7 + Wine 12.0-rc2; Torvalds filename limits. Watch: MediaTek/router vendor responses, CVE IDs.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-13.mp3" length="8938988" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1117</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
