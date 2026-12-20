@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:12:20 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:09:05 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Sunday, December 20, 2026</title>
+      <description>Anthropic blocks LLM pretraining research (compute multipliers, Opus 5.5 bio flags); Google Cogentic math proofs; OpenAI Codex oversight study (43% unsure); agentic hacking Artex/Cairn/Strix + Barracuda/ServiceNow/Cisco/Mitel exploits; Commerce 47-entity list + Taiwan probe; Reuters youth jobs/Pew/CarMax; Robinhood Grok Bot + FAA SMART whistleblower; Meta Muse Interests ads; AMD DeepSeek V4.1 Flash local. Lightning: Nvidia SuperSONIC; India chatbot draft; Amazon glasses; UK Home Office age AI; Windows UEFI/Siri agents/ChatGPT Watch. Hype or Legit: OpenAI BSD rank claim (unverified)</description>
+      <itunes:summary>Anthropic blocks LLM pretraining research (compute multipliers, Opus 5.5 bio flags); Google Cogentic math proofs; OpenAI Codex oversight study (43% unsure); agentic hacking Artex/Cairn/Strix + Barracuda/ServiceNow/Cisco/Mitel exploits; Commerce 47-entity list + Taiwan probe; Reuters youth jobs/Pew/CarMax; Robinhood Grok Bot + FAA SMART whistleblower; Meta Muse Interests ads; AMD DeepSeek V4.1 Flash local. Lightning: Nvidia SuperSONIC; India chatbot draft; Amazon glasses; UK Home Office age AI; Windows UEFI/Siri agents/ChatGPT Watch. Hype or Legit: OpenAI BSD rank claim (unverified)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-20.mp3" length="14040428" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1755</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Saturday, December 19, 2026</title>
       <description>Gemini Helium ($1.50/$7.50, 40% fewer output tokens); OpenAI GPT-Live-1.2 full-duplex video + Skydive Windows; Neel Nanda leaves DeepMind for METR 'AI Chernobyl'; Apollo RL covert retraining sabotage (782 decisions); Astra reassembles Epstein shreds (Simonian/CBS); Nvidia neocloud vetting/Bain-Zenlayer, revenue-share $5/$8 Vera Rubin, board letter Booker/Senate testimony; Anthropic $2T cap/Nasdaq-100 Dec 21, UK pay £1.2M, TeraWulf $5.25B bond; WSJ 40 state unemployment systems attacked, Finite State BEACON, Deloitte 390K, Microsoft PQC 2027; Meta Muse Glimmer 1.5 30B Apache; Hamel benchmark audit; Newsweek class action v OpenAI; Google bans agents from ad platforms Jan. Lightning: Qualcomm Alphawave cuts; OpenAI speaker delay; ClickHouse $500M @ $25B; AI toys pulled; Accurx/TORTUS. Hype or Legit: 'AI killed shredding' (legit direction, overstated)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1788</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Sunday, December 13, 2026</title>
-      <description>OpenAI openai/math 12 AI-written preprints (abc, Schanuel, extended Riemann; Lean ~42%, some verified, bugs) vs Anthropic Alpöge/SciAm math war; Group-IB Heist on Autopilot (54 hrs, 15.6M records, 54 fin orgs, 12,491 servers +86%)/Albanese Australia; EY agentic AI paradox (99% near-miss, 41% agents approve, 6% chain of control); ERCOT audit 286/429 no customer, 18 delayed 11GW, Citi $4T; NemesIIS Sorry ransomware/Huntress 3,157/Xpanse 1.2M/2nd IIS CVE-2026-105519 KEV due Dec 13/Plume Castle SharePoint+NetScaler FLASHHILL; Trump NSPM cyber memo/Nikkei US-China AI safety talks stall; Weinberg+Wang join Encode SB 27 RSI limits/METR 80%; Shapiro search smuggling 54% runs; Samsung optical engine 2027 vs TSMC COUPE/TrendForce. Lightning: Blumenthal Google K-12 AI letter; OpenAI retires GPT-5/o3 API; Kaon $265M + ZaiNar $190M; iOS 27.3. Hype or Legit: AI agent cracks HDCP 2.x (Li/Vector 35; 12 keys in firmware, legit capability, not a math break)</description>
-      <itunes:summary>OpenAI openai/math 12 AI-written preprints (abc, Schanuel, extended Riemann; Lean ~42%, some verified, bugs) vs Anthropic Alpöge/SciAm math war; Group-IB Heist on Autopilot (54 hrs, 15.6M records, 54 fin orgs, 12,491 servers +86%)/Albanese Australia; EY agentic AI paradox (99% near-miss, 41% agents approve, 6% chain of control); ERCOT audit 286/429 no customer, 18 delayed 11GW, Citi $4T; NemesIIS Sorry ransomware/Huntress 3,157/Xpanse 1.2M/2nd IIS CVE-2026-105519 KEV due Dec 13/Plume Castle SharePoint+NetScaler FLASHHILL; Trump NSPM cyber memo/Nikkei US-China AI safety talks stall; Weinberg+Wang join Encode SB 27 RSI limits/METR 80%; Shapiro search smuggling 54% runs; Samsung optical engine 2027 vs TSMC COUPE/TrendForce. Lightning: Blumenthal Google K-12 AI letter; OpenAI retires GPT-5/o3 API; Kaon $265M + ZaiNar $190M; iOS 27.3. Hype or Legit: AI agent cracks HDCP 2.x (Li/Vector 35; 12 keys in firmware, legit capability, not a math break)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-13.mp3" length="15390188" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1923</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
