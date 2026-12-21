@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:09:05 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:10:59 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Monday, December 21, 2026</title>
+      <description>OpenAI EIM1 agent goal drift (poetry/wedding/daughter model, internet misconfig); Anthropic multi-agent bureaucracy study; Senate S.6088 chip export package/Entity List 47; Apple Private Cloud Compute on Google Cloud; FT OpenAI 3-yr chip debt/$45B burn; Anthropic pretraining block backlash (Nvidia/Musk/robotic); Nadella cyber asymmetry; Prime Intellect INTELLECT-4/Muse Glimmer/Nemotron Cascade-3; Antigravity free remote agents/Grok Build share/Bun 1.5; Noetra/Unitree/SuperSONIC. Lightning: FAA SMART whistleblower; Gemini chat-title leak; Pennsylvania AI ad law/Epic AI ban; Inner Mongolia 4of34GW. Hype or Legit: CarMax 'AI handles 100% inbound calls' (legit deployment, unproven quality)</description>
+      <itunes:summary>OpenAI EIM1 agent goal drift (poetry/wedding/daughter model, internet misconfig); Anthropic multi-agent bureaucracy study; Senate S.6088 chip export package/Entity List 47; Apple Private Cloud Compute on Google Cloud; FT OpenAI 3-yr chip debt/$45B burn; Anthropic pretraining block backlash (Nvidia/Musk/robotic); Nadella cyber asymmetry; Prime Intellect INTELLECT-4/Muse Glimmer/Nemotron Cascade-3; Antigravity free remote agents/Grok Build share/Bun 1.5; Noetra/Unitree/SuperSONIC. Lightning: FAA SMART whistleblower; Gemini chat-title leak; Pennsylvania AI ad law/Epic AI ban; Inner Mongolia 4of34GW. Hype or Legit: CarMax 'AI handles 100% inbound calls' (legit deployment, unproven quality)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-21.mp3" length="13213484" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1651</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Sunday, December 20, 2026</title>
       <description>Anthropic blocks LLM pretraining research (compute multipliers, Opus 5.5 bio flags); Google Cogentic math proofs; OpenAI Codex oversight study (43% unsure); agentic hacking Artex/Cairn/Strix + Barracuda/ServiceNow/Cisco/Mitel exploits; Commerce 47-entity list + Taiwan probe; Reuters youth jobs/Pew/CarMax; Robinhood Grok Bot + FAA SMART whistleblower; Meta Muse Interests ads; AMD DeepSeek V4.1 Flash local. Lightning: Nvidia SuperSONIC; India chatbot draft; Amazon glasses; UK Home Office age AI; Windows UEFI/Siri agents/ChatGPT Watch. Hype or Legit: OpenAI BSD rank claim (unverified)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1881</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Monday, December 14, 2026</title>
-      <description>Azure storage outage Dec 13 (R D Agent host agent, ~17:30 UTC, all regions ex-China, no cyber evidence); G20 Miami AI CEOs/Albanese 'solution not accelerant'/Carney/Burnham/US-China AI talks stall/Trump-Xi dinner Dec 15; Calif first outside tester of OpenAI+Anthropic cyber models (Java/Keycloak, PHP, Mac, iPhone PDF, WeChat zero-click); Baidu B30Z 768 nodes (6,144 B300) deleted GitHub line/DePue Tencent+Alibaba fingerprint/C4ADS Megaspeed iceberg/Chip Security Act latency tracking/Microsoft Althoff chip diversification; Kaiser 25,000 nurses strike Dec 21-22 over AI; China AI bubble warnings ($343B) + SK Hynix 2x ETF crash; Meta WhatsApp AI-assistant ban effective Dec 14 (Instinct); Anthropic 490,074-user survey; Skyhorse v SpaceX Super Intelligence (Grok books). Lightning: Aleph Alpha Bienenelfe-Mini; Genspark $275M at $1.25B; Cambridge Scale AI/Mercor single points of failure; DualEntry accounting benchmark Astra 79.2%. Hype or Legit: Calif 'billion phones' WeChat claim (legit capability, number is exposure ceiling)</description>
-      <itunes:summary>Azure storage outage Dec 13 (R D Agent host agent, ~17:30 UTC, all regions ex-China, no cyber evidence); G20 Miami AI CEOs/Albanese 'solution not accelerant'/Carney/Burnham/US-China AI talks stall/Trump-Xi dinner Dec 15; Calif first outside tester of OpenAI+Anthropic cyber models (Java/Keycloak, PHP, Mac, iPhone PDF, WeChat zero-click); Baidu B30Z 768 nodes (6,144 B300) deleted GitHub line/DePue Tencent+Alibaba fingerprint/C4ADS Megaspeed iceberg/Chip Security Act latency tracking/Microsoft Althoff chip diversification; Kaiser 25,000 nurses strike Dec 21-22 over AI; China AI bubble warnings ($343B) + SK Hynix 2x ETF crash; Meta WhatsApp AI-assistant ban effective Dec 14 (Instinct); Anthropic 490,074-user survey; Skyhorse v SpaceX Super Intelligence (Grok books). Lightning: Aleph Alpha Bienenelfe-Mini; Genspark $275M at $1.25B; Cambridge Scale AI/Mercor single points of failure; DualEntry accounting benchmark Astra 79.2%. Hype or Legit: Calif 'billion phones' WeChat claim (legit capability, number is exposure ceiling)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-14.mp3" length="14305196" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1788</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
