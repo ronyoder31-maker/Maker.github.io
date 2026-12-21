@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:36:48 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:35:27 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Monday, December 21, 2026</title>
+      <description>Ollama 0.40.25 (MIT, Mistral 5 NemoChonk on MLX runner, Nano tight on 64GB, Flash no fit); Muse Glimmer 1.5 stable in Ollama (Apache-2.0, 19GB); llama.cpp b13541 Metal BF16 tiled copy (MIT); WeeChat CVE-2026-86036 relay auth bypass (GPL-3.0, 4.9.4); Linux 7.4. Tool: jcode (MIT, Rust agent harness). Quick: Ollama 0.40.23-rc4 Metal load; chonk.cpp (MIT, CUDA); AWS DJL CVE-2026-155221. Watch: Mistral 5 Nano 64GB guidance, WeeChat details, distro 7.4.</description>
+      <itunes:summary>Ollama 0.40.25 (MIT, Mistral 5 NemoChonk on MLX runner, Nano tight on 64GB, Flash no fit); Muse Glimmer 1.5 stable in Ollama (Apache-2.0, 19GB); llama.cpp b13541 Metal BF16 tiled copy (MIT); WeeChat CVE-2026-86036 relay auth bypass (GPL-3.0, 4.9.4); Linux 7.4. Tool: jcode (MIT, Rust agent harness). Quick: Ollama 0.40.23-rc4 Metal load; chonk.cpp (MIT, CUDA); AWS DJL CVE-2026-155221. Watch: Mistral 5 Nano 64GB guidance, WeeChat details, distro 7.4.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-21.mp3" length="8151596" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1018</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Sunday, December 20, 2026</title>
       <description>Node.js 26.15.1 CVE-2026-143945 (MIT, JSON.parse UAF 9.8); Starship 1.28.1 GHSA-m9f3 (ISC); MITNC-1.0 license (source-available); SSHush (MIT, early preview); Rush-Omni-2B (Apache-2.0, self-reported); SVT-AV2 v0.1-rc2 (BSD-3-Clause-Clear); FLAME (LGPL-2+). Tool: DwarfStar ds4 (MIT, 64GB Qwen4 Q4/Mistral5 nano-balanced). Quick: krb5 1.22.5 CVE-2026-155441; Apache Traffic Server 39 CVEs; mlx-serve 26.12.6 (96GB for Nemochonk original); 1Password postmortem. Watch: Linux 7.4, Starship CVE, Node exploitation.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1135</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Monday, December 14, 2026</title>
-      <description>oMLX 0.8.6rc2 (Apache-2.0; oQh trellis quants, faster DFlash, M5 Pro maintainer numbers); Oxil 0.1 (Apache-2.0, Rust+Metal, Qwen4 only, author numbers); Dropbear 2026.95 CVE-2026-146431 (ECDSA timing leak, libtomcrypt); Bienenelfe-Mini (Apache-2.0, research); Cloudflare Clef 2 (Apache-2.0 decision model); Gravity Linux M4 alpha (GPL-2.0). Tool: llmfit (MIT). Quick: PureDarwin 2026.12; ReFS Linux write support; Pirate Face CLI. Watch: libtomcrypt distro fixes, Oxil M5 benchmarks, oMLX 0.8.6 stable.</description>
-      <itunes:summary>oMLX 0.8.6rc2 (Apache-2.0; oQh trellis quants, faster DFlash, M5 Pro maintainer numbers); Oxil 0.1 (Apache-2.0, Rust+Metal, Qwen4 only, author numbers); Dropbear 2026.95 CVE-2026-146431 (ECDSA timing leak, libtomcrypt); Bienenelfe-Mini (Apache-2.0, research); Cloudflare Clef 2 (Apache-2.0 decision model); Gravity Linux M4 alpha (GPL-2.0). Tool: llmfit (MIT). Quick: PureDarwin 2026.12; ReFS Linux write support; Pirate Face CLI. Watch: libtomcrypt distro fixes, Oxil M5 benchmarks, oMLX 0.8.6 stable.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-14.mp3" length="8491244" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1061</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
