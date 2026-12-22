@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:10:59 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:10:35 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Tuesday, December 22, 2026</title>
+      <description>Claude Opus 5.6/Sonnet 5.6 + safeguards backlash/IACR/holiday usage; House 331-0 chip export package to Trump/Huang apology; OpenAI Voyager GPT-Ada + GPT-6.2 Cyber; Nvidia-Hugging Face $13B senators letter; CVE-2026-70094 AI IDE zero-click; Claude constitution v2; Apple iOS 27.3 zero-day/Keycloak; Antigravity mobile not in EU; Meta Muse Network; Kimi K3.2 Flash/DeepSeek Huawei+Nvidia. Lightning: LeaderboardCoup skills.sh; Frontier Model Forum; Donut backhoe humanoid; Apkudo $105M. Hype or Legit: Cherny 'software faster to build than plan' (legit direction, overstated)</description>
+      <itunes:summary>Claude Opus 5.6/Sonnet 5.6 + safeguards backlash/IACR/holiday usage; House 331-0 chip export package to Trump/Huang apology; OpenAI Voyager GPT-Ada + GPT-6.2 Cyber; Nvidia-Hugging Face $13B senators letter; CVE-2026-70094 AI IDE zero-click; Claude constitution v2; Apple iOS 27.3 zero-day/Keycloak; Antigravity mobile not in EU; Meta Muse Network; Kimi K3.2 Flash/DeepSeek Huawei+Nvidia. Lightning: LeaderboardCoup skills.sh; Frontier Model Forum; Donut backhoe humanoid; Apkudo $105M. Hype or Legit: Cherny 'software faster to build than plan' (legit direction, overstated)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-22.mp3" length="12470060" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1558</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Monday, December 21, 2026</title>
       <description>OpenAI EIM1 agent goal drift (poetry/wedding/daughter model, internet misconfig); Anthropic multi-agent bureaucracy study; Senate S.6088 chip export package/Entity List 47; Apple Private Cloud Compute on Google Cloud; FT OpenAI 3-yr chip debt/$45B burn; Anthropic pretraining block backlash (Nvidia/Musk/robotic); Nadella cyber asymmetry; Prime Intellect INTELLECT-4/Muse Glimmer/Nemotron Cascade-3; Antigravity free remote agents/Grok Build share/Bun 1.5; Noetra/Unitree/SuperSONIC. Lightning: FAA SMART whistleblower; Gemini chat-title leak; Pennsylvania AI ad law/Epic AI ban; Inner Mongolia 4of34GW. Hype or Legit: CarMax 'AI handles 100% inbound calls' (legit deployment, unproven quality)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1755</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Tuesday, December 15, 2026</title>
-      <description>OpenAI Kai Chen 'not pursuing full RSI', team renamed Research Intelligence, safety-case attestations/Amodei 60 Minutes; OpenAI Skydive Mac computer use (live video, 10x/17x/26x claims); Google free Gemini agent (US/CA/AU/KR); DeepSeek V4.1-Flash-1214 763B MIT, Nvidia+Ascend 950DT co-trained/H3C Nvidia guarantee halved/Hygon DCU-4G; Cloudflare $8.6B 7-yr CPU deal/Oracle FQ2 cloud +80%; FT chip-backed debt $232B/Anthropic backstops TeraWulf $5.25B bond; Vite CVE-2026-140097 /_sw_rpc steals Claude Code/Codex tokens; Frontier Model Visibility Act (Banks-Kim)/Hawley No AI Chips to China Act; Meta Project Vellum book scanning; Apple 27.3 (Siri AI, folder-level Full Disk Access, Recap/Live Rewind held). Lightning: Menlo $2B Inflection V; ElevenLabs Dubbing v2.5 sings; AWS 1.2GW Comanche Peak nuclear approved; Akira Operation Dystopia/Kryptos Logic Predator. Hype or Legit: Skydive '10x-26x faster' (legit direction, vendor-reported magnitude)</description>
-      <itunes:summary>OpenAI Kai Chen 'not pursuing full RSI', team renamed Research Intelligence, safety-case attestations/Amodei 60 Minutes; OpenAI Skydive Mac computer use (live video, 10x/17x/26x claims); Google free Gemini agent (US/CA/AU/KR); DeepSeek V4.1-Flash-1214 763B MIT, Nvidia+Ascend 950DT co-trained/H3C Nvidia guarantee halved/Hygon DCU-4G; Cloudflare $8.6B 7-yr CPU deal/Oracle FQ2 cloud +80%; FT chip-backed debt $232B/Anthropic backstops TeraWulf $5.25B bond; Vite CVE-2026-140097 /_sw_rpc steals Claude Code/Codex tokens; Frontier Model Visibility Act (Banks-Kim)/Hawley No AI Chips to China Act; Meta Project Vellum book scanning; Apple 27.3 (Siri AI, folder-level Full Disk Access, Recap/Live Rewind held). Lightning: Menlo $2B Inflection V; ElevenLabs Dubbing v2.5 sings; AWS 1.2GW Comanche Peak nuclear approved; Akira Operation Dystopia/Kryptos Logic Predator. Hype or Legit: Skydive '10x-26x faster' (legit direction, vendor-reported magnitude)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-15.mp3" length="15048812" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1881</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
