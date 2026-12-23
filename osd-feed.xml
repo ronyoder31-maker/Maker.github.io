@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:35:35 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:35:53 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Wednesday, December 23, 2026</title>
+      <description>Forgejo Actions unpatched vuln (exploited on Codeberg, disable Actions); Aurora Silicon Linux beta M1-M6 (MIT installer); mlx-vlm 0.8.6 (MIT, Muse Glimmer/Mistral 5); LM Studio Bionic 1.2.8; Rapid-MLX 1.2.3 (Apache-2.0, load memory fix). Tool: garak (Apache-2.0). Quick: Linux 7.3 LTS; Microsoft LiteBox 0.2.0 (MIT); MLX main Metal SVD. Watch: Forgejo fix/CVE before Dec 29 claim, Mistral 5 Nano 64GB guidance.</description>
+      <itunes:summary>Forgejo Actions unpatched vuln (exploited on Codeberg, disable Actions); Aurora Silicon Linux beta M1-M6 (MIT installer); mlx-vlm 0.8.6 (MIT, Muse Glimmer/Mistral 5); LM Studio Bionic 1.2.8; Rapid-MLX 1.2.3 (Apache-2.0, load memory fix). Tool: garak (Apache-2.0). Quick: Linux 7.3 LTS; Microsoft LiteBox 0.2.0 (MIT); MLX main Metal SVD. Watch: Forgejo fix/CVE before Dec 29 claim, Mistral 5 Nano 64GB guidance.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-23.mp3" length="8308844" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1038</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Tuesday, December 22, 2026</title>
       <description>OpenWrt 25.12.7 uhttpd RCE (GPL-2.0); oMLX 0.8.8 (Apache-2.0, Nano 64GB via SSD offload); llama.cpp Metal TQ1_0 PR 35093 (MIT); Unsloth 0.1.940-beta (Apache-2.0); OpenPanel 3.16.2 CVE-2026-156532 (AGPL-3.0); JFrog LeaderboardCoup skills.sh; Google GNM (Apache-2.0). Tool: vllm-mlx 0.7.0 Eagle3 (Apache-2.0). Quick: Git 2.98; Kimi K3.2 Flash weights pending; Apache Syncope/Mynewt CVEs. Watch: OpenWrt CVE ID, mlx-lm/Ollama NemoChonk support.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1214</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Wednesday, December 16, 2026</title>
-      <description>shadow-utils CVE-2026-150246 AccountsService LPE (BSD-3-Clause, fixes 4.20.5 etc., Debian bookworm/trixie fixed); MTPLX 3.1.0 (Apache-2.0, concurrent agents, M5 Max vendor numbers); Rapid-MLX 1.1.9 (Apache-2.0, models-fit UX); openpilot 1.0 (MIT, comma four hardware); Go AI contribution policy. Tool: razorbill 1.4.0 (MIT, native Qwen4-35B-A3B 4-bit ~31GB, 48GB+). Quick: Kdenlive 26.12; FreeBSD $450k AI vuln funding; chipStar 1.4 Vulkan/HIP; Ollama 0.40.23-rc0. Watch: shadow-utils distro fixes, oMLX 0.8.6 stable.</description>
-      <itunes:summary>shadow-utils CVE-2026-150246 AccountsService LPE (BSD-3-Clause, fixes 4.20.5 etc., Debian bookworm/trixie fixed); MTPLX 3.1.0 (Apache-2.0, concurrent agents, M5 Max vendor numbers); Rapid-MLX 1.1.9 (Apache-2.0, models-fit UX); openpilot 1.0 (MIT, comma four hardware); Go AI contribution policy. Tool: razorbill 1.4.0 (MIT, native Qwen4-35B-A3B 4-bit ~31GB, 48GB+). Quick: Kdenlive 26.12; FreeBSD $450k AI vuln funding; chipStar 1.4 Vulkan/HIP; Ollama 0.40.23-rc0. Watch: shadow-utils distro fixes, oMLX 0.8.6 stable.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-16.mp3" length="9467756" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1183</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
