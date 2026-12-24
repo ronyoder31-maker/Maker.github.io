@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:35:53 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:35:25 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Thursday, December 24, 2026</title>
+      <description>Forgejo CVE-2026-159194 fix 17.0.5/15.0.15 (GPL-3.0+, CVSS 9.9, exploited); Inferrax (MIT, Rust+Metal, 95B MoE ~23GiB, vendor benchmarks); MLX main fp8 block quant PR 5017 (MIT); Aurora Silicon on M6 Mac mini (beta); GNU Coreutils 9.13 (GPL-3.0+). Tool: oMLX 0.8.9 (Apache-2.0, Prefill Accelerator V2). Quick: Linux 7.5 Apple M4 Pro/Max+M5 DTs; curl 2026 review; Kimi K3.2 Flash API-only; OpenWrt reminder. Watch: Forgejo post-incident notes, mlx-lm/LM Studio Mistral 5 Nano, MLX fp8 in tagged release.</description>
+      <itunes:summary>Forgejo CVE-2026-159194 fix 17.0.5/15.0.15 (GPL-3.0+, CVSS 9.9, exploited); Inferrax (MIT, Rust+Metal, 95B MoE ~23GiB, vendor benchmarks); MLX main fp8 block quant PR 5017 (MIT); Aurora Silicon on M6 Mac mini (beta); GNU Coreutils 9.13 (GPL-3.0+). Tool: oMLX 0.8.9 (Apache-2.0, Prefill Accelerator V2). Quick: Linux 7.5 Apple M4 Pro/Max+M5 DTs; curl 2026 review; Kimi K3.2 Flash API-only; OpenWrt reminder. Watch: Forgejo post-incident notes, mlx-lm/LM Studio Mistral 5 Nano, MLX fp8 in tagged release.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-24.mp3" length="8117036" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1014</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Wednesday, December 23, 2026</title>
       <description>Forgejo Actions unpatched vuln (exploited on Codeberg, disable Actions); Aurora Silicon Linux beta M1-M6 (MIT installer); mlx-vlm 0.8.6 (MIT, Muse Glimmer/Mistral 5); LM Studio Bionic 1.2.8; Rapid-MLX 1.2.3 (Apache-2.0, load memory fix). Tool: garak (Apache-2.0). Quick: Linux 7.3 LTS; Microsoft LiteBox 0.2.0 (MIT); MLX main Metal SVD. Watch: Forgejo fix/CVE before Dec 29 claim, Mistral 5 Nano 64GB guidance.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1080</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Thursday, December 17, 2026</title>
-      <description>Dirty Wrap CVE-2026-145930 kTLS Linux LPE (GPL-2.0, fixes 6.1.195/6.6.165/6.12.122/6.18.68/7.3.9, public exploit); Genie (MIT, Apple Silicon coding-agent engine, vendor 4.6x vs mlx-lm); Ollama 0.40.23 final (MIT, decision models nemotron/clef-2/d3.1-nano); PgBouncer 1.26.2 (ISC, 10 CVEs, auth_query md5 login); Opensky 0.8.0 (MIT, Skydive alternative); Redis dev-systems breach (APT/RPM key rotation, Terraform 2.21.0 pending). Tool: Raon-1 mini (Apache-2.0, MLX NVFP4 ~18.7GB, gated). Quick: Loyal 6GB; X.Org Server 26.1.0; mlx-vlm 0.8.5; PHP critical security release Dec 17 14:00 UTC. Watch: PHP release, Redis Terraform 2.21.0, distro Dirty Wrap advisories.</description>
-      <itunes:summary>Dirty Wrap CVE-2026-145930 kTLS Linux LPE (GPL-2.0, fixes 6.1.195/6.6.165/6.12.122/6.18.68/7.3.9, public exploit); Genie (MIT, Apple Silicon coding-agent engine, vendor 4.6x vs mlx-lm); Ollama 0.40.23 final (MIT, decision models nemotron/clef-2/d3.1-nano); PgBouncer 1.26.2 (ISC, 10 CVEs, auth_query md5 login); Opensky 0.8.0 (MIT, Skydive alternative); Redis dev-systems breach (APT/RPM key rotation, Terraform 2.21.0 pending). Tool: Raon-1 mini (Apache-2.0, MLX NVFP4 ~18.7GB, gated). Quick: Loyal 6GB; X.Org Server 26.1.0; mlx-vlm 0.8.5; PHP critical security release Dec 17 14:00 UTC. Watch: PHP release, Redis Terraform 2.21.0, distro Dirty Wrap advisories.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-17.mp3" length="9719660" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1214</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
