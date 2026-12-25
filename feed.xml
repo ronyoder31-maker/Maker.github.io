@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:13:59 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:12:12 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Friday, December 25, 2026</title>
+      <description>Trump to sign Export Controls Modernization Act; Dutch court bans Meta glasses; Microsoft $30 agentic bank hack/Cloudflare 3,000%/SOCRadar ARTEX 51 orgs/iOS 27.3.1; OpenAI resumes EIM-1 under controls + ECI metric; Oracle 41K job cuts; Nvidia frontier models; Anthropic crypto-notes; OpenRouter Chinese share/GLM-5.4; Pentagon Cyber Effects as a Service; NY data center law/Entergy Hyperion. Lightning: Meta publisher filing; DOJ drops Colorado suit; Palo Alto-Terra/Google NMR; Texas SB 594. Hype or Legit: Claude crypto-notes proofs</description>
+      <itunes:summary>Trump to sign Export Controls Modernization Act; Dutch court bans Meta glasses; Microsoft $30 agentic bank hack/Cloudflare 3,000%/SOCRadar ARTEX 51 orgs/iOS 27.3.1; OpenAI resumes EIM-1 under controls + ECI metric; Oracle 41K job cuts; Nvidia frontier models; Anthropic crypto-notes; OpenRouter Chinese share/GLM-5.4; Pentagon Cyber Effects as a Service; NY data center law/Entergy Hyperion. Lightning: Meta publisher filing; DOJ drops Colorado suit; Palo Alto-Terra/Google NMR; Texas SB 594. Hype or Legit: Claude crypto-notes proofs</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-25.mp3" length="12050348" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1506</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Thursday, December 24, 2026</title>
       <description>Altman federal AI agency/capability limits + White House enforcement memo; Anthropic OSS Scanner results (85K reports, 21K patched); Cloudflare 3,000% IR calls/Ivanti ARTEX/CISA ServiceNow/PyMilvus; OpenAI $90B 2027 compute bill/IPO/Oracle-Ellison; Tesla first Cybercab delivery + NHTSA; SEC 'super intelligence' Anthropic prospectus; looped models GLM-5.4/Nvidia Dory 2.0; Busan truce extension/Intel Crescent Island China/SK Hynix $10B fund; Roblox Texas $75M. Lightning: Red Hat OpenShift AI 9.9; ChatGPT meeting dot; Palo Alto-Terra; India WhatsApp antitrust; Daybreak refusals. Hype or Legit: Nvidia Dory 4B beats 35B (legit direction, overstated)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>2004</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Friday, December 18, 2026</title>
-      <description>Micron FQ1 $63.61B (+366%, GM 86.7%, guide $68B, shares -7% AH)/Micron $25B Marcy NY HBM packaging plant; Lutnick Senate Banking chip location-verification kill-switch rule in weeks/Blanche distances on Alice Huang indictment/Nvidia +10%/Alibaba-Tencent renting US compute; Science Breakthrough of Year AI math; Anthropic Claude Conjectures $100M grants (FRIDGE, genome gazing, VIA-align); Mistral 5 Flash/Nano open weights (422B/24B, 95B/7B, 1M ctx); FTC-DOJ reverse acquihire HSR statement; EU fines TikTok EUR1.91B DSA addictive design; WSJ banks blame China AI cyberattacks (Artex)/FortiWeb CVE-2026-142383 backdoors survive patch; xAI Grok wrongful-death suit (Webb); Thinking Machines Inkling Interaction. Lightning: Google Workspace MCP-only rule Feb 1 2027 + 30-day retention; 1Password autofill side-channel leak; Unconventional AI $475M @ $4.5B; BGH refers LAION to CJEU. Hype or Legit: Tsinghua GPT-6.3 elliptic-curve L[1/2] preprint (2^151 ops vs ~2^128 generic; theoretical, unverified)</description>
-      <itunes:summary>Micron FQ1 $63.61B (+366%, GM 86.7%, guide $68B, shares -7% AH)/Micron $25B Marcy NY HBM packaging plant; Lutnick Senate Banking chip location-verification kill-switch rule in weeks/Blanche distances on Alice Huang indictment/Nvidia +10%/Alibaba-Tencent renting US compute; Science Breakthrough of Year AI math; Anthropic Claude Conjectures $100M grants (FRIDGE, genome gazing, VIA-align); Mistral 5 Flash/Nano open weights (422B/24B, 95B/7B, 1M ctx); FTC-DOJ reverse acquihire HSR statement; EU fines TikTok EUR1.91B DSA addictive design; WSJ banks blame China AI cyberattacks (Artex)/FortiWeb CVE-2026-142383 backdoors survive patch; xAI Grok wrongful-death suit (Webb); Thinking Machines Inkling Interaction. Lightning: Google Workspace MCP-only rule Feb 1 2027 + 30-day retention; 1Password autofill side-channel leak; Unconventional AI $475M @ $4.5B; BGH refers LAION to CJEU. Hype or Legit: Tsinghua GPT-6.3 elliptic-curve L[1/2] preprint (2^151 ops vs ~2^128 generic; theoretical, unverified)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-18.mp3" length="14978540" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1872</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
