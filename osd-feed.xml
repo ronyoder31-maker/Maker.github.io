@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:35:50 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:35:48 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Saturday, December 26, 2026</title>
+      <description>Loyal Puli 1.5 (NAL, Apache base, 64GB fits); Freenet 1.0 (AGPL); LZ4 1.12.0 (BSD/GPL, CVEs coming); Ruby 4.1.0; Rogue roguelm 0.1.1 (Apache-2.0). Tool: Neutrino-2/fermion (Fermion Community License). Quick: Distrobox 2.0; vLLM 0.36.0; SVT-AV2 v0.1. Watch: LZ4 advisories, Puli independent checks.</description>
+      <itunes:summary>Loyal Puli 1.5 (NAL, Apache base, 64GB fits); Freenet 1.0 (AGPL); LZ4 1.12.0 (BSD/GPL, CVEs coming); Ruby 4.1.0; Rogue roguelm 0.1.1 (Apache-2.0). Tool: Neutrino-2/fermion (Fermion Community License). Quick: Distrobox 2.0; vLLM 0.36.0; SVT-AV2 v0.1. Watch: LZ4 advisories, Puli independent checks.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-26.mp3" length="7480748" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>935</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Friday, December 25, 2026</title>
       <description>anacron backdoor CVE-2026-159651 (Debian 2.3-53.1); AirDrop 0-click via TLS bug CVE-2026-114015 (iOS 27.3.1, Calif); ZeroTier incident; Rapid-MLX 1.2.4 (Apache-2.0); Ollama 0.40.26 (MIT); OXIL 0.2.5/0.2.6 (Apache-2.0, Mistral 5 Nano on Macs); Semafor open-source AI Washington coalition/TRACE Act. Tool: Pi (MIT). Quick: Ruby 4.1 (unverified release); Geerling Arm Hackintosh; Nemotron Dory 2.0 4B. Watch: anacron fix in testing/Ubuntu, ZeroTier forensics.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1216</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Saturday, December 19, 2026</title>
-      <description>Immich 4.0.0 (AGPL-3.0, Postgres 19, FUTO Backups paid from Jan); MLX 0.33.0 (MIT, opt-in int8 NAX); oMLX 0.8.7 (Apache-2.0, NemoChonk Nano 58.4GB tight on 64GB, oQh); Muse Glimmer 1.5 30B (Apache-2.0, INT4 for M5+, no native engine support yet); libjpeg-turbo maintainer burnout (AI bug reports, frozen to 2028); Anthropic Rattle/AnTT (Apache-2.0, research preview, parser spec bugs). Tool: FLiTo (Apple AMLR, MLX image-to-3D). Quick: CockroachDB private development; Linux Mint 27; Git 2.98-rc2; Rapid-MLX 1.2.0. Watch: Muse Glimmer engine support, Immich 4.0.x.</description>
-      <itunes:summary>Immich 4.0.0 (AGPL-3.0, Postgres 19, FUTO Backups paid from Jan); MLX 0.33.0 (MIT, opt-in int8 NAX); oMLX 0.8.7 (Apache-2.0, NemoChonk Nano 58.4GB tight on 64GB, oQh); Muse Glimmer 1.5 30B (Apache-2.0, INT4 for M5+, no native engine support yet); libjpeg-turbo maintainer burnout (AI bug reports, frozen to 2028); Anthropic Rattle/AnTT (Apache-2.0, research preview, parser spec bugs). Tool: FLiTo (Apple AMLR, MLX image-to-3D). Quick: CockroachDB private development; Linux Mint 27; Git 2.98-rc2; Rapid-MLX 1.2.0. Watch: Muse Glimmer engine support, Immich 4.0.x.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-19.mp3" length="9092396" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1136</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
