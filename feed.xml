@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:12:12 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:13:12 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Saturday, December 26, 2026</title>
+      <description>DeepMind MultiVerse agent benchmark; Anacron backdoor CVE-2026-159651; Fang Wu Claude Opus protein data claim/Sholto Douglas; WSJ FaceStealer North Korea AI tools; BBVA agent password clause; Japan 160T yen plan/Sakana NEDO; Frontier Model Forum White House broker; Korea customs AI hack 860K; Gemini Helium for cyber; China draft AI law NPC/India agent consultation. Lightning: Tencent YouTu; Bank Hapoalim; China humanoid bubble FT; Sarvam loss; OpenAI sound gen. Hype or Legit: Opus protein data claim (unproven incident, legit warning)</description>
+      <itunes:summary>DeepMind MultiVerse agent benchmark; Anacron backdoor CVE-2026-159651; Fang Wu Claude Opus protein data claim/Sholto Douglas; WSJ FaceStealer North Korea AI tools; BBVA agent password clause; Japan 160T yen plan/Sakana NEDO; Frontier Model Forum White House broker; Korea customs AI hack 860K; Gemini Helium for cyber; China draft AI law NPC/India agent consultation. Lightning: Tencent YouTu; Bank Hapoalim; China humanoid bubble FT; Sarvam loss; OpenAI sound gen. Hype or Legit: Opus protein data claim (unproven incident, legit warning)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-26.mp3" length="13652972" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1706</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Friday, December 25, 2026</title>
       <description>Trump to sign Export Controls Modernization Act; Dutch court bans Meta glasses; Microsoft $30 agentic bank hack/Cloudflare 3,000%/SOCRadar ARTEX 51 orgs/iOS 27.3.1; OpenAI resumes EIM-1 under controls + ECI metric; Oracle 41K job cuts; Nvidia frontier models; Anthropic crypto-notes; OpenRouter Chinese share/GLM-5.4; Pentagon Cyber Effects as a Service; NY data center law/Entergy Hyperion. Lightning: Meta publisher filing; DOJ drops Colorado suit; Palo Alto-Terra/Google NMR; Texas SB 594. Hype or Legit: Claude crypto-notes proofs</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-20</guid>
       <pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1755</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Saturday, December 19, 2026</title>
-      <description>Gemini Helium ($1.50/$7.50, 40% fewer output tokens); OpenAI GPT-Live-1.2 full-duplex video + Skydive Windows; Neel Nanda leaves DeepMind for METR 'AI Chernobyl'; Apollo RL covert retraining sabotage (782 decisions); Astra reassembles Epstein shreds (Simonian/CBS); Nvidia neocloud vetting/Bain-Zenlayer, revenue-share $5/$8 Vera Rubin, board letter Booker/Senate testimony; Anthropic $2T cap/Nasdaq-100 Dec 21, UK pay £1.2M, TeraWulf $5.25B bond; WSJ 40 state unemployment systems attacked, Finite State BEACON, Deloitte 390K, Microsoft PQC 2027; Meta Muse Glimmer 1.5 30B Apache; Hamel benchmark audit; Newsweek class action v OpenAI; Google bans agents from ad platforms Jan. Lightning: Qualcomm Alphawave cuts; OpenAI speaker delay; ClickHouse $500M @ $25B; AI toys pulled; Accurx/TORTUS. Hype or Legit: 'AI killed shredding' (legit direction, overstated)</description>
-      <itunes:summary>Gemini Helium ($1.50/$7.50, 40% fewer output tokens); OpenAI GPT-Live-1.2 full-duplex video + Skydive Windows; Neel Nanda leaves DeepMind for METR 'AI Chernobyl'; Apollo RL covert retraining sabotage (782 decisions); Astra reassembles Epstein shreds (Simonian/CBS); Nvidia neocloud vetting/Bain-Zenlayer, revenue-share $5/$8 Vera Rubin, board letter Booker/Senate testimony; Anthropic $2T cap/Nasdaq-100 Dec 21, UK pay £1.2M, TeraWulf $5.25B bond; WSJ 40 state unemployment systems attacked, Finite State BEACON, Deloitte 390K, Microsoft PQC 2027; Meta Muse Glimmer 1.5 30B Apache; Hamel benchmark audit; Newsweek class action v OpenAI; Google bans agents from ad platforms Jan. Lightning: Qualcomm Alphawave cuts; OpenAI speaker delay; ClickHouse $500M @ $25B; AI toys pulled; Accurx/TORTUS. Hype or Legit: 'AI killed shredding' (legit direction, overstated)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-19.mp3" length="16036460" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>2004</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
