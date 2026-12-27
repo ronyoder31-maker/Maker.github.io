@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:13:12 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:11:26 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Sunday, December 27, 2026</title>
+      <description>Claude saved logins/BBVA; AI attacks on 50+ Chinese payment firms/Group-IB/Microsoft $30/Korea customs; Huang 'I let you down' memo/export bill/Supermicro; Science study chatbots abandon medical advice; Microsoft agents Photos Gallery 1,021 commits; Wired patching volume; Musk SpaceX 3.6T Grok claim; data center lame-duck permits/Tokyo GLP suit/NY law/nuclear uprates; Japan AI incident bill/NII llm-jp-4.2/Neutrino-2/Amazon Ergo/Ant Ling-3.3. Lightning: HelloFresh breach; Delhi HC AI prompt fine; Canva 74%; SSI trademarks. Hype or Legit: Musk 3.6T in 20 days (legit direction, unverified)</description>
+      <itunes:summary>Claude saved logins/BBVA; AI attacks on 50+ Chinese payment firms/Group-IB/Microsoft $30/Korea customs; Huang 'I let you down' memo/export bill/Supermicro; Science study chatbots abandon medical advice; Microsoft agents Photos Gallery 1,021 commits; Wired patching volume; Musk SpaceX 3.6T Grok claim; data center lame-duck permits/Tokyo GLP suit/NY law/nuclear uprates; Japan AI incident bill/NII llm-jp-4.2/Neutrino-2/Amazon Ergo/Ant Ling-3.3. Lightning: HelloFresh breach; Delhi HC AI prompt fine; Canva 74%; SSI trademarks. Hype or Legit: Musk 3.6T in 20 days (legit direction, unverified)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-27.mp3" length="12897836" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1612</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Saturday, December 26, 2026</title>
       <description>DeepMind MultiVerse agent benchmark; Anacron backdoor CVE-2026-159651; Fang Wu Claude Opus protein data claim/Sholto Douglas; WSJ FaceStealer North Korea AI tools; BBVA agent password clause; Japan 160T yen plan/Sakana NEDO; Frontier Model Forum White House broker; Korea customs AI hack 860K; Gemini Helium for cyber; China draft AI law NPC/India agent consultation. Lightning: Tencent YouTu; Bank Hapoalim; China humanoid bubble FT; Sarvam loss; OpenAI sound gen. Hype or Legit: Opus protein data claim (unproven incident, legit warning)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1651</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Sunday, December 20, 2026</title>
-      <description>Anthropic blocks LLM pretraining research (compute multipliers, Opus 5.5 bio flags); Google Cogentic math proofs; OpenAI Codex oversight study (43% unsure); agentic hacking Artex/Cairn/Strix + Barracuda/ServiceNow/Cisco/Mitel exploits; Commerce 47-entity list + Taiwan probe; Reuters youth jobs/Pew/CarMax; Robinhood Grok Bot + FAA SMART whistleblower; Meta Muse Interests ads; AMD DeepSeek V4.1 Flash local. Lightning: Nvidia SuperSONIC; India chatbot draft; Amazon glasses; UK Home Office age AI; Windows UEFI/Siri agents/ChatGPT Watch. Hype or Legit: OpenAI BSD rank claim (unverified)</description>
-      <itunes:summary>Anthropic blocks LLM pretraining research (compute multipliers, Opus 5.5 bio flags); Google Cogentic math proofs; OpenAI Codex oversight study (43% unsure); agentic hacking Artex/Cairn/Strix + Barracuda/ServiceNow/Cisco/Mitel exploits; Commerce 47-entity list + Taiwan probe; Reuters youth jobs/Pew/CarMax; Robinhood Grok Bot + FAA SMART whistleblower; Meta Muse Interests ads; AMD DeepSeek V4.1 Flash local. Lightning: Nvidia SuperSONIC; India chatbot draft; Amazon glasses; UK Home Office age AI; Windows UEFI/Siri agents/ChatGPT Watch. Hype or Legit: OpenAI BSD rank claim (unverified)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-20.mp3" length="14040428" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1755</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
