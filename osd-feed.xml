@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:35:48 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:36:04 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Sunday, December 27, 2026</title>
+      <description>Open Mercato CI secrets incident (MIT); MTPLX 3.2.0 (Apache-2.0, Mistral 5 Nano 64GB via SSD); Splash 1.9.2 (Apache-2.0, M5 Pro 64GB); Proxmox spiceterm CVE-2026-157312; Shotcut 27.1 alpha (GPL-3.0). Tool: Quench 0.3.6 (Apache-2.0). Quick: AdalFlow PyPI stealer; Epoch laptop-open-models gap; vMLX 1.6.106; Inferrax 0.1.1. Watch: Open Mercato rotation, MTPLX 64GB repro, Shotcut macOS Vulkan.</description>
+      <itunes:summary>Open Mercato CI secrets incident (MIT); MTPLX 3.2.0 (Apache-2.0, Mistral 5 Nano 64GB via SSD); Splash 1.9.2 (Apache-2.0, M5 Pro 64GB); Proxmox spiceterm CVE-2026-157312; Shotcut 27.1 alpha (GPL-3.0). Tool: Quench 0.3.6 (Apache-2.0). Quick: AdalFlow PyPI stealer; Epoch laptop-open-models gap; vMLX 1.6.106; Inferrax 0.1.1. Watch: Open Mercato rotation, MTPLX 64GB repro, Shotcut macOS Vulkan.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-27.mp3" length="8504684" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1063</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Saturday, December 26, 2026</title>
       <description>Loyal Puli 1.5 (NAL, Apache base, 64GB fits); Freenet 1.0 (AGPL); LZ4 1.12.0 (BSD/GPL, CVEs coming); Ruby 4.1.0; Rogue roguelm 0.1.1 (Apache-2.0). Tool: Neutrino-2/fermion (Fermion Community License). Quick: Distrobox 2.0; vLLM 0.36.0; SVT-AV2 v0.1. Watch: LZ4 advisories, Puli independent checks.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1018</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Sunday, December 20, 2026</title>
-      <description>Node.js 26.15.1 CVE-2026-143945 (MIT, JSON.parse UAF 9.8); Starship 1.28.1 GHSA-m9f3 (ISC); MITNC-1.0 license (source-available); SSHush (MIT, early preview); Rush-Omni-2B (Apache-2.0, self-reported); SVT-AV2 v0.1-rc2 (BSD-3-Clause-Clear); FLAME (LGPL-2+). Tool: DwarfStar ds4 (MIT, 64GB Qwen4 Q4/Mistral5 nano-balanced). Quick: krb5 1.22.5 CVE-2026-155441; Apache Traffic Server 39 CVEs; mlx-serve 26.12.6 (96GB for Nemochonk original); 1Password postmortem. Watch: Linux 7.4, Starship CVE, Node exploitation.</description>
-      <itunes:summary>Node.js 26.15.1 CVE-2026-143945 (MIT, JSON.parse UAF 9.8); Starship 1.28.1 GHSA-m9f3 (ISC); MITNC-1.0 license (source-available); SSHush (MIT, early preview); Rush-Omni-2B (Apache-2.0, self-reported); SVT-AV2 v0.1-rc2 (BSD-3-Clause-Clear); FLAME (LGPL-2+). Tool: DwarfStar ds4 (MIT, 64GB Qwen4 Q4/Mistral5 nano-balanced). Quick: krb5 1.22.5 CVE-2026-155441; Apache Traffic Server 39 CVEs; mlx-serve 26.12.6 (96GB for Nemochonk original); 1Password postmortem. Watch: Linux 7.4, Starship CVE, Node exploitation.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-20.mp3" length="9733676" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1216</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
