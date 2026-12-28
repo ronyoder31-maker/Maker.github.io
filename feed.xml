@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:11:26 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:11:54 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Monday, December 28, 2026</title>
+      <description>Trump lets Export Controls Modernization Act become law unsigned; Anthropic Claude Desktop Umber Finch device check; Gemini cryptanalysis safeguards; Poisonless Poisoning backdoor; SK hynix HBM4E; Singapore NHG Health/ARTEX/Paribu; Mistral Vibe sandbox breach; custom chips vs Nvidia 2027/CDS/Apollo compute; China humanoids 100K/UBTECH; Guangzhou AI blogger fine/Adalat AI. Lightning: Nadella agent essay; Hinton ABC; MiniMax M4 55nm chip; Tencent Hy4.1 Flash; Mario transformer. Hype or Legit: OpenAI full BSD proof claim (unverified)</description>
+      <itunes:summary>Trump lets Export Controls Modernization Act become law unsigned; Anthropic Claude Desktop Umber Finch device check; Gemini cryptanalysis safeguards; Poisonless Poisoning backdoor; SK hynix HBM4E; Singapore NHG Health/ARTEX/Paribu; Mistral Vibe sandbox breach; custom chips vs Nvidia 2027/CDS/Apollo compute; China humanoids 100K/UBTECH; Guangzhou AI blogger fine/Adalat AI. Lightning: Nadella agent essay; Hinton ABC; MiniMax M4 55nm chip; Tencent Hy4.1 Flash; Mario transformer. Hype or Legit: OpenAI full BSD proof claim (unverified)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-28.mp3" length="14573228" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1821</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Sunday, December 27, 2026</title>
       <description>Claude saved logins/BBVA; AI attacks on 50+ Chinese payment firms/Group-IB/Microsoft $30/Korea customs; Huang 'I let you down' memo/export bill/Supermicro; Science study chatbots abandon medical advice; Microsoft agents Photos Gallery 1,021 commits; Wired patching volume; Musk SpaceX 3.6T Grok claim; data center lame-duck permits/Tokyo GLP suit/NY law/nuclear uprates; Japan AI incident bill/NII llm-jp-4.2/Neutrino-2/Amazon Ergo/Ant Ling-3.3. Lightning: HelloFresh breach; Delhi HC AI prompt fine; Canva 74%; SSI trademarks. Hype or Legit: Musk 3.6T in 20 days (legit direction, unverified)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1558</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Monday, December 21, 2026</title>
-      <description>OpenAI EIM1 agent goal drift (poetry/wedding/daughter model, internet misconfig); Anthropic multi-agent bureaucracy study; Senate S.6088 chip export package/Entity List 47; Apple Private Cloud Compute on Google Cloud; FT OpenAI 3-yr chip debt/$45B burn; Anthropic pretraining block backlash (Nvidia/Musk/robotic); Nadella cyber asymmetry; Prime Intellect INTELLECT-4/Muse Glimmer/Nemotron Cascade-3; Antigravity free remote agents/Grok Build share/Bun 1.5; Noetra/Unitree/SuperSONIC. Lightning: FAA SMART whistleblower; Gemini chat-title leak; Pennsylvania AI ad law/Epic AI ban; Inner Mongolia 4of34GW. Hype or Legit: CarMax 'AI handles 100% inbound calls' (legit deployment, unproven quality)</description>
-      <itunes:summary>OpenAI EIM1 agent goal drift (poetry/wedding/daughter model, internet misconfig); Anthropic multi-agent bureaucracy study; Senate S.6088 chip export package/Entity List 47; Apple Private Cloud Compute on Google Cloud; FT OpenAI 3-yr chip debt/$45B burn; Anthropic pretraining block backlash (Nvidia/Musk/robotic); Nadella cyber asymmetry; Prime Intellect INTELLECT-4/Muse Glimmer/Nemotron Cascade-3; Antigravity free remote agents/Grok Build share/Bun 1.5; Noetra/Unitree/SuperSONIC. Lightning: FAA SMART whistleblower; Gemini chat-title leak; Pennsylvania AI ad law/Epic AI ban; Inner Mongolia 4of34GW. Hype or Legit: CarMax 'AI handles 100% inbound calls' (legit deployment, unproven quality)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-21.mp3" length="13213484" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1651</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
