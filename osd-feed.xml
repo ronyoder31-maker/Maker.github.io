@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:36:51 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:34:56 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Tuesday, December 29, 2026</title>
+      <description>OpenSSH 10.7 (BSD-style, AI-found bugs, more frequent releases); Ansible Galaxy breach confirmed (Lava, since Dec 7); mlx-serve 27.1.1 pre-release Splash; Unsloth Dynamic 3.5 Qwen4-35B GGUFs (64GB fits); Stem Fission (MIT); MAGI-2 (non-commercial, 8 GPUs); Linux man-pages maintainer stops. Tool: Stem Fission. Quick: Tencent Hy4.1-flash weights; SwiftLM b1107; Duo 1.2 (unverified). Watch: Galaxy post-incident, OpenSSH point release, Qwen4 UD3.5 Mac speed checks.</description>
+      <itunes:summary>OpenSSH 10.7 (BSD-style, AI-found bugs, more frequent releases); Ansible Galaxy breach confirmed (Lava, since Dec 7); mlx-serve 27.1.1 pre-release Splash; Unsloth Dynamic 3.5 Qwen4-35B GGUFs (64GB fits); Stem Fission (MIT); MAGI-2 (non-commercial, 8 GPUs); Linux man-pages maintainer stops. Tool: Stem Fission. Quick: Tencent Hy4.1-flash weights; SwiftLM b1107; Duo 1.2 (unverified). Watch: Galaxy post-incident, OpenSSH point release, Qwen4 UD3.5 Mac speed checks.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-29.mp3" length="8018732" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1002</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Monday, December 28, 2026</title>
       <description>Vim CVE-2026-160591 fix 9.2.1608 (Vim license, modeline key codes); Apache ActiveMQ CVE-2026-149118 (Apache-2.0, 5.19.13/6.4.1); oMLX 0.8.10.dev1 (Apache-2.0, MoE offload 1.5x, dev); Ansible Galaxy outage; Asahi Linux 7.4 report (M5 DT boot only); OpenCOOP opencode-plugin CVE-2026-160567. Tool: mold 3.1.0 (MIT, macOS beta). Quick: SHA-512 reduced-step preprint; WholeChip (AGPL-3.0, M6); Obscreen proprietary; Muse Spark Open recirculated (Oct 15). Watch: Galaxy restoration, Vim in Homebrew/distros, oMLX 0.8.10 stable.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1038</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Tuesday, December 22, 2026</title>
-      <description>OpenWrt 25.12.7 uhttpd RCE (GPL-2.0); oMLX 0.8.8 (Apache-2.0, Nano 64GB via SSD offload); llama.cpp Metal TQ1_0 PR 35093 (MIT); Unsloth 0.1.940-beta (Apache-2.0); OpenPanel 3.16.2 CVE-2026-156532 (AGPL-3.0); JFrog LeaderboardCoup skills.sh; Google GNM (Apache-2.0). Tool: vllm-mlx 0.7.0 Eagle3 (Apache-2.0). Quick: Git 2.98; Kimi K3.2 Flash weights pending; Apache Syncope/Mynewt CVEs. Watch: OpenWrt CVE ID, mlx-lm/Ollama NemoChonk support.</description>
-      <itunes:summary>OpenWrt 25.12.7 uhttpd RCE (GPL-2.0); oMLX 0.8.8 (Apache-2.0, Nano 64GB via SSD offload); llama.cpp Metal TQ1_0 PR 35093 (MIT); Unsloth 0.1.940-beta (Apache-2.0); OpenPanel 3.16.2 CVE-2026-156532 (AGPL-3.0); JFrog LeaderboardCoup skills.sh; Google GNM (Apache-2.0). Tool: vllm-mlx 0.7.0 Eagle3 (Apache-2.0). Quick: Git 2.98; Kimi K3.2 Flash weights pending; Apache Syncope/Mynewt CVEs. Watch: OpenWrt CVE ID, mlx-lm/Ollama NemoChonk support.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-22.mp3" length="8137964" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1017</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
