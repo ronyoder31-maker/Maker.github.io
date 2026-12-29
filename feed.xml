@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:11:54 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:16:33 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Tuesday, December 29, 2026</title>
+      <description>OpenAI Q4 miss/$13.5B burn/IPO; Nvidia frontier-model + hardware rental/Megaspeed Singapore charges/export law Jan 2; seven researchers' safety declarations (RI, KY, NH, NM suit); Claude Desktop Umber Finch update; Citrix Endpoint Management cloud breach CVE Axis; LiteLLM React2Shell $1M key/Halo2Shell/Ansible Galaxy/UI-TARS MCP/Wyoming emergency/China banks; Nscale Monarch collapse (Anthropic $45B); DeepSeek V4.1-Flash on Huawei Ascend/Tencent-Enflame; Waymo Pennsylvania; IDF robotics branch; Korea PIPC agent guide/HHS HTI-5/Amazon Health AI; Codex Cloud iPhone previews/Bedrock Managed Agents/Apple v OpenAI/Apple PCC on Google. Lightning: Seoul ChatGPT cheating ring; DT-OCR; Tencent Hypa; benchmark audit; poisonless poisoning. Hype or Legit: Moore Threads Lushan 50x ray tracing (hype framing)</description>
+      <itunes:summary>OpenAI Q4 miss/$13.5B burn/IPO; Nvidia frontier-model + hardware rental/Megaspeed Singapore charges/export law Jan 2; seven researchers' safety declarations (RI, KY, NH, NM suit); Claude Desktop Umber Finch update; Citrix Endpoint Management cloud breach CVE Axis; LiteLLM React2Shell $1M key/Halo2Shell/Ansible Galaxy/UI-TARS MCP/Wyoming emergency/China banks; Nscale Monarch collapse (Anthropic $45B); DeepSeek V4.1-Flash on Huawei Ascend/Tencent-Enflame; Waymo Pennsylvania; IDF robotics branch; Korea PIPC agent guide/HHS HTI-5/Amazon Health AI; Codex Cloud iPhone previews/Bedrock Managed Agents/Apple v OpenAI/Apple PCC on Google. Lightning: Seoul ChatGPT cheating ring; DT-OCR; Tencent Hypa; benchmark audit; poisonless poisoning. Hype or Legit: Moore Threads Lushan 50x ray tracing (hype framing)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-29.mp3" length="14051372" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1756</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Monday, December 28, 2026</title>
       <description>Trump lets Export Controls Modernization Act become law unsigned; Anthropic Claude Desktop Umber Finch device check; Gemini cryptanalysis safeguards; Poisonless Poisoning backdoor; SK hynix HBM4E; Singapore NHG Health/ARTEX/Paribu; Mistral Vibe sandbox breach; custom chips vs Nvidia 2027/CDS/Apollo compute; China humanoids 100K/UBTECH; Guangzhou AI blogger fine/Adalat AI. Lightning: Nadella agent essay; Hinton ABC; MiniMax M4 55nm chip; Tencent Hy4.1 Flash; Mario transformer. Hype or Legit: OpenAI full BSD proof claim (unverified)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1692</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Tuesday, December 22, 2026</title>
-      <description>Claude Opus 5.6/Sonnet 5.6 + safeguards backlash/IACR/holiday usage; House 331-0 chip export package to Trump/Huang apology; OpenAI Voyager GPT-Ada + GPT-6.2 Cyber; Nvidia-Hugging Face $13B senators letter; CVE-2026-70094 AI IDE zero-click; Claude constitution v2; Apple iOS 27.3 zero-day/Keycloak; Antigravity mobile not in EU; Meta Muse Network; Kimi K3.2 Flash/DeepSeek Huawei+Nvidia. Lightning: LeaderboardCoup skills.sh; Frontier Model Forum; Donut backhoe humanoid; Apkudo $105M. Hype or Legit: Cherny 'software faster to build than plan' (legit direction, overstated)</description>
-      <itunes:summary>Claude Opus 5.6/Sonnet 5.6 + safeguards backlash/IACR/holiday usage; House 331-0 chip export package to Trump/Huang apology; OpenAI Voyager GPT-Ada + GPT-6.2 Cyber; Nvidia-Hugging Face $13B senators letter; CVE-2026-70094 AI IDE zero-click; Claude constitution v2; Apple iOS 27.3 zero-day/Keycloak; Antigravity mobile not in EU; Meta Muse Network; Kimi K3.2 Flash/DeepSeek Huawei+Nvidia. Lightning: LeaderboardCoup skills.sh; Frontier Model Forum; Donut backhoe humanoid; Apkudo $105M. Hype or Legit: Cherny 'software faster to build than plan' (legit direction, overstated)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-22.mp3" length="12470060" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1558</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
