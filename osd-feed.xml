@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:34:56 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:36:29 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Wednesday, December 30, 2026</title>
+      <description>glibc OUTPUT_CHARSET root CVE-2026-136270 (LGPL, fixed Dec 8); ConfusedTCP CVE-2026-157840 (kernel, no 6.12/6.6/6.1 patch); Rapid-MLX 1.2.6 (Apache-2.0); MLX PR 5323 MoE buffer (open) + FP8 base M5 fix; Inferrax 0.2.0 (MIT, DeepSeek-V4.1 on 64GB claim); Marlin-4B (Apache-2.0, self-reported); MiniCPM-o 5.5 (Apache-2.0). Tool: Trapman (MIT). Quick: Agent-Venus OptiQ; ReactOS; zlib Linux 7.5; Ur Project. Watch: ConfusedTCP stable patches, MLX #5323 merge.</description>
+      <itunes:summary>glibc OUTPUT_CHARSET root CVE-2026-136270 (LGPL, fixed Dec 8); ConfusedTCP CVE-2026-157840 (kernel, no 6.12/6.6/6.1 patch); Rapid-MLX 1.2.6 (Apache-2.0); MLX PR 5323 MoE buffer (open) + FP8 base M5 fix; Inferrax 0.2.0 (MIT, DeepSeek-V4.1 on 64GB claim); Marlin-4B (Apache-2.0, self-reported); MiniCPM-o 5.5 (Apache-2.0). Tool: Trapman (MIT). Quick: Agent-Venus OptiQ; ReactOS; zlib Linux 7.5; Ur Project. Watch: ConfusedTCP stable patches, MLX #5323 merge.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-30.mp3" length="9610796" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1201</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Tuesday, December 29, 2026</title>
       <description>OpenSSH 10.7 (BSD-style, AI-found bugs, more frequent releases); Ansible Galaxy breach confirmed (Lava, since Dec 7); mlx-serve 27.1.1 pre-release Splash; Unsloth Dynamic 3.5 Qwen4-35B GGUFs (64GB fits); Stem Fission (MIT); MAGI-2 (non-commercial, 8 GPUs); Linux man-pages maintainer stops. Tool: Stem Fission. Quick: Tencent Hy4.1-flash weights; SwiftLM b1107; Duo 1.2 (unverified). Watch: Galaxy post-incident, OpenSSH point release, Qwen4 UD3.5 Mac speed checks.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1014</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Wednesday, December 23, 2026</title>
-      <description>Forgejo Actions unpatched vuln (exploited on Codeberg, disable Actions); Aurora Silicon Linux beta M1-M6 (MIT installer); mlx-vlm 0.8.6 (MIT, Muse Glimmer/Mistral 5); LM Studio Bionic 1.2.8; Rapid-MLX 1.2.3 (Apache-2.0, load memory fix). Tool: garak (Apache-2.0). Quick: Linux 7.3 LTS; Microsoft LiteBox 0.2.0 (MIT); MLX main Metal SVD. Watch: Forgejo fix/CVE before Dec 29 claim, Mistral 5 Nano 64GB guidance.</description>
-      <itunes:summary>Forgejo Actions unpatched vuln (exploited on Codeberg, disable Actions); Aurora Silicon Linux beta M1-M6 (MIT installer); mlx-vlm 0.8.6 (MIT, Muse Glimmer/Mistral 5); LM Studio Bionic 1.2.8; Rapid-MLX 1.2.3 (Apache-2.0, load memory fix). Tool: garak (Apache-2.0). Quick: Linux 7.3 LTS; Microsoft LiteBox 0.2.0 (MIT); MLX main Metal SVD. Watch: Forgejo fix/CVE before Dec 29 claim, Mistral 5 Nano 64GB guidance.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-23.mp3" length="8308844" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1038</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
