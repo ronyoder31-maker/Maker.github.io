@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:13:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:12:43 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Thursday, December 31, 2026</title>
+      <description>NSA/officials name at-risk crypto (DSA, old DH, pairing, P-256/Ed25519); SpaceX distilled Claude for Grok/Musk reply/Tesla cutoff; Amodei security priority/compute-security bill/Gemini 4 theft FBI+SEC/five governors pact/Feb 9 hearing; Broadcom-Oracle $15.7B Jalapeño loan/SK hynix ASML/NRG 1GW; Pentagon SpaceX $2.84B; four state cyber emergencies/Numa HaloPSA/RBI drills; AB 1709 ruling/Meta layoff ruling/China DABUS; Korea 4.645T won frontier AI; Alibaba Qwen-Audio-4/Image-3.5. Lightning: CVA/XTX HK IPOs; Palantir record; Kailum Graves Pangram; Copilot billing; Claude genealogy refusal. Hype or Legit: Qwen-Image-3.5 100 edits (legit direction, unproven)</description>
+      <itunes:summary>NSA/officials name at-risk crypto (DSA, old DH, pairing, P-256/Ed25519); SpaceX distilled Claude for Grok/Musk reply/Tesla cutoff; Amodei security priority/compute-security bill/Gemini 4 theft FBI+SEC/five governors pact/Feb 9 hearing; Broadcom-Oracle $15.7B Jalapeño loan/SK hynix ASML/NRG 1GW; Pentagon SpaceX $2.84B; four state cyber emergencies/Numa HaloPSA/RBI drills; AB 1709 ruling/Meta layoff ruling/China DABUS; Korea 4.645T won frontier AI; Alibaba Qwen-Audio-4/Image-3.5. Lightning: CVA/XTX HK IPOs; Palantir record; Kailum Graves Pangram; Copilot billing; Claude genealogy refusal. Hype or Legit: Qwen-Image-3.5 100 edits (legit direction, unproven)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-31.mp3" length="15903788" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0100</pubDate>
+      <itunes:duration>1987</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Wednesday, December 30, 2026</title>
       <description>Google Gemini 4 Hydrogen/Carbon code theft; Langlands AI proof claim/MIT audit; Claude Desktop test backlash (Dec 15-27, &lt;10%); Nvidia grip loosens/Google TPU/Meta Crux/Huang-Megaspeed NYT; five AI CEOs House hearing Feb 9; Meta Wang leaked audio; Opus 5.6 30-day retention; Moore Threads S6000/S180/DeepSeek Huawei; Robbyant $840M/China legged-robot export rules/IDF branch; Samsung SPICA/worst quarter/TechCrunch 2027; Apple PCC on Google/Surface Laptop Ultra. Lightning: Singapore Pools; Entrust-PlainID; Italy gigafactory; Sand AI Magi-2; Sony PlayStation AI training. Hype or Legit: Langlands proof (legit direction, unproven)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-25</guid>
       <pubDate>Fri, 25 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1506</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Thursday, December 24, 2026</title>
-      <description>Altman federal AI agency/capability limits + White House enforcement memo; Anthropic OSS Scanner results (85K reports, 21K patched); Cloudflare 3,000% IR calls/Ivanti ARTEX/CISA ServiceNow/PyMilvus; OpenAI $90B 2027 compute bill/IPO/Oracle-Ellison; Tesla first Cybercab delivery + NHTSA; SEC 'super intelligence' Anthropic prospectus; looped models GLM-5.4/Nvidia Dory 2.0; Busan truce extension/Intel Crescent Island China/SK Hynix $10B fund; Roblox Texas $75M. Lightning: Red Hat OpenShift AI 9.9; ChatGPT meeting dot; Palo Alto-Terra; India WhatsApp antitrust; Daybreak refusals. Hype or Legit: Nvidia Dory 4B beats 35B (legit direction, overstated)</description>
-      <itunes:summary>Altman federal AI agency/capability limits + White House enforcement memo; Anthropic OSS Scanner results (85K reports, 21K patched); Cloudflare 3,000% IR calls/Ivanti ARTEX/CISA ServiceNow/PyMilvus; OpenAI $90B 2027 compute bill/IPO/Oracle-Ellison; Tesla first Cybercab delivery + NHTSA; SEC 'super intelligence' Anthropic prospectus; looped models GLM-5.4/Nvidia Dory 2.0; Busan truce extension/Intel Crescent Island China/SK Hynix $10B fund; Roblox Texas $75M. Lightning: Red Hat OpenShift AI 9.9; ChatGPT meeting dot; Palo Alto-Terra; India WhatsApp antitrust; Daybreak refusals. Hype or Legit: Nvidia Dory 4B beats 35B (legit direction, overstated)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-24.mp3" length="14880812" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1860</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
