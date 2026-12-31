@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:36:29 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:35:45 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Thursday, December 31, 2026</title>
+      <description>SOGo CVE-2026-160795 exploited file read (fix 5.12.15); UI-TARS MCP CVE-2026-81735 exploited, NPM unpatched; oMLX 0.8.10.dev2 (Apache-2.0, dev); Refract 0.6.0 (Apache-2.0, experimental, Inkling-2-Mini); Ladybird Windows alpha (BSD-2). Tool: mlx-tcq + Gemma 4 31B TCQ (MIT/Apache-2.0). Quick: NVIDIA vk_video_vapi; Box64 0.4.6; Niri 26.12; GNU Hurd UEFI/NVMe. Watch: SOGo PoC, UI-TARS NPM, oMLX 0.8.10 stable.</description>
+      <itunes:summary>SOGo CVE-2026-160795 exploited file read (fix 5.12.15); UI-TARS MCP CVE-2026-81735 exploited, NPM unpatched; oMLX 0.8.10.dev2 (Apache-2.0, dev); Refract 0.6.0 (Apache-2.0, experimental, Inkling-2-Mini); Ladybird Windows alpha (BSD-2). Tool: mlx-tcq + Gemma 4 31B TCQ (MIT/Apache-2.0). Quick: NVIDIA vk_video_vapi; Box64 0.4.6; Niri 26.12; GNU Hurd UEFI/NVMe. Watch: SOGo PoC, UI-TARS NPM, oMLX 0.8.10 stable.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-31.mp3" length="10269740" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:00 +0100</pubDate>
+      <itunes:duration>1283</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Wednesday, December 30, 2026</title>
       <description>glibc OUTPUT_CHARSET root CVE-2026-136270 (LGPL, fixed Dec 8); ConfusedTCP CVE-2026-157840 (kernel, no 6.12/6.6/6.1 patch); Rapid-MLX 1.2.6 (Apache-2.0); MLX PR 5323 MoE buffer (open) + FP8 base M5 fix; Inferrax 0.2.0 (MIT, DeepSeek-V4.1 on 64GB claim); Marlin-4B (Apache-2.0, self-reported); MiniCPM-o 5.5 (Apache-2.0). Tool: Trapman (MIT). Quick: Agent-Venus OptiQ; ReactOS; zlib Linux 7.5; Ur Project. Watch: ConfusedTCP stable patches, MLX #5323 merge.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-25</guid>
       <pubDate>Fri, 25 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>1130</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Thursday, December 24, 2026</title>
-      <description>Forgejo CVE-2026-159194 fix 17.0.5/15.0.15 (GPL-3.0+, CVSS 9.9, exploited); Inferrax (MIT, Rust+Metal, 95B MoE ~23GiB, vendor benchmarks); MLX main fp8 block quant PR 5017 (MIT); Aurora Silicon on M6 Mac mini (beta); GNU Coreutils 9.13 (GPL-3.0+). Tool: oMLX 0.8.9 (Apache-2.0, Prefill Accelerator V2). Quick: Linux 7.5 Apple M4 Pro/Max+M5 DTs; curl 2026 review; Kimi K3.2 Flash API-only; OpenWrt reminder. Watch: Forgejo post-incident notes, mlx-lm/LM Studio Mistral 5 Nano, MLX fp8 in tagged release.</description>
-      <itunes:summary>Forgejo CVE-2026-159194 fix 17.0.5/15.0.15 (GPL-3.0+, CVSS 9.9, exploited); Inferrax (MIT, Rust+Metal, 95B MoE ~23GiB, vendor benchmarks); MLX main fp8 block quant PR 5017 (MIT); Aurora Silicon on M6 Mac mini (beta); GNU Coreutils 9.13 (GPL-3.0+). Tool: oMLX 0.8.9 (Apache-2.0, Prefill Accelerator V2). Quick: Linux 7.5 Apple M4 Pro/Max+M5 DTs; curl 2026 review; Kimi K3.2 Flash API-only; OpenWrt reminder. Watch: Forgejo post-incident notes, mlx-lm/LM Studio Mistral 5 Nano, MLX fp8 in tagged release.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-24.mp3" length="8117036" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1014</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
