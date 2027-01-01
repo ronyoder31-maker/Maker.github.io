@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:12:43 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:08:25 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Friday, January 1, 2027</title>
+      <description>ChatGPT Desktop diff upload report/Claude Desktop Sift beacon/Boswell suit; Grok 5 AA index 60; River-1-Base 2.66T open; FCC Starcloud 88,000 sats; Virginia cyber emergency/France ANTS breach; HHS NIH probe 750 papers/Baker; Colorado chatbot law/CA AB 853/export act; Gemini Flash price doubling/Guardian Google kids; White House accord auditors/Amodei; FAA ASI warrant. Lightning: Coinbase Solana $87.5M; Plaud breach; 37signals key; Tesla Optimus Gen 3; Nvidia-SEMCO $6.75B. Hype or Legit: River-1-Base outperforms 2-10x compute (legit direction, unproven)</description>
+      <itunes:summary>ChatGPT Desktop diff upload report/Claude Desktop Sift beacon/Boswell suit; Grok 5 AA index 60; River-1-Base 2.66T open; FCC Starcloud 88,000 sats; Virginia cyber emergency/France ANTS breach; HHS NIH probe 750 papers/Baker; Colorado chatbot law/CA AB 853/export act; Gemini Flash price doubling/Guardian Google kids; White House accord auditors/Amodei; FAA ASI warrant. Lightning: Coinbase Solana $87.5M; Plaud breach; 37signals key; Tesla Optimus Gen 3; Nvidia-SEMCO $6.75B. Hype or Legit: River-1-Base outperforms 2-10x compute (legit direction, unproven)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2027-01-01.mp3" length="14766764" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0100</pubDate>
+      <itunes:duration>1845</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Thursday, December 31, 2026</title>
       <description>NSA/officials name at-risk crypto (DSA, old DH, pairing, P-256/Ed25519); SpaceX distilled Claude for Grok/Musk reply/Tesla cutoff; Amodei security priority/compute-security bill/Gemini 4 theft FBI+SEC/five governors pact/Feb 9 hearing; Broadcom-Oracle $15.7B Jalapeño loan/SK hynix ASML/NRG 1GW; Pentagon SpaceX $2.84B; four state cyber emergencies/Numa HaloPSA/RBI drills; AB 1709 ruling/Meta layoff ruling/China DABUS; Korea 4.645T won frontier AI; Alibaba Qwen-Audio-4/Image-3.5. Lightning: CVA/XTX HK IPOs; Palantir record; Kailum Graves Pangram; Copilot billing; Claude genealogy refusal. Hype or Legit: Qwen-Image-3.5 100 edits (legit direction, unproven)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1706</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Friday, December 25, 2026</title>
-      <description>Trump to sign Export Controls Modernization Act; Dutch court bans Meta glasses; Microsoft $30 agentic bank hack/Cloudflare 3,000%/SOCRadar ARTEX 51 orgs/iOS 27.3.1; OpenAI resumes EIM-1 under controls + ECI metric; Oracle 41K job cuts; Nvidia frontier models; Anthropic crypto-notes; OpenRouter Chinese share/GLM-5.4; Pentagon Cyber Effects as a Service; NY data center law/Entergy Hyperion. Lightning: Meta publisher filing; DOJ drops Colorado suit; Palo Alto-Terra/Google NMR; Texas SB 594. Hype or Legit: Claude crypto-notes proofs</description>
-      <itunes:summary>Trump to sign Export Controls Modernization Act; Dutch court bans Meta glasses; Microsoft $30 agentic bank hack/Cloudflare 3,000%/SOCRadar ARTEX 51 orgs/iOS 27.3.1; OpenAI resumes EIM-1 under controls + ECI metric; Oracle 41K job cuts; Nvidia frontier models; Anthropic crypto-notes; OpenRouter Chinese share/GLM-5.4; Pentagon Cyber Effects as a Service; NY data center law/Entergy Hyperion. Lightning: Meta publisher filing; DOJ drops Colorado suit; Palo Alto-Terra/Google NMR; Texas SB 594. Hype or Legit: Claude crypto-notes proofs</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-25.mp3" length="12050348" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1506</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
