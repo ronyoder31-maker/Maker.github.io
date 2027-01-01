@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/osd-feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily briefing on open-source tools, open-weight models, and local AI on Apple Silicon, with hosts Alex and Sam. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:35:45 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:34:43 +0100</lastBuildDate>
     <itunes:author>Open Source Daily</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/osd/artwork.jpg</url><title>Open Source Daily</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Open Source Daily — Friday, January 1, 2027</title>
+      <description>Argo CD CVE-2026-159562/159564 (Apache-2.0, 3.4.19/3.5.13/3.6.7); Kroki CVE-2026-162920 fix bypassed (use 0.39.0); Agnes 3.1 Flash (Apache-2.0, Mac runtime unverified); River-1 Base (custom license, 5.32TB); Rapid-MLX 1.2.7 + TinyASR (Apache-2.0). Tool: Open Game Master (MIT). Quick: WeeChat 4.10.7 32 vulns; Nu Html Checker KEV; OAuth2 Proxy CVE-2026-162896; Uraion 2.0 35B oQ4e. Watch: Kroki CVE update, Agnes MLX/GGUF quants, Argo CD advisories.</description>
+      <itunes:summary>Argo CD CVE-2026-159562/159564 (Apache-2.0, 3.4.19/3.5.13/3.6.7); Kroki CVE-2026-162920 fix bypassed (use 0.39.0); Agnes 3.1 Flash (Apache-2.0, Mac runtime unverified); River-1 Base (custom license, 5.32TB); Rapid-MLX 1.2.7 + TinyASR (Apache-2.0). Tool: Open Game Master (MIT). Quick: WeeChat 4.10.7 32 vulns; Nu Html Checker KEV; OAuth2 Proxy CVE-2026-162896; Uraion 2.0 35B oQ4e. Watch: Kroki CVE update, Agnes MLX/GGUF quants, Argo CD advisories.</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2027-01-01.mp3" length="8442284" type="audio/mpeg"/>
+      <guid isPermaLink="false">open-source-daily-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:30:00 +0100</pubDate>
+      <itunes:duration>1055</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Open Source Daily — Thursday, December 31, 2026</title>
       <description>SOGo CVE-2026-160795 exploited file read (fix 5.12.15); UI-TARS MCP CVE-2026-81735 exploited, NPM unpatched; oMLX 0.8.10.dev2 (Apache-2.0, dev); Refract 0.6.0 (Apache-2.0, experimental, Inkling-2-Mini); Ladybird Windows alpha (BSD-2). Tool: mlx-tcq + Gemma 4 31B TCQ (MIT/Apache-2.0). Quick: NVIDIA vk_video_vapi; Box64 0.4.6; Niri 26.12; GNU Hurd UEFI/NVMe. Watch: SOGo PoC, UI-TARS NPM, oMLX 0.8.10 stable.</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">open-source-daily-2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 05:30:00 +0100</pubDate>
       <itunes:duration>935</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Open Source Daily — Friday, December 25, 2026</title>
-      <description>anacron backdoor CVE-2026-159651 (Debian 2.3-53.1); AirDrop 0-click via TLS bug CVE-2026-114015 (iOS 27.3.1, Calif); ZeroTier incident; Rapid-MLX 1.2.4 (Apache-2.0); Ollama 0.40.26 (MIT); OXIL 0.2.5/0.2.6 (Apache-2.0, Mistral 5 Nano on Macs); Semafor open-source AI Washington coalition/TRACE Act. Tool: Pi (MIT). Quick: Ruby 4.1 (unverified release); Geerling Arm Hackintosh; Nemotron Dory 2.0 4B. Watch: anacron fix in testing/Ubuntu, ZeroTier forensics.</description>
-      <itunes:summary>anacron backdoor CVE-2026-159651 (Debian 2.3-53.1); AirDrop 0-click via TLS bug CVE-2026-114015 (iOS 27.3.1, Calif); ZeroTier incident; Rapid-MLX 1.2.4 (Apache-2.0); Ollama 0.40.26 (MIT); OXIL 0.2.5/0.2.6 (Apache-2.0, Mistral 5 Nano on Macs); Semafor open-source AI Washington coalition/TRACE Act. Tool: Pi (MIT). Quick: Ruby 4.1 (unverified release); Geerling Arm Hackintosh; Nemotron Dory 2.0 4B. Watch: anacron fix in testing/Ubuntu, ZeroTier forensics.</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/osd/episodes/open-source-daily-2026-12-25.mp3" length="9041900" type="audio/mpeg"/>
-      <guid isPermaLink="false">open-source-daily-2026-12-25</guid>
-      <pubDate>Fri, 25 Dec 2026 05:30:00 +0100</pubDate>
-      <itunes:duration>1130</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
