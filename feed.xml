@@ -6,7 +6,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/Maker.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A fun daily briefing on tech and AI news with hosts Max and Nova. Private feed.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:08:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:12:43 +0100</lastBuildDate>
     <itunes:author>Byte Club</itunes:author>
     <itunes:image href="https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg"/>
     <image><url>https://ronyoder31-maker.github.io/Maker.github.io/artwork.jpg</url><title>Byte Club</title><link>https://ronyoder31-maker.github.io/Maker.github.io/</link></image>
@@ -14,6 +14,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Byte Club — Saturday, January 2, 2027</title>
+      <description>OpenAI 39-paper Grand Riemann claim/Lean; Anthropic Sift confirmation/Patil apology/Opus 5.6 tracking test; Jan 1 laws (NY RAISE, Illinois SB 315, CA age assurance, Minnesota prior-auth, Colorado); ProjectDiscovery Neo agents Nuclei v10.5.6; 18 European banks/CSE; China AI law draft; Grok 5 beta pricing/AA index 60; Arcee Neo-Flash/Neo-Lite + River 3-bit; Connected Vehicle Security Act; PitchBook $618.5B/Groq suit. Lightning: Zapier; Foxit; Bittensor $36M; Mistral 5 price doubling; Optimus Gen 3. Hype or Legit: AI behind European bank attacks (legit direction, unproven)</description>
+      <itunes:summary>OpenAI 39-paper Grand Riemann claim/Lean; Anthropic Sift confirmation/Patil apology/Opus 5.6 tracking test; Jan 1 laws (NY RAISE, Illinois SB 315, CA age assurance, Minnesota prior-auth, Colorado); ProjectDiscovery Neo agents Nuclei v10.5.6; 18 European banks/CSE; China AI law draft; Grok 5 beta pricing/AA index 60; Arcee Neo-Flash/Neo-Lite + River 3-bit; Connected Vehicle Security Act; PitchBook $618.5B/Groq suit. Lightning: Zapier; Foxit; Bittensor $36M; Mistral 5 price doubling; Optimus Gen 3. Hype or Legit: AI behind European bank attacks (legit direction, unproven)</itunes:summary>
+      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2027-01-02.mp3" length="15294764" type="audio/mpeg"/>
+      <guid isPermaLink="false">byte-club-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0100</pubDate>
+      <itunes:duration>1911</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Byte Club — Friday, January 1, 2027</title>
       <description>ChatGPT Desktop diff upload report/Claude Desktop Sift beacon/Boswell suit; Grok 5 AA index 60; River-1-Base 2.66T open; FCC Starcloud 88,000 sats; Virginia cyber emergency/France ANTS breach; HHS NIH probe 750 papers/Baker; Colorado chatbot law/CA AB 853/export act; Gemini Flash price doubling/Guardian Google kids; White House accord auditors/Amodei; FAA ASI warrant. Lightning: Coinbase Solana $87.5M; Plaud breach; 37signals key; Tesla Optimus Gen 3; Nvidia-SEMCO $6.75B. Hype or Legit: River-1-Base outperforms 2-10x compute (legit direction, unproven)</description>
@@ -77,17 +88,6 @@
       <guid isPermaLink="false">byte-club-2026-12-27</guid>
       <pubDate>Sun, 27 Dec 2026 05:00:00 +0100</pubDate>
       <itunes:duration>1612</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Byte Club — Saturday, December 26, 2026</title>
-      <description>DeepMind MultiVerse agent benchmark; Anacron backdoor CVE-2026-159651; Fang Wu Claude Opus protein data claim/Sholto Douglas; WSJ FaceStealer North Korea AI tools; BBVA agent password clause; Japan 160T yen plan/Sakana NEDO; Frontier Model Forum White House broker; Korea customs AI hack 860K; Gemini Helium for cyber; China draft AI law NPC/India agent consultation. Lightning: Tencent YouTu; Bank Hapoalim; China humanoid bubble FT; Sarvam loss; OpenAI sound gen. Hype or Legit: Opus protein data claim (unproven incident, legit warning)</description>
-      <itunes:summary>DeepMind MultiVerse agent benchmark; Anacron backdoor CVE-2026-159651; Fang Wu Claude Opus protein data claim/Sholto Douglas; WSJ FaceStealer North Korea AI tools; BBVA agent password clause; Japan 160T yen plan/Sakana NEDO; Frontier Model Forum White House broker; Korea customs AI hack 860K; Gemini Helium for cyber; China draft AI law NPC/India agent consultation. Lightning: Tencent YouTu; Bank Hapoalim; China humanoid bubble FT; Sarvam loss; OpenAI sound gen. Hype or Legit: Opus protein data claim (unproven incident, legit warning)</itunes:summary>
-      <enclosure url="https://ronyoder31-maker.github.io/Maker.github.io/episodes/byte-club-2026-12-26.mp3" length="13652972" type="audio/mpeg"/>
-      <guid isPermaLink="false">byte-club-2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 05:00:00 +0100</pubDate>
-      <itunes:duration>1706</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
